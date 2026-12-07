@@ -10,25 +10,22 @@ In practice, an AI assistant reads the paper, pulls the printed numbers into a J
 
 Not all red flags mean the same thing. A typo in a percentage is very different from a confidence interval that violates basic Cox regression math, which is again different from a baseline table that looks a little too neat. Sieve splits findings into three tiers:
 
-* **Tier A — Hard contradictions (`infeasible` / `not_excluded` / `cannot_determine`)**  
+* **Tier A — Hard contradictions **  
   No underlying dataset of integers or unrounded numbers can reproduce what was printed. Notice that nothing ever "passes"—if a check doesn't fire, the paper is simply *not excluded*. Whenever a floating-point check lands within `1e-9` of the boundary, Sieve refuses to call it and outputs `cannot_determine`.  
   Each Tier-A failure also states what it relies on:
-  * **T1 (`none`)**: Impossible under *any* standard statistical convention (pure math).
-  * **T1c (`stated`)**: Impossible given a method the paper or its SAP explicitly says it used (e.g., "Wald 95% CI" or "unadjusted Poisson regression").
-  * **T1c-inferred (`inferred`)**: Impossible only under a method we inferred from the numbers themselves (for example, inferring a Wald CI because it's symmetric on the log scale and matches the printed $p$-value). These are reported, but weighted lower than T1/T1c.
+  * Impossible under any standard statistical convention (pure math).
+  * Impossible given a method the paper or its SAP explicitly says it used (e.g., "Wald 95% CI" or "unadjusted Poisson regression").
+  * Impossible only under a method we inferred from the numbers themselves (for example, inferring a Wald CI because it's symmetric on the log scale and matches the printed $p$-value). 
 
-* **Tier B — Statistical rarity (`implausible` / `not_excluded`)**  
+* **Tier B — Statistical rarity **  
   The numbers are mathematically possible, just very unlikely under an explicit null model (like simple randomization or an i.i.d. Poisson process). To avoid punishing papers for rounding, every Tier-B test uses the **max-$p$ rule**: Sieve searches over all unrounded values consistent with the printed digits and reports the *largest* (most generous) $p$-value. When a paper has multiple Tier-B tests, they are combined only with Bonferroni, since the same patients sit behind every test.
 
-* **Tier C — Soft flags (`flag` / `not_excluded`)**  
+* **Tier C — Soft flags **  
   Things that look odd and deserve a human pair of eyes, but don't have a sharp contradiction or a calibrated null—like a Wald-only CI failure when the paper never says how the CI was computed, a mismatch with the protocol, or weird-looking Kaplan–Meier curves.
-
-Across the board, Sieve follows one rule: **never shrink the feasible set.** Rounding cells are closed intervals, integer checks use exact rational arithmetic, and if a table or number can be read in two ways (say, ITT vs. treated), Sieve checks all plausible readings and takes their union.
 
 ---
 
-## What gets checked (and the intuition behind it)
-
+## What gets checked 
 ### 1. Baseline tables (Table 1)
 `scripts/baseline_table_check.py`
 
@@ -41,7 +38,7 @@ In a genuine randomized trial, Table 1 has two basic properties: the arithmetic 
 ### 2. Survival outcomes
 `scripts/hr_ci_check.py` · `scripts/risk_table_info_bound.py` · `scripts/km_summary_check.py`
 
-Sieve **never** reads numbers off curve pixels. Every survival check works strictly from printed text: hazard ratios, confidence intervals, $p$-values, medians, landmark rates, and number-at-risk tables.
+Every survival check works strictly from printed text: hazard ratios, confidence intervals, $p$-values, medians, landmark rates, and number-at-risk tables.
 
 * **Hazard ratios and confidence intervals (Tier A / C):** In a standard unweighted, unpenalized Cox model, each event contributes at most $1/4$ unit of Fisher information. That puts a hard floor on how narrow a confidence interval can be: $\text{SE}^2 \ge 4/D$ given total events $D$, or $\text{SE}^2 \ge 1/D_1 + 1/D_0$ when arm event counts are printed. Wald CIs also have to be symmetric on the log scale, profile-likelihood CIs have their own one-sided width floors, and printed $p$-values cannot beat what the information bound allows. Sieve checks all of this jointly over the rounding cells using the exact reported CI level (e.g., 95%, or 97.38% after alpha spending). If the paper doesn't state its CI method, a row only fails Tier A if it breaks *both* Wald and likelihood-ratio bounds; Wald-only failures stay Tier C.
 * **Risk-table information bound (Tier A):** When a paper prints a number-at-risk table for an unstratified, treatment-only Cox model, those counts pin down the risk sets inside each time interval. Using Lagrangian duality, Sieve computes a tighter upper bound on the observed Cox information directly from the risk table—catching CIs that look fine under $1/D_1 + 1/D_0$ alone, but are still too narrow given how fast patients dropped out of the risk set.
@@ -88,7 +85,7 @@ By contrast, a clean control trial (`KEYNOTE-826`, *JAMA Oncol* 2026) comes back
 
 ---
 
-## How papers are graded right now
+## How papers are graded
 
 Sieve assigns a provisional risk level from **Level 0 to Level 3**. This is strictly a **human-review priority**, not a probability of misconduct.
 
