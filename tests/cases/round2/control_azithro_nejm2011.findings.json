@@ -1,0 +1,266 @@
+{
+  "paper": {
+    "id": "control_azithro_nejm2011",
+    "citation": "Albert RK et al. Azithromycin for prevention of COPD exacerbations. NEJM 2011;365:689",
+    "set": "control"
+  },
+  "grade": {
+    "level": 1,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 1
+    },
+    "reasons": [
+      "0 arithmetic failure(s), soft flags on 1 item(s)"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 1,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 5,
+        "not_applicable": 6
+      },
+      "C.hr_ci": {
+        "run": 7,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "Time to first AECOPD (abstract)",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Abstract"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Time to first AECOPD (abstract)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01031.",
+      "margin": 0.010309158270258023,
+      "source": "Abstract",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Time to first AECOPD (abstract)",
+      "message": "Reported p <0.001 vs Wald p from HR/CI 1.8e-05",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Abstract",
+      "details": {
+        "p_wald": 1.801122515265874e-05,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "First hospitalisation any cause",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Table 2"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First hospitalisation any cause",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00532.",
+      "margin": 0.005319199102527872,
+      "source": "Table 2",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "First hospitalisation any cause",
+      "message": "Reported p 0.52 vs Wald p from HR/CI 0.558",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 2",
+      "details": {
+        "p_wald": 0.558156819137352,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "First COPD hospitalisation",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Table 2"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First COPD hospitalisation",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00321.",
+      "margin": 0.003205847816572266,
+      "source": "Table 2",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "First COPD hospitalisation",
+      "message": "Reported p 0.15 vs Wald p from HR/CI 0.13",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 2",
+      "details": {
+        "p_wald": 0.1301248046468173,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "First ED/urgent visit",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Table 2"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First ED/urgent visit",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01186.",
+      "margin": 0.011856304227238046,
+      "source": "Table 2",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "First ED/urgent visit",
+      "message": "Reported p 0.09 vs Wald p from HR/CI 0.0994",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 2",
+      "details": {
+        "p_wald": 0.09937678957217844,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "First unscheduled office visit",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Table 2"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First unscheduled office visit",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00995.",
+      "margin": 0.009947483831418302,
+      "source": "Table 2",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "First unscheduled office visit",
+      "message": "Reported p 0.02 vs Wald p from HR/CI 0.0233",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 2",
+      "details": {
+        "p_wald": 0.02333443919613165,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "First intubation",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Table 2"
+    },
+    {
+      "check": "C.hr_ci.wald_symmetry",
+      "tier": "C",
+      "status": "flag",
+      "item": "First intubation",
+      "message": "HR is not the geometric midpoint of the CI for any values inside the rounding cells (log-Wald intervals are symmetric). [CI method unknown and D missing: LR check impossible]",
+      "margin": -1.0272404049472654,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval"
+      ],
+      "alternative_explanations": [
+        "LR / score / exact interval",
+        "HR from a different model than the CI",
+        "transcription or typesetting error"
+      ],
+      "source": "Table 2",
+      "details": {
+        "s_printed": 0.96392,
+        "rho_printed": null,
+        "D": null,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964,
+        "sqrt_LU_cell": [
+          0.24713356712514797,
+          0.28102490992792795
+        ],
+        "hr_cell": [
+          0.785,
+          0.795
+        ]
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "First intubation",
+      "message": "Reported p 0.56 vs Wald p from HR/CI 0.807",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 2",
+      "details": {
+        "p_wald": 0.8068080708487915,
+        "p_test": null
+      }
+    }
+  ]
+}

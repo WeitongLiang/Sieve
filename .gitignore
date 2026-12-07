@@ -1,0 +1,7 @@
+# 论文 PDF 有版权，不放进仓库
+*.pdf
+samples/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1187 @@
+{
+ "paper": {
+  "id": "PMC12570275",
+  "citation": "PREVENT-TAHA8, BMJ 2025;391:e083382",
+  "status": "retracted",
+  "extraction": "careful (AI, from JATS XML text and tables; figures not available)",
+  "not_extracted": "Fig 2 cumulative hazard curves and Fig 3 forest plot (images not downloadable here); supplement"
+ },
+ "endpoints": [
+  {
+   "name": "HF incidence (primary)",
+   "hr_rows": [
+    {
+     "label": "HF incidence (primary) / crude Cox",
+     "partition": "Overall",
+     "hr": "0.43",
+     "lo": "0.21",
+     "hi": "0.89",
+     "level": 95,
+     "events_arm1": 9,
+     "events_arm0": 37,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.024",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 9,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "5.74",
+       "lo": "1.99",
+       "hi": "9.50"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 37,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "16.08",
+       "lo": "10.90",
+       "hi": "21.27"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Readmission for HF",
+   "hr_rows": [
+    {
+     "label": "Readmission for HF / crude Cox",
+     "partition": "Overall",
+     "hr": "0.22",
+     "lo": "0.06",
+     "hi": "0.74",
+     "level": 95,
+     "events_arm1": 3,
+     "events_arm0": 24,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.015",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 3,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "2.48",
+       "lo": "0.80",
+       "hi": "7.48"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 24,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "10.77",
+       "lo": "7.24",
+       "hi": "15.88"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "All cause mortality",
+   "hr_rows": [
+    {
+     "label": "All cause mortality / crude Cox",
+     "partition": "Overall",
+     "hr": "1.10",
+     "lo": "0.40",
+     "hi": "3.02",
+     "level": 95,
+     "events_arm1": 6,
+     "events_arm0": 10,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.86",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 6,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "5.85",
+       "lo": "2.59",
+       "hi": "12.93"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 10,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "4.43",
+       "lo": "2.39",
+       "hi": "8.13"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Cardiovascular mortality",
+   "hr_rows": [
+    {
+     "label": "Cardiovascular mortality / crude Cox",
+     "partition": "Overall",
+     "hr": "0.68",
+     "lo": "0.18",
+     "hi": "2.57",
+     "level": 95,
+     "events_arm1": 3,
+     "events_arm0": 8,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.57",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 3,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "2.79",
+       "lo": "0.89",
+       "hi": "8.61"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 8,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "3.63",
+       "lo": "1.81",
+       "hi": "7.18"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Readmission for MI",
+   "hr_rows": [
+    {
+     "label": "Readmission for MI / crude Cox",
+     "partition": "Overall",
+     "hr": "0.40",
+     "lo": "0.14",
+     "hi": "1.19",
+     "level": 95,
+     "events_arm1": 4,
+     "events_arm0": 18,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.10",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 4,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "3.88",
+       "lo": "1.43",
+       "hi": "10.33"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 18,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "8.38",
+       "lo": "5.31",
+       "hi": "13.10"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Composite CV death/HF/MI",
+   "hr_rows": [
+    {
+     "label": "Composite CV death/HF/MI / crude Cox",
+     "partition": "Overall",
+     "hr": "0.39",
+     "lo": "0.19",
+     "hi": "0.82",
+     "level": 95,
+     "events_arm1": 9,
+     "events_arm0": 40,
+     "n_total": 396,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.012",
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "WJ-MSC",
+     "role": "experimental",
+     "n_randomized": 136,
+     "events": 9,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "8.30",
+       "lo": "4.32",
+       "hi": "15.61"
+      }
+     ],
+     "source": "Table 2 (cumulative probability at 3 y)"
+    },
+    {
+     "arm": "Control",
+     "role": "control",
+     "n_randomized": 260,
+     "events": 40,
+     "max_followup": 37,
+     "landmarks": [
+      {
+       "t": 36,
+       "F": "18.00",
+       "lo": "13.40",
+       "hi": "23.94"
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "rates": [
+   {
+    "label": "HF incidence, WJ-MSC",
+    "events": 9,
+    "person_time": "314.47",
+    "rate": "2.77",
+    "lo": "1.44",
+    "hi": "5.32",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "HF incidence, control",
+    "events": 37,
+    "person_time": "551.88",
+    "rate": "6.48",
+    "lo": "4.69",
+    "hi": "8.94",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Readmission HF, WJ-MSC",
+    "events": 3,
+    "person_time": "325.39",
+    "rate": "0.92",
+    "lo": "0.30",
+    "hi": "2.86",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Readmission HF, control",
+    "events": 24,
+    "person_time": "570.98",
+    "rate": "4.20",
+    "lo": "2.82",
+    "hi": "6.27",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "All cause mortality, WJ-MSC",
+    "events": 6,
+    "person_time": "331.24",
+    "rate": "1.81",
+    "lo": "0.81",
+    "hi": "4.03",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "All cause mortality, control",
+    "events": 10,
+    "person_time": "602.66",
+    "rate": "1.66",
+    "lo": "0.89",
+    "hi": "3.08",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "CV mortality, WJ-MSC",
+    "events": 3,
+    "person_time": "331.24",
+    "rate": "0.91",
+    "lo": "0.29",
+    "hi": "2.81",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "CV mortality, control",
+    "events": 8,
+    "person_time": "602.66",
+    "rate": "1.33",
+    "lo": "0.66",
+    "hi": "2.65",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Readmission MI, WJ-MSC",
+    "events": 4,
+    "person_time": "325.34",
+    "rate": "1.23",
+    "lo": "0.46",
+    "hi": "3.28",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Readmission MI, control",
+    "events": 18,
+    "person_time": "588.63",
+    "rate": "3.06",
+    "lo": "1.93",
+    "hi": "4.85",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Composite, WJ-MSC",
+    "events": 9,
+    "person_time": "321.81",
+    "rate": "2.80",
+    "lo": "1.45",
+    "hi": "5.37",
+    "per": 100,
+    "source": "Table 2"
+   },
+   {
+    "label": "Composite, control",
+    "events": 40,
+    "person_time": "558.59",
+    "rate": "7.16",
+    "lo": "5.25",
+    "hi": "9.76",
+    "per": 100,
+    "source": "Table 2"
+   }
+  ],
+  "counts": [],
+  "cross_refs": [
+   {
+    "label": "Patients randomised",
+    "values": {
+     "CONSORT text: 140+280": 420,
+     "Abstract: enrolled and randomised": 420
+    }
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "WJ-MSC",
+   "Control"
+  ],
+  "n": [
+   136,
+   260
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "57.8",
+      "sd": "10.7",
+      "n": 136
+     },
+     {
+      "mean": "59.2",
+      "sd": "10.9",
+      "n": 260
+     }
+    ],
+    "bounds": [
+     18,
+     65
+    ],
+    "bounds_source": "eligibility: aged 18 to 65 years (Methods)"
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "27.6",
+      "sd": "4.8",
+      "n": 117
+     },
+     {
+      "mean": "27.6",
+      "sd": "4.3",
+      "n": 208
+     }
+    ]
+   },
+   {
+    "name": "Heart rate",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "77.7",
+      "sd": "13.6",
+      "n": 123
+     },
+     {
+      "mean": "77.3",
+      "sd": "12.3",
+      "n": 222
+     }
+    ]
+   },
+   {
+    "name": "SBP",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "116.1",
+      "sd": "15.7",
+      "n": 135
+     },
+     {
+      "mean": "115.4",
+      "sd": "18.1",
+      "n": 260
+     }
+    ]
+   },
+   {
+    "name": "DBP",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "71.1",
+      "sd": "9.8",
+      "n": 135
+     },
+     {
+      "mean": "70.4",
+      "sd": "12.1",
+      "n": 260
+     }
+    ]
+   },
+   {
+    "name": "Body temperature",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "36.5",
+      "sd": "0.5",
+      "n": 108
+     },
+     {
+      "mean": "36.6",
+      "sd": "0.5",
+      "n": 203
+     }
+    ]
+   },
+   {
+    "name": "eGFR",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "80.3",
+      "sd": "20",
+      "n": 136
+     },
+     {
+      "mean": "81.9",
+      "sd": "19.9",
+      "n": 260
+     }
+    ]
+   },
+   {
+    "name": "LVEF",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "33.0",
+      "sd": "4.9",
+      "n": 136
+     },
+     {
+      "mean": "33.6",
+      "sd": "5.0",
+      "n": 260
+     }
+    ]
+   },
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       115,
+       205
+      ],
+      "pcts": [
+       "85",
+       "79"
+      ]
+     },
+     {
+      "level": "Female",
+      "counts": [
+       21,
+       55
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Smoking",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       73,
+       137
+      ],
+      "pcts": [
+       "59",
+       "62"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       51,
+       85
+      ]
+     }
+    ],
+    "n": [
+     124,
+     222
+    ]
+   },
+   {
+    "name": "BMI category",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "<25",
+      "counts": [
+       33,
+       63
+      ],
+      "pcts": [
+       "28",
+       "30"
+      ]
+     },
+     {
+      "level": "25-30",
+      "counts": [
+       56,
+       94
+      ],
+      "pcts": [
+       "48",
+       "45"
+      ]
+     },
+     {
+      "level": ">30",
+      "counts": [
+       28,
+       51
+      ],
+      "pcts": [
+       "24",
+       "25"
+      ]
+     }
+    ],
+    "n": [
+     117,
+     208
+    ]
+   },
+   {
+    "name": "Hypertension",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       57,
+       117
+      ],
+      "pcts": [
+       "42",
+       "45"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       79,
+       143
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Diabetes",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       25,
+       30
+      ],
+      "pcts": [
+       "20",
+       "14"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       99,
+       192
+      ]
+     }
+    ],
+    "n": [
+     124,
+     222
+    ]
+   },
+   {
+    "name": "Hypercholesterolaemia",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       42,
+       85
+      ],
+      "pcts": [
+       "31",
+       "33"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       94,
+       175
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eGFR<90",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       87,
+       161
+      ],
+      "pcts": [
+       "64",
+       "62"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       49,
+       99
+      ]
+     }
+    ]
+   },
+   {
+    "name": "eGFR<60",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       18,
+       39
+      ],
+      "pcts": [
+       "134",
+       "1"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       118,
+       221
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Anaemia",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       23,
+       52
+      ],
+      "pcts": [
+       "17",
+       "20"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       113,
+       208
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LVEF<30",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       33,
+       61
+      ],
+      "pcts": [
+       "24",
+       "23"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       103,
+       199
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Aspirin",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       130,
+       254
+      ],
+      "pcts": [
+       "96",
+       "98"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       6,
+       4
+      ]
+     }
+    ],
+    "n": [
+     136,
+     258
+    ]
+   },
+   {
+    "name": "Beta blocker",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       122,
+       234
+      ],
+      "pcts": [
+       "90",
+       "91"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       14,
+       24
+      ]
+     }
+    ],
+    "n": [
+     136,
+     258
+    ]
+   },
+   {
+    "name": "Statin",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       127,
+       250
+      ],
+      "pcts": [
+       "93",
+       "97"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       9,
+       8
+      ]
+     }
+    ],
+    "n": [
+     136,
+     258
+    ]
+   },
+   {
+    "name": "ACE inhibitor",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       116,
+       215
+      ],
+      "pcts": [
+       "85",
+       "83"
+      ]
+     },
+     {
+      "level": "No",
+      "counts": [
+       20,
+       43
+      ]
+     }
+    ],
+    "n": [
+     136,
+     258
+    ]
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "PREVENT-TAHA8",
+   "timeline": {
+    "enrol_start": "2021-09",
+    "enrol_end": "2022-11",
+    "cutoff": "2024-10",
+    "median_followup_months": 33.2
+   }
+  }
+ ],
+ "count_outcomes": [
+  {
+   "kind": "rate_table",
+   "name": "Table 2 annual incidence",
+   "per": 100,
+   "level": 95,
+   "rows": [
+    {
+     "label": "HF incidence, WJ-MSC",
+     "rate": "2.77",
+     "lo": "1.44",
+     "hi": "5.32",
+     "events": 9,
+     "person_time": "314.47",
+     "source": "Table 2"
+    },
+    {
+     "label": "HF incidence, control",
+     "rate": "6.48",
+     "lo": "4.69",
+     "hi": "8.94",
+     "events": 37,
+     "person_time": "551.88",
+     "source": "Table 2"
+    },
+    {
+     "label": "Readmission HF, WJ-MSC",
+     "rate": "0.92",
+     "lo": "0.30",
+     "hi": "2.86",
+     "events": 3,
+     "person_time": "325.39",
+     "source": "Table 2"
+    },
+    {
+     "label": "Readmission HF, control",
+     "rate": "4.20",
+     "lo": "2.82",
+     "hi": "6.27",
+     "events": 24,
+     "person_time": "570.98",
+     "source": "Table 2"
+    },
+    {
+     "label": "All cause mortality, WJ-MSC",
+     "rate": "1.81",
+     "lo": "0.81",
+     "hi": "4.03",
+     "events": 6,
+     "person_time": "331.24",
+     "source": "Table 2"
+    },
+    {
+     "label": "All cause mortality, control",
+     "rate": "1.66",
+     "lo": "0.89",
+     "hi": "3.08",
+     "events": 10,
+     "person_time": "602.66",
+     "source": "Table 2"
+    },
+    {
+     "label": "CV mortality, WJ-MSC",
+     "rate": "0.91",
+     "lo": "0.29",
+     "hi": "2.81",
+     "events": 3,
+     "person_time": "331.24",
+     "source": "Table 2"
+    },
+    {
+     "label": "CV mortality, control",
+     "rate": "1.33",
+     "lo": "0.66",
+     "hi": "2.65",
+     "events": 8,
+     "person_time": "602.66",
+     "source": "Table 2"
+    },
+    {
+     "label": "Readmission MI, WJ-MSC",
+     "rate": "1.23",
+     "lo": "0.46",
+     "hi": "3.28",
+     "events": 4,
+     "person_time": "325.34",
+     "source": "Table 2"
+    },
+    {
+     "label": "Readmission MI, control",
+     "rate": "3.06",
+     "lo": "1.93",
+     "hi": "4.85",
+     "events": 18,
+     "person_time": "588.63",
+     "source": "Table 2"
+    },
+    {
+     "label": "Composite, WJ-MSC",
+     "rate": "2.80",
+     "lo": "1.45",
+     "hi": "5.37",
+     "events": 9,
+     "person_time": "321.81",
+     "source": "Table 2"
+    },
+    {
+     "label": "Composite, control",
+     "rate": "7.16",
+     "lo": "5.25",
+     "hi": "9.76",
+     "events": 40,
+     "person_time": "558.59",
+     "source": "Table 2"
+    }
+   ],
+   "source": "Table 2"
+  }
+ ]
+}

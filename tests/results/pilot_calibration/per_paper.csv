@@ -1,0 +1,32 @@
+set,id,extraction,journal,year,retracted,level,axis_reporting_errors,axis_outcome_incompatible_items,axis_rarity_bonferroni_p,axis_soft_flag_items,n_hr_rows,n_counts,A.cons.pct:pass,A.hr_ci.wald_symmetry:pass,A.hr_ci.width:not_applicable,C.hr_ci.wald_symmetry:flag
+control,PMC13339100,auto,Journal of the National Cancer Institute,2026,False,0,0,0,,0,0,0,0,0,0,0
+control,PMC13433064,auto,Medicine,2026,False,0,0,0,,0,2,0,0,2,2,0
+control,PMC13563292,auto,JAMA oncology,2026,False,0,0,0,,0,4,0,0,4,4,0
+control,PMC13578970,auto,Blood advances,2026,False,0,0,0,,0,10,4,4,10,10,0
+control,PMC13594509,auto,"Drug design, development and therapy",2026,False,0,0,0,,0,7,13,13,7,7,0
+control,PMC13639811,auto,JAMA neurology,2026,False,0,0,0,,0,8,7,7,8,8,0
+control,PMC13646602,auto,"Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",2026,False,0,0,0,,0,7,0,0,7,7,0
+control,PMC13653501,auto,Cardiovascular research,2026,False,0,0,0,,0,4,0,0,4,4,0
+control,PMC13659464,auto,JHEP reports : innovation in hepatology,2026,False,0,0,0,,0,3,0,0,3,3,0
+control,PMC13662084,auto,Frontiers in immunology,2026,False,0,0,0,,0,46,0,0,46,46,0
+control,PMC13680365,auto,Signal transduction and targeted therapy,2026,False,0,0,0,,0,6,0,0,6,6,0
+control,PMC13682727,auto,Journal of clinical oncology : official journal of the American Society of Clinical Oncology,2026,False,0,0,0,,0,10,0,0,10,10,0
+control,PMC13706688,auto,"Medical sciences (Basel, Switzerland)",2026,False,0,0,0,,0,5,0,0,5,5,0
+control,PMC13731634,auto,Journal of cancer research and clinical oncology,2026,False,1,0,0,,1,8,0,0,7,8,1
+control,PMC13757918,auto,Renal failure,2026,False,0,0,0,,0,1,0,0,1,1,0
+control,PMC13768524,auto,Journal of cancer research and clinical oncology,2026,False,0,0,0,,0,2,0,0,2,2,0
+control,PMC13782546,auto,Nature communications,2026,False,0,0,0,,0,10,0,0,10,10,0
+control,PMC13795454,auto,Stroke,2026,False,0,0,0,,0,7,0,0,7,7,0
+control,PMC13821015,auto,Yonsei medical journal,2026,False,0,0,0,,0,3,2,2,3,3,0
+control,PMC13822767,auto,"Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",2026,False,0,0,0,,0,7,6,6,7,7,0
+retracted,PMC10122167,auto,JAMA network open,2023,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC12570275,auto,BMJ (Clinical research ed.),2025,True,0,0,0,,0,6,0,0,6,6,0
+retracted,PMC6506578,auto,World journal of gastroenterology,2019,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC7734005,auto,Cancer science,2020,True,0,0,0,,0,4,2,2,4,4,0
+retracted,PMC8108047,auto,The oncologist,2020,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9484925,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9526592,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9532130,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9584717,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9586802,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0
+retracted,PMC9588327,auto,Disease markers,2022,True,0,0,0,,0,0,0,0,0,0,0

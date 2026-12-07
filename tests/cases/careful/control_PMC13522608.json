@@ -1,0 +1,648 @@
+{
+ "paper": {
+  "id": "control_PMC13522608",
+  "citation": "ICWIP: 3-year adjuvant icotinib vs placebo, stage II-IIIA EGFR-mutant NSCLC, Signal Transduct Target Ther 2026, PMC13522608",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "DFS (IRC, FAS)",
+   "hr_rows": [
+    {
+     "label": "DFS FAS",
+     "hr": "0.54",
+     "lo": "0.34",
+     "hi": "0.87",
+     "level": 95,
+     "p_value": "0.011",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results / Fig 2a",
+     "events_arm1": 46,
+     "events_arm0": 49,
+     "events_total": 95
+    }
+   ],
+   "arms": [
+    {
+     "arm": "icotinib",
+     "role": "arm1",
+     "n_randomized": 66,
+     "events": 46,
+     "median": {
+      "value": "48.2",
+      "lo": "33.0",
+      "hi": "63.4"
+     },
+     "scale": "percent"
+    },
+    {
+     "arm": "placebo",
+     "role": "arm0",
+     "n_randomized": 69,
+     "events": 49,
+     "median": {
+      "value": "20.0",
+      "lo": "14.7",
+      "hi": "32.9"
+     },
+     "scale": "percent"
+    }
+   ]
+  },
+  {
+   "name": "OS (FAS)",
+   "hr_rows": [
+    {
+     "label": "OS FAS",
+     "hr": "0.84",
+     "lo": "0.39",
+     "hi": "1.81",
+     "level": 95,
+     "p_value": "0.65",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results / Fig 2c",
+     "events_arm1": 16,
+     "events_arm0": 16,
+     "events_total": 32
+    }
+   ],
+   "arms": [
+    {
+     "arm": "icotinib",
+     "role": "arm1",
+     "n_randomized": 66,
+     "events": 16,
+     "scale": "percent",
+     "estimator": "km",
+     "landmarks": [
+      {
+       "t": 60,
+       "S": "88.6",
+       "lo": "57.9",
+       "hi": "97.5"
+      }
+     ],
+     "median": {
+      "value": "NR"
+     }
+    },
+    {
+     "arm": "placebo",
+     "role": "arm0",
+     "n_randomized": 69,
+     "events": 16,
+     "scale": "percent",
+     "estimator": "km",
+     "landmarks": [
+      {
+       "t": 60,
+       "S": "83.4",
+       "lo": "57.7",
+       "hi": "94.2"
+      }
+     ],
+     "median": {
+      "value": "NR"
+     }
+    }
+   ]
+  },
+  {
+   "name": "DFS subgroups (FAS)",
+   "hr_rows": [
+    {
+     "label": "DFS stage II",
+     "hr": "0.57",
+     "lo": "0.29",
+     "hi": "1.11",
+     "level": 95,
+     "p_value": "0.10",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS N2",
+     "hr": "0.61",
+     "lo": "0.36",
+     "hi": "1.03",
+     "level": 95,
+     "p_value": "0.066",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS N1",
+     "hr": "0.70",
+     "lo": "0.35",
+     "hi": "1.37",
+     "level": 95,
+     "p_value": "0.30",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS N0",
+     "hr": "0.18",
+     "lo": "0.02",
+     "hi": "1.90",
+     "level": 95,
+     "p_value": "0.15",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS Ex19del",
+     "hr": "0.59",
+     "lo": "0.32",
+     "hi": "1.10",
+     "level": 95,
+     "p_value": "0.097",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS L858R",
+     "hr": "0.62",
+     "lo": "0.36",
+     "hi": "1.07",
+     "level": 95,
+     "p_value": "0.088",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS from resection FAS",
+     "hr": "0.53",
+     "lo": "0.33",
+     "hi": "0.84",
+     "level": 95,
+     "p_value": "0.0073",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "DFS from resection PPS",
+     "hr": "0.48",
+     "lo": "0.29",
+     "hi": "0.80",
+     "level": 95,
+     "p_value": "0.0044",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "Inv-DFS brain recurrence",
+     "hr": "0.31",
+     "lo": "0.11",
+     "hi": "0.85",
+     "level": 95,
+     "p_value": "0.02",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "OS stage II",
+     "hr": "1.46",
+     "lo": "0.46",
+     "hi": "4.64",
+     "level": 95,
+     "p_value": "0.52",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "OS stage IIIA",
+     "hr": "0.68",
+     "lo": "0.28",
+     "hi": "1.67",
+     "level": 95,
+     "p_value": "0.40",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    },
+    {
+     "label": "OS censored at subsequent therapy",
+     "hr": "1.06",
+     "lo": "0.28",
+     "hi": "3.97",
+     "level": 95,
+     "p_value": "0.93",
+     "p_test": "log-rank",
+     "ci_method": "unknown",
+     "stratified": true,
+     "covariates": false,
+     "source": "Results"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Stage IIIA",
+    "num": 75,
+    "den": 135,
+    "pct": "55.6",
+    "source": "Results"
+   },
+   {
+    "label": "Lobectomy alone",
+    "num": 115,
+    "den": 135,
+    "pct": "85.2",
+    "source": "Results"
+   },
+   {
+    "label": "Lung recurrence icotinib",
+    "num": 11,
+    "den": 66,
+    "pct": "16.7",
+    "source": "Results"
+   },
+   {
+    "label": "Lung recurrence placebo",
+    "num": 16,
+    "den": 69,
+    "pct": "23.2",
+    "source": "Results"
+   },
+   {
+    "label": "Brain recurrence icotinib",
+    "num": 14,
+    "den": 66,
+    "pct": "21.2",
+    "source": "Results"
+   },
+   {
+    "label": "Brain recurrence placebo",
+    "num": 8,
+    "den": 69,
+    "pct": "11.6",
+    "source": "Results"
+   },
+   {
+    "label": "Deaths icotinib",
+    "num": 16,
+    "den": 66,
+    "pct": "24.2",
+    "source": "Results"
+   },
+   {
+    "label": "Deaths placebo",
+    "num": 16,
+    "den": 69,
+    "pct": "23.2",
+    "source": "Results"
+   },
+   {
+    "label": "Subsequent therapy icotinib",
+    "num": 35,
+    "den": 66,
+    "pct": "53.0",
+    "source": "Results"
+   },
+   {
+    "label": "Subsequent therapy placebo",
+    "num": 35,
+    "den": 69,
+    "pct": "50.7",
+    "source": "Results"
+   },
+   {
+    "label": "Osimertinib icotinib",
+    "num": 26,
+    "den": 66,
+    "pct": "39.4",
+    "source": "Results"
+   },
+   {
+    "label": "Icotinib placebo",
+    "num": 31,
+    "den": 69,
+    "pct": "44.9",
+    "source": "Results"
+   },
+   {
+    "label": "3+ lines icotinib",
+    "num": 35,
+    "den": 66,
+    "pct": "53.0",
+    "source": "Results"
+   },
+   {
+    "label": "3+ lines placebo",
+    "num": 22,
+    "den": 69,
+    "pct": "31.9",
+    "source": "Results"
+   },
+   {
+    "label": "DFS events icotinib",
+    "num": 46,
+    "den": 66,
+    "pct": "69.7",
+    "source": "Results"
+   },
+   {
+    "label": "HRQoL icotinib",
+    "num": 52,
+    "den": 66,
+    "pct": "78.8",
+    "source": "Results"
+   },
+   {
+    "label": "HRQoL placebo",
+    "num": 52,
+    "den": 69,
+    "pct": "75.4",
+    "source": "Results"
+   },
+   {
+    "label": "TP53 icotinib",
+    "num": 27,
+    "den": 46,
+    "pct": "58.7",
+    "source": "Results"
+   },
+   {
+    "label": "ATM icotinib",
+    "num": 5,
+    "den": 46,
+    "pct": "10.9",
+    "source": "Results"
+   },
+   {
+    "label": "TP53 placebo",
+    "num": 28,
+    "den": 56,
+    "pct": "50.0",
+    "source": "Results"
+   },
+   {
+    "label": "ATR placebo",
+    "num": 7,
+    "den": 56,
+    "pct": "12.5",
+    "source": "Results"
+   },
+   {
+    "label": "BRCA1 placebo",
+    "num": 6,
+    "den": 56,
+    "pct": "10.7",
+    "source": "Results"
+   },
+   {
+    "label": "Male icotinib",
+    "num": 24,
+    "den": 66,
+    "pct": "36.4",
+    "source": "Results"
+   },
+   {
+    "label": "Male placebo",
+    "num": 32,
+    "den": 69,
+    "pct": "46.4",
+    "source": "Results"
+   },
+   {
+    "label": "ECOG 0 icotinib",
+    "num": 46,
+    "den": 66,
+    "pct": "69.7",
+    "source": "Results"
+   },
+   {
+    "label": "ECOG 0 placebo",
+    "num": 48,
+    "den": 69,
+    "pct": "69.6",
+    "source": "Results"
+   },
+   {
+    "label": "IIA icotinib",
+    "num": 22,
+    "den": 66,
+    "pct": "33.3",
+    "source": "Results"
+   },
+   {
+    "label": "IIA placebo",
+    "num": 24,
+    "den": 69,
+    "pct": "34.8",
+    "source": "Results"
+   },
+   {
+    "label": "IIB icotinib",
+    "num": 5,
+    "den": 66,
+    "pct": "7.6",
+    "source": "Results"
+   },
+   {
+    "label": "IIB placebo",
+    "num": 8,
+    "den": 69,
+    "pct": "11.6",
+    "source": "Results"
+   },
+   {
+    "label": "IIIA icotinib",
+    "num": 39,
+    "den": 66,
+    "pct": "59.1",
+    "source": "Results"
+   },
+   {
+    "label": "IIIA placebo",
+    "num": 36,
+    "den": 69,
+    "pct": "52.2",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 141
+    },
+    "rows": [
+     {
+      "sub": "icotinib",
+      "n": 68
+     },
+     {
+      "sub": "placebo",
+      "n": 73
+     }
+    ]
+   },
+   {
+    "label": "Stage icotinib",
+    "overall": {
+     "n": 66
+    },
+    "rows": [
+     {
+      "sub": "IIA",
+      "n": 22
+     },
+     {
+      "sub": "IIB",
+      "n": 5
+     },
+     {
+      "sub": "IIIA",
+      "n": 39
+     },
+     {
+      "sub": "Unknown",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "label": "Stage placebo",
+    "overall": {
+     "n": 69
+    },
+    "rows": [
+     {
+      "sub": "IIA",
+      "n": 24
+     },
+     {
+      "sub": "IIB",
+      "n": 8
+     },
+     {
+      "sub": "IIIA",
+      "n": 36
+     },
+     {
+      "sub": "Unknown",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Stage IIIA total",
+    "overall": {
+     "n": 75
+    },
+    "rows": [
+     {
+      "sub": "icotinib",
+      "n": 39
+     },
+     {
+      "sub": "placebo",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "label": "DFS events",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "icotinib",
+      "n": 46
+     },
+     {
+      "sub": "placebo",
+      "n": 49
+     }
+    ]
+   },
+   {
+    "label": "Enrolment by protocol version",
+    "overall": {
+     "n": 141
+    },
+    "rows": [
+     {
+      "sub": "after v2.0",
+      "n": 60
+     },
+     {
+      "sub": "before v2.0",
+      "n": 81
+     }
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "label": "Table 1 Sex",
+    "type": "chi2",
+    "table": [
+     [
+      24,
+      42
+     ],
+     [
+      32,
+      37
+     ]
+    ],
+    "p": "0.24",
+    "source": "Table 1"
+   }
+  ]
+ },
+ "design": [
+  {
+   "name": "timeline",
+   "timeline": {
+    "enrol_start": "2014-06",
+    "enrol_end": "2018-11",
+    "cutoff": "2024-10"
+   }
+  }
+ ]
+}

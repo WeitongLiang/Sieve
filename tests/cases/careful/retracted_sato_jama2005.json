@@ -1,0 +1,721 @@
+{
+ "paper": {
+  "id": "retracted_sato_jama2005",
+  "citation": "Sato Y et al. Effect of folate and mecobalamin on hip fractures in patients with stroke. JAMA 2005;293:1082 (retracted 2016)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Hip fracture",
+   "hr_rows": [
+    {
+     "label": "Hip fracture, adjusted RR (Cox)",
+     "hr": "0.20",
+     "lo": "0.08",
+     "hi": "0.50",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "events_arm1": 6,
+     "events_arm0": 27,
+     "events_total": 33,
+     "source": "Results p1085"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 314,
+     "events": 27,
+     "max_followup": 24,
+     "median": {
+      "value": "NR"
+     },
+     "risk_table": {
+      "times": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24
+      ],
+      "at_risk": [
+       314,
+       305,
+       298,
+       289,
+       273,
+       262,
+       251
+      ]
+     },
+     "rate": {
+      "value": "43",
+      "per": 1000,
+      "events": 27,
+      "time_units_per_year": 12
+     },
+     "source": "Fig 2A"
+    },
+    {
+     "arm": "Folate+B12",
+     "role": "arm1",
+     "n_randomized": 314,
+     "events": 6,
+     "max_followup": 24,
+     "median": {
+      "value": "NR"
+     },
+     "risk_table": {
+      "times": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24
+      ],
+      "at_risk": [
+       314,
+       310,
+       305,
+       298,
+       290,
+       285,
+       275
+      ]
+     },
+     "rate": {
+      "value": "10",
+      "per": 1000,
+      "events": 6,
+      "time_units_per_year": 12
+     },
+     "source": "Fig 2A"
+    }
+   ]
+  },
+  {
+   "name": "All fractures",
+   "contains": "Hip fracture",
+   "hr_rows": [
+    {
+     "label": "All fractures, adjusted RR (Cox)",
+     "hr": "0.24",
+     "lo": "0.11",
+     "hi": "0.53",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "events_arm1": 8,
+     "events_arm0": 32,
+     "events_total": 40,
+     "source": "Results p1085"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 314,
+     "events": 32,
+     "max_followup": 24,
+     "median": {
+      "value": "NR"
+     },
+     "risk_table": {
+      "times": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24
+      ],
+      "at_risk": [
+       314,
+       305,
+       296,
+       286,
+       271,
+       260,
+       246
+      ]
+     },
+     "source": "Fig 2B"
+    },
+    {
+     "arm": "Folate+B12",
+     "role": "arm1",
+     "n_randomized": 314,
+     "events": 8,
+     "max_followup": 24,
+     "median": {
+      "value": "NR"
+     },
+     "risk_table": {
+      "times": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24
+      ],
+      "at_risk": [
+       314,
+       309,
+       303,
+       299,
+       290,
+       280,
+       273
+      ]
+     },
+     "source": "Fig 2B"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "ratios": [
+   {
+    "label": "Hip fracture unadjusted RR",
+    "type": "rr",
+    "a": 6,
+    "n1": 314,
+    "b": 27,
+    "n0": 314,
+    "est": "0.22",
+    "lo": "0.09",
+    "hi": "0.53",
+    "source": "Results"
+   },
+   {
+    "label": "All fractures unadjusted RR",
+    "type": "rr",
+    "a": 8,
+    "n1": 314,
+    "b": 32,
+    "n0": 314,
+    "est": "0.25",
+    "lo": "0.12",
+    "hi": "0.53",
+    "source": "Results"
+   }
+  ],
+  "counts": [
+   {
+    "label": "Placebo hip fracture incidence (text 8.6% in 2 years)",
+    "num": 27,
+    "den": 314,
+    "pct": "8.6",
+    "source": "Discussion"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Placebo dropouts",
+    "overall": {
+     "n": 36
+    },
+    "rows": [
+     {
+      "sub": "nonadherence",
+      "n": 8
+     },
+     {
+      "sub": "lost",
+      "n": 9
+     },
+     {
+      "sub": "illness",
+      "n": 7
+     },
+     {
+      "sub": "death",
+      "n": 12
+     }
+    ],
+    "source": "Fig 1"
+   },
+   {
+    "label": "Treatment dropouts",
+    "overall": {
+     "n": 33
+    },
+    "rows": [
+     {
+      "sub": "nonadherence",
+      "n": 6
+     },
+     {
+      "sub": "lost",
+      "n": 8
+     },
+     {
+      "sub": "illness",
+      "n": 5
+     },
+     {
+      "sub": "death",
+      "n": 14
+     }
+    ],
+    "source": "Fig 1"
+   },
+   {
+    "label": "Placebo arm",
+    "overall": {
+     "n": 314
+    },
+    "rows": [
+     {
+      "sub": "completed",
+      "n": 278
+     },
+     {
+      "sub": "dropped",
+      "n": 36
+     }
+    ],
+    "source": "Fig 1"
+   },
+   {
+    "label": "Treatment arm",
+    "overall": {
+     "n": 314
+    },
+    "rows": [
+     {
+      "sub": "completed",
+      "n": 281
+     },
+     {
+      "sub": "dropped",
+      "n": 33
+     }
+    ],
+    "source": "Fig 1"
+   },
+   {
+    "label": "Placebo leaving the hip risk set by 24 mo",
+    "overall": {
+     "n": 63
+    },
+    "rows": [
+     {
+      "sub": "hip fractures",
+      "n": 27
+     },
+     {
+      "sub": "dropouts",
+      "n": 36
+     }
+    ],
+    "source": "Fig 1 + Fig 2A (314-251)"
+   },
+   {
+    "label": "Treatment leaving the hip risk set by 24 mo",
+    "overall": {
+     "n": 39
+    },
+    "rows": [
+     {
+      "sub": "hip fractures",
+      "n": 6
+     },
+     {
+      "sub": "dropouts",
+      "n": 33
+     }
+    ],
+    "source": "Fig 1 + Fig 2A (314-275)"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Placebo",
+   "Folate+B12"
+  ],
+  "n": [
+   314,
+   314
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "71.2",
+      "sd": "4.2"
+     },
+     {
+      "mean": "71.6",
+      "sd": "5.1"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Duration of illness, mo",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "16.9",
+      "sd": "3.6"
+     },
+     {
+      "mean": "16.9",
+      "sd": "4.4"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Barthel Index",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "67",
+      "sd": "16"
+     },
+     {
+      "mean": "68",
+      "sd": "16"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     100
+    ]
+   },
+   {
+    "name": "Hemiplegia hand",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.5",
+      "sd": "1.3"
+     },
+     {
+      "mean": "4.5",
+      "sd": "1.3"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     6
+    ]
+   },
+   {
+    "name": "Hemiplegia leg",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.5",
+      "sd": "1.5"
+     },
+     {
+      "mean": "4.5",
+      "sd": "1.4"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     6
+    ]
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "22.3",
+      "sd": "1.9"
+     },
+     {
+      "mean": "22.3",
+      "sd": "1.6"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BMD hemiplegic",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.30",
+      "sd": "0.24"
+     },
+     {
+      "mean": "2.30",
+      "sd": "0.25"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "T score hemiplegic",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "-2.9",
+      "sd": "1.0"
+     },
+     {
+      "mean": "-2.9",
+      "sd": "1.0"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BMD intact",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.41",
+      "sd": "0.24"
+     },
+     {
+      "mean": "2.42",
+      "sd": "0.24"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "T score intact",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "-1.8",
+      "sd": "1.0"
+     },
+     {
+      "mean": "-1.8",
+      "sd": "0.9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Homocysteine",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "19.9",
+      "sd": "20.4"
+     },
+     {
+      "mean": "19.9",
+      "sd": "21.3"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Cobalamin",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "590",
+      "sd": "332"
+     },
+     {
+      "mean": "606",
+      "sd": "382"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Folate",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.4",
+      "sd": "1.5"
+     },
+     {
+      "mean": "2.4",
+      "sd": "1.5"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Female",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Female",
+      "counts": [
+       169,
+       169
+      ],
+      "pcts": [
+       "53.8",
+       "53.8"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Stroke type",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "Lacunar",
+      "counts": [
+       217,
+       212
+      ]
+     },
+     {
+      "level": "Atherothrombotic",
+      "counts": [
+       97,
+       102
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Fallers",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Fallers",
+      "counts": [
+       70,
+       70
+      ],
+      "pcts": [
+       "22",
+       "22"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hypertension",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hypertension",
+      "counts": [
+       182,
+       175
+      ],
+      "pcts": [
+       "58",
+       "56"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Diabetes",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Diabetes",
+      "counts": [
+       70,
+       68
+      ],
+      "pcts": [
+       "22",
+       "22"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hypercholesterolemia",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hypercholesterolemia",
+      "counts": [
+       59,
+       59
+      ],
+      "pcts": [
+       "19",
+       "19"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Current smoker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Current smoker",
+      "counts": [
+       64,
+       64
+      ],
+      "pcts": [
+       "20",
+       "20"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Previous vascular event",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Previous vascular event",
+      "counts": [
+       62,
+       58
+      ],
+      "pcts": [
+       "20",
+       "18"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ },
+ "design": [
+  {
+   "name": "timeline",
+   "timeline": {
+    "enrol_start": "2000-04",
+    "enrol_end": "2001-05",
+    "cutoff": "2003-05",
+    "all_followed_months": 24
+   }
+  }
+ ]
+}

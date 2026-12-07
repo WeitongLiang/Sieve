@@ -1,0 +1,298 @@
+{
+  "paper": {
+    "id": "PMC9526592",
+    "citation": "TEVAR + BMT in acute uncomplicated TBAD, Dis Markers 2022:2380412",
+    "status": "retracted",
+    "extraction": "careful (AI, JATS text; Table 3 values from text; KM figure not available)"
+  },
+  "grade": {
+    "level": 3,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 3,
+      "reporting_error_rate": 0.333,
+      "outcome_incompatible_items": 1,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 0.17910393540301972,
+      "soft_flag_items": 2
+    },
+    "reasons": [
+      "1 T1 item plus soft / inferred-premise signals on >=2 other items"
+    ],
+    "outcome_tierA_items": [
+      "KM: OS"
+    ],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 3,
+    "tierB_bonferroni_p": 0.17910393540301972,
+    "n_tierC_flags": 2,
+    "coverage": {
+      "info.km": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 9,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 3,
+        "not_applicable": 0
+      },
+      "C.manual": {
+        "run": 2,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "info.km.landmark_vs_events",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS / Control (BMT)",
+      "message": ">= 4 events must occur after t=12.",
+      "details": {
+        "t": 12,
+        "max_events_by_t": 11,
+        "events_total": 15,
+        "min_events_after_t": 4
+      }
+    },
+    {
+      "check": "A.km.median_vs_landmark",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "OS / Control (BMT)",
+      "message": "Median survival stated as reached by 24, yet S(24) >= 0.6667 > 0.5.",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "info.km.landmark_vs_events",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS / Study (TEVAR+BMT)",
+      "message": ">= 2 events must occur after t=12.",
+      "details": {
+        "t": 12,
+        "max_events_by_t": 4,
+        "events_total": 6,
+        "min_events_after_t": 2
+      }
+    },
+    {
+      "check": "A.km.median_vs_landmark",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "OS / Study (TEVAR+BMT)",
+      "message": "Median survival stated as reached by 24, yet S(24) >= 0.8667 > 0.5.",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival 1 y control (34/45)",
+      "message": "34/45 = 75.556% matches 75.56%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival 1 y study (41/45)",
+      "message": "41/45 = 91.111% matches 91.11%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival 2 y control (30/45)",
+      "message": "30/45 = 66.667% matches 66.67%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival 2 y study (39/45)",
+      "message": "39/45 = 86.667% matches 86.67%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Adverse reactions control",
+      "message": "6/45 = 13.333% matches 13.33%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Adverse reactions study (text: 4/45)",
+      "message": "4/45 = 8.889% but printed 20.00%.",
+      "alternative_explanations": [
+        "numerator(s) [9] fit the printed % with den 45",
+        "typographical error"
+      ],
+      "source": "Results 3.2",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Endoleak study (Discussion 8.89%)",
+      "message": "4/45 = 8.889% matches 8.89%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Adverse reactions control: 0 endoleak + 4 + 3 poor perfusion vs total 6",
+      "message": "Subgroup n sum to 7, overall is 6.",
+      "margin": -1,
+      "alternative_explanations": [
+        "missing-category row omitted",
+        "different analysis population"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Adverse reactions study: 4 endoleak + 2 + 1 + 1 vs total 4",
+      "message": "Subgroup n sum to 8, overall is 4.",
+      "margin": -4,
+      "alternative_explanations": [
+        "missing-category row omitted",
+        "different analysis population"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 1 variables: p(too similar)=0.897, p(too different)=0.105",
+      "p_value": 0.21022256404878004,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.10263,
+              0.10511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_similar",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Exact conditional similarity over 3 binary variables: Fisher p(too similar) = 0.982; 0 variable(s) with p < 0.1",
+      "p_value": 0.9816349319329595,
+      "assumptions": [
+        "simple randomisation (not stratified on these variables)",
+        "independent variables",
+        "exact hypergeometric p, conditional on margins (super-uniform)"
+      ],
+      "alternative_explanations": [
+        "stratified / minimised allocation on these variables",
+        "correlated variables"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Male",
+            0.9444
+          ],
+          [
+            "Smoker",
+            0.6182
+          ],
+          [
+            "Hypertension",
+            0.9893
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_different",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Bonferroni over 3 categorical variables: p(any too different) = 0.0597",
+      "p_value": 0.059701311801006574,
+      "assumptions": [
+        "Pearson chi-square approximation",
+        "similarity tail not tested for categorical (TODO: exact/mid-p)"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Male",
+            0.08969
+          ],
+          [
+            "Smoker",
+            0.51168
+          ],
+          [
+            "Hypertension",
+            0.0199
+          ]
+        ]
+      }
+    },
+    {
+      "check": "C.manual.other",
+      "tier": "C",
+      "status": "flag",
+      "item": "Sample size",
+      "message": "Sample-size sentence ('detect a 3-point difference ... power 0.8') is generic and identical in wording to another Disease Markers paper in this set (PMC9484925, periodontitis), and does not fit a survival endpoint.",
+      "evidence": "soft"
+    },
+    {
+      "check": "C.manual.km_shape",
+      "tier": "C",
+      "status": "flag",
+      "item": "Median survival",
+      "message": "Text states both groups 'reached the median survival time', but 2-year survival is 66.67% and 86.67% with all patients followed 2 years.",
+      "evidence": "soft"
+    }
+  ]
+}

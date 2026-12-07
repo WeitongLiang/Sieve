@@ -1,0 +1,83 @@
+{
+ "paper": {
+  "id": "control_azithro_nejm2011",
+  "citation": "Albert RK et al. Azithromycin for prevention of COPD exacerbations. NEJM 2011;365:689",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "Time-to-first-event",
+   "hr_rows": [
+    {
+     "label": "Time to first AECOPD (abstract)",
+     "hr": "0.73",
+     "lo": "0.63",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Abstract",
+     "p_value": "<0.001"
+    },
+    {
+     "label": "First hospitalisation any cause",
+     "hr": "0.94",
+     "lo": "0.76",
+     "hi": "1.15",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.52"
+    },
+    {
+     "label": "First COPD hospitalisation",
+     "hr": "0.82",
+     "lo": "0.64",
+     "hi": "1.07",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.15"
+    },
+    {
+     "label": "First ED/urgent visit",
+     "hr": "0.81",
+     "lo": "0.63",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.09"
+    },
+    {
+     "label": "First unscheduled office visit",
+     "hr": "0.85",
+     "lo": "0.74",
+     "hi": "0.98",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.02"
+    },
+    {
+     "label": "First intubation",
+     "hr": "0.79",
+     "lo": "0.04",
+     "hi": "1.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.56"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": []
+ }
+}

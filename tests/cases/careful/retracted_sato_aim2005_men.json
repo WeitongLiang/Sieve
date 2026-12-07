@@ -1,0 +1,307 @@
+{
+ "paper": {
+  "id": "retracted_sato_aim2005_men",
+  "citation": "Sato Y et al. Risedronate for prevention of hip fracture in men >=65 after stroke. Arch Intern Med 2005;165:1743 (retracted 2016)",
+  "set": "retracted"
+ },
+ "consistency": {
+  "ratios": [
+   {
+    "label": "Hip fracture RR (crude reading, ITT n=140)",
+    "type": "rr",
+    "a": 2,
+    "n1": 140,
+    "b": 10,
+    "n0": 140,
+    "est": "0.19",
+    "lo": "0.04",
+    "hi": "0.89",
+    "source": "Abstract/Results"
+   }
+  ],
+  "counts": [
+   {
+    "label": "Fell >=1 during study, risedronate",
+    "num": 28,
+    "den": 140,
+    "pct": "20"
+   },
+   {
+    "label": "Fell twice or more among fallers, risedronate",
+    "num": 15,
+    "den": 28,
+    "pct": "80"
+   },
+   {
+    "label": "Fell >=1, placebo",
+    "num": 29,
+    "den": 140,
+    "pct": "21"
+   },
+   {
+    "label": "Fell twice or more among fallers, placebo",
+    "num": 15,
+    "den": 29,
+    "pct": "79"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Risedronate arm",
+    "overall": {
+     "n": 140
+    },
+    "rows": [
+     {
+      "sub": "analysed",
+      "n": 134
+     },
+     {
+      "sub": "excluded",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "Placebo arm",
+    "overall": {
+     "n": 140
+    },
+    "rows": [
+     {
+      "sub": "analysed",
+      "n": 133
+     },
+     {
+      "sub": "excluded",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "label": "Risedronate exclusions",
+    "overall": {
+     "n": 6
+    },
+    "rows": [
+     {
+      "sub": "death/illness",
+      "n": 1
+     },
+     {
+      "sub": "noncompliance",
+      "n": 3
+     },
+     {
+      "sub": "lost",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Placebo exclusions",
+    "overall": {
+     "n": 7
+    },
+    "rows": [
+     {
+      "sub": "death/illness",
+      "n": 2
+     },
+     {
+      "sub": "noncompliance",
+      "n": 3
+     },
+     {
+      "sub": "lost",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Assessed",
+    "overall": {
+     "n": 312
+    },
+    "rows": [
+     {
+      "sub": "randomised",
+      "n": 280
+     },
+     {
+      "sub": "excluded",
+      "n": 32
+     }
+    ]
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Placebo",
+   "Risedronate"
+  ],
+  "n": [
+   140,
+   140
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "76.3",
+      "sd": "4.4"
+     },
+     {
+      "mean": "76.3",
+      "sd": "5.3"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Duration of illness, d",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "90",
+      "sd": "0.5"
+     },
+     {
+      "mean": "90",
+      "sd": "0.7"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Barthel index",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "65.3",
+      "sd": "21.1"
+     },
+     {
+      "mean": "65.3",
+      "sd": "20.2"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     100
+    ]
+   },
+   {
+    "name": "SSS arm",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "3.5",
+      "sd": "1.5"
+     },
+     {
+      "mean": "3.5",
+      "sd": "1.2"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     6
+    ]
+   },
+   {
+    "name": "SSS leg",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "3.7",
+      "sd": "1.1"
+     },
+     {
+      "mean": "3.7",
+      "sd": "1.3"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     6
+    ]
+   },
+   {
+    "name": "BMD hemiplegic",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.49",
+      "sd": "0.18"
+     },
+     {
+      "mean": "2.49",
+      "sd": "0.17"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BMD nonhemiplegic",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.54",
+      "sd": "0.18"
+     },
+     {
+      "mean": "2.54",
+      "sd": "0.18"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Faller",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Faller",
+      "counts": [
+       26,
+       28
+      ],
+      "pcts": [
+       "19",
+       "20"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Stroke type",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "Bleeding",
+      "counts": [
+       42,
+       44
+      ]
+     },
+     {
+      "level": "Infarction",
+      "counts": [
+       98,
+       96
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1006 @@
+{
+ "paper": {
+  "id": "retracted_bezwoda_jco1995",
+  "citation": "Bezwoda WR, Seymour L, Dansey RD. High-dose chemotherapy with hematopoietic rescue as primary treatment for metastatic breast cancer: a randomized trial. JCO 1995;13:2483 (retracted 2001)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Overall survival",
+   "arms": [
+    {
+     "arm": "CNV",
+     "n_randomized": 45,
+     "median": {
+      "value": "45"
+     },
+     "source": "Results / Fig 2"
+    },
+    {
+     "arm": "HD-CNV",
+     "n_randomized": 45,
+     "median": {
+      "value": "90"
+     },
+     "source": "Results / Fig 2"
+    }
+   ]
+  },
+  {
+   "name": "Response duration",
+   "arms": [
+    {
+     "arm": "CNV",
+     "n_randomized": 24,
+     "median": {
+      "value": "34"
+     }
+    },
+    {
+     "arm": "HD-CNV",
+     "n_randomized": 43,
+     "median": {
+      "value": "80"
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Table 4 Soft tissue/node HD-CNV",
+    "num": 28,
+    "den": 45,
+    "pct": "62",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Soft tissue/node CNV",
+    "num": 27,
+    "den": 45,
+    "pct": "60",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Bone HD-CNV",
+    "num": 18,
+    "den": 45,
+    "pct": "40",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Bone CNV",
+    "num": 10,
+    "den": 45,
+    "pct": "22",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Lung and pleura HD-CNV",
+    "num": 15,
+    "den": 45,
+    "pct": "33",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Lung and pleura CNV",
+    "num": 16,
+    "den": 45,
+    "pct": "35",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Liver HD-CNV",
+    "num": 12,
+    "den": 45,
+    "pct": "27",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Liver CNV",
+    "num": 11,
+    "den": 45,
+    "pct": "24",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Other viscera HD-CNV",
+    "num": 6,
+    "den": 45,
+    "pct": "13",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 Other viscera CNV",
+    "num": 7,
+    "den": 45,
+    "pct": "16",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 CNS HD-CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 4 CNS CNV",
+    "num": 0,
+    "den": 45,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "Table 5 CR HD-CNV",
+    "num": 23,
+    "den": 45,
+    "pct": "51",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 5 CR CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 5 PR HD-CNV",
+    "num": 20,
+    "den": 45,
+    "pct": "44",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 5 PR CNV",
+    "num": 22,
+    "den": 45,
+    "pct": "49",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 5 Progression HD-CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 5 Progression CNV",
+    "num": 21,
+    "den": 45,
+    "pct": "47",
+    "source": "Table 5"
+   },
+   {
+    "label": "Table 6 Soft tissue CR HD-CNV",
+    "num": 28,
+    "den": 28,
+    "pct": "100",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Soft tissue CR CNV",
+    "num": 4,
+    "den": 27,
+    "pct": "15",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Soft tissue PR CNV",
+    "num": 20,
+    "den": 27,
+    "pct": "74",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Bone CR HD-CNV",
+    "num": 4,
+    "den": 18,
+    "pct": "22",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Bone PR HD-CNV",
+    "num": 14,
+    "den": 18,
+    "pct": "78",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Bone PR CNV",
+    "num": 6,
+    "den": 10,
+    "pct": "60",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Liver CR HD-CNV",
+    "num": 10,
+    "den": 12,
+    "pct": "83",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Liver PR HD-CNV",
+    "num": 2,
+    "den": 12,
+    "pct": "17",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Liver PR CNV",
+    "num": 3,
+    "den": 11,
+    "pct": "37",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Lung and pleura CR HD-CNV",
+    "num": 15,
+    "den": 15,
+    "pct": "100",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Lung and pleura CR CNV",
+    "num": 1,
+    "den": 16,
+    "pct": "2",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Lung and pleura PR CNV",
+    "num": 10,
+    "den": 16,
+    "pct": "63",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Other CR HD-CNV",
+    "num": 4,
+    "den": 8,
+    "pct": "50",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Other PR HD-CNV",
+    "num": 4,
+    "den": 8,
+    "pct": "50",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 6 Other PR CNV",
+    "num": 4,
+    "den": 7,
+    "pct": "57",
+    "source": "Table 6 (denominator from Table 4)"
+   },
+   {
+    "label": "Table 8 Hematologic >grade 2 HD-CNV",
+    "num": 54,
+    "den": 45,
+    "pct": "100",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Hematologic >grade 2 CNV",
+    "num": 19,
+    "den": 45,
+    "pct": "42",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Nausea HD-CNV",
+    "num": 45,
+    "den": 45,
+    "pct": "100",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Nausea CNV",
+    "num": 31,
+    "den": 45,
+    "pct": "69",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Vomiting HD-CNV",
+    "num": 36,
+    "den": 45,
+    "pct": "80",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Vomiting CNV",
+    "num": 26,
+    "den": 45,
+    "pct": "58",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Mucositis HD-CNV",
+    "num": 30,
+    "den": 45,
+    "pct": "67",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Mucositis CNV",
+    "num": 4,
+    "den": 45,
+    "pct": "9",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Alopecia HD-CNV",
+    "num": 45,
+    "den": 45,
+    "pct": "100",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Alopecia CNV",
+    "num": 19,
+    "den": 45,
+    "pct": "42",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Cystitis HD-CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Cystitis CNV",
+    "num": 3,
+    "den": 45,
+    "pct": "7",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Neutropenic fever HD-CNV",
+    "num": 31,
+    "den": 45,
+    "pct": "69",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Neutropenic fever CNV",
+    "num": 6,
+    "den": 45,
+    "pct": "13",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Hemorrhage HD-CNV",
+    "num": 6,
+    "den": 45,
+    "pct": "13",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Hemorrhage CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Cardiac toxicity HD-CNV",
+    "num": 3,
+    "den": 45,
+    "pct": "7",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Cardiac toxicity CNV",
+    "num": 3,
+    "den": 45,
+    "pct": "7",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Death HD-CNV",
+    "num": 1,
+    "den": 45,
+    "pct": "2",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Death CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 RBC transfusion HD-CNV",
+    "num": 36,
+    "den": 45,
+    "pct": "80",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 RBC transfusion CNV",
+    "num": 4,
+    "den": 45,
+    "pct": "9",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Platelet transfusion HD-CNV",
+    "num": 36,
+    "den": 45,
+    "pct": "80",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Platelet transfusion CNV",
+    "num": 2,
+    "den": 45,
+    "pct": "4",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Antibiotic prophylaxis HD-CNV",
+    "num": 45,
+    "den": 45,
+    "pct": "100",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Antibiotic prophylaxis CNV",
+    "num": 4,
+    "den": 45,
+    "pct": "9",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Treatment of neutropenic fever HD-CNV",
+    "num": 31,
+    "den": 45,
+    "pct": "69",
+    "source": "Table 8"
+   },
+   {
+    "label": "Table 8 Treatment of neutropenic fever CNV",
+    "num": 6,
+    "den": 45,
+    "pct": "13",
+    "source": "Table 8"
+   },
+   {
+    "label": "Abstract overall response HD-CNV",
+    "num": 43,
+    "den": 45,
+    "pct": "95",
+    "source": "Abstract"
+   },
+   {
+    "label": "Abstract CR HD-CNV",
+    "num": 23,
+    "den": 45,
+    "pct": "51",
+    "source": "Abstract"
+   },
+   {
+    "label": "Abstract response CNV",
+    "num": 24,
+    "den": 45,
+    "pct": "53",
+    "source": "Abstract"
+   },
+   {
+    "label": "CR with bone metastases HD-CNV",
+    "num": 4,
+    "den": 18,
+    "pct": "22",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Table 5 HD-CNV responses",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 23
+     },
+     {
+      "sub": "PR",
+      "n": 20
+     },
+     {
+      "sub": "Prog",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Table 5 CNV responses",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 2
+     },
+     {
+      "sub": "PR",
+      "n": 22
+     },
+     {
+      "sub": "Prog",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "label": "Abstract responders HD-CNV",
+    "overall": {
+     "n": 43
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 23
+     },
+     {
+      "sub": "PR",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "label": "Abstract responders CNV",
+    "overall": {
+     "n": 24
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 2
+     },
+     {
+      "sub": "PR",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "label": "HD-CNV cycles",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "one cycle",
+      "n": 9
+     },
+     {
+      "sub": "two cycles",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "label": "HD-CNV one cycle reasons",
+    "overall": {
+     "n": 9
+    },
+    "rows": [
+     {
+      "sub": "refused",
+      "n": 5
+     },
+     {
+      "sub": "slow recovery",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "label": "HD-CNV two-cycle doses",
+    "overall": {
+     "n": 36
+    },
+    "rows": [
+     {
+      "sub": "35 mg/m2",
+      "n": 14
+     },
+     {
+      "sub": "45 mg/m2",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "label": "CNV <6 cycles",
+    "overall": {
+     "n": 21
+    },
+    "rows": [
+     {
+      "sub": "2",
+      "n": 2
+     },
+     {
+      "sub": "3",
+      "n": 6
+     },
+     {
+      "sub": "4",
+      "n": 7
+     },
+     {
+      "sub": "5",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "CNV responders cycles",
+    "overall": {
+     "n": 24
+    },
+    "rows": [
+     {
+      "sub": "6",
+      "n": 12
+     },
+     {
+      "sub": "8",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "label": "CNV arm",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "<6 cycles",
+      "n": 21
+     },
+     {
+      "sub": "responders",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "label": "Table 6 HD-CNV soft tissue",
+    "overall": {
+     "n": 28
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 28
+     },
+     {
+      "sub": "PR",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "label": "Table 6 HD-CNV bone",
+    "overall": {
+     "n": 18
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 4
+     },
+     {
+      "sub": "PR",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "label": "Table 6 HD-CNV liver",
+    "overall": {
+     "n": 12
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 10
+     },
+     {
+      "sub": "PR",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Table 6 HD-CNV lung",
+    "overall": {
+     "n": 15
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 15
+     },
+     {
+      "sub": "PR",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "label": "Table 6 HD-CNV other",
+    "overall": {
+     "n": 8
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 4
+     },
+     {
+      "sub": "PR",
+      "n": 4
+     }
+    ]
+   }
+  ],
+  "prop_cis": [
+   {
+    "label": "CR rate HD-CNV 23/45 (95% CI 36% to 65%)",
+    "x": 23,
+    "n": 45,
+    "lo": "36",
+    "hi": "65",
+    "source": "Results p2485"
+   },
+   {
+    "label": "CR rate CNV 2/45 (95% CI 2% to 7%)",
+    "x": 2,
+    "n": 45,
+    "lo": "2",
+    "hi": "7",
+    "source": "Results p2485"
+   }
+  ]
+ },
+ "count_outcomes": [
+  {
+   "name": "Metastatic sites per patient",
+   "source": "Table 4",
+   "count_type": "other",
+   "arms": [
+    {
+     "arm": "HD-CNV",
+     "n": 45,
+     "total_events": 81,
+     "mean": "1.8",
+     "n_any": 45,
+     "max": "6"
+    },
+    {
+     "arm": "CNV",
+     "n": 45,
+     "total_events": 71,
+     "mean": "1.6",
+     "n_any": 45,
+     "max": "6"
+    }
+   ]
+  },
+  {
+   "name": "Treatment cycles per patient",
+   "source": "Results / Table 7",
+   "count_type": "other",
+   "arms": [
+    {
+     "arm": "HD-CNV",
+     "n": 45,
+     "total_events": 81,
+     "mean": "1.8",
+     "n_any": 45,
+     "max": "2"
+    },
+    {
+     "arm": "CNV",
+     "n": 45,
+     "total_events": 248,
+     "mean": "5.5",
+     "n_any": 45,
+     "max": "8"
+    }
+   ]
+  }
+ ],
+ "baseline": {
+  "arms": [
+   "HD-CNV",
+   "CNV"
+  ],
+  "n": [
+   45,
+   45
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "37.3",
+      "sd": "3.4"
+     },
+     {
+      "mean": "38.1",
+      "sd": "4.1"
+     }
+    ],
+    "bounds": [
+     18,
+     50
+    ],
+    "source": "Table 3"
+   },
+   {
+    "name": "Performance status",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "0",
+      "counts": [
+       39,
+       39
+      ],
+      "pcts": [
+       "87",
+       "87"
+      ]
+     },
+     {
+      "level": "2",
+      "counts": [
+       6,
+       6
+      ],
+      "pcts": [
+       "13",
+       "13"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Menopausal status",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "Pre",
+      "counts": [
+       34,
+       32
+      ],
+      "pcts": [
+       "76",
+       "71"
+      ]
+     },
+     {
+      "level": "Post",
+      "counts": [
+       11,
+       13
+      ],
+      "pcts": [
+       "24",
+       "29"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Estrogen receptor",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "Positive",
+      "counts": [
+       12,
+       17
+      ],
+      "pcts": [
+       "27",
+       "38"
+      ]
+     },
+     {
+      "level": "Negative",
+      "counts": [
+       24,
+       16
+      ],
+      "pcts": [
+       "53",
+       "35"
+      ]
+     },
+     {
+      "level": "Unknown",
+      "counts": [
+       9,
+       12
+      ],
+      "pcts": [
+       "20",
+       "27"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Prior adjuvant chemotherapy",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       25,
+       26
+      ],
+      "pcts": [
+       "56",
+       "58"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Prior hormonal therapy",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       6,
+       4
+      ],
+      "pcts": [
+       "13",
+       "9"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "design": [
+  {
+   "name": "timeline",
+   "timeline": {
+    "enrol_start": "1991-01",
+    "enrol_end": "1993-02",
+    "cutoff": "1994-10"
+   }
+  }
+ ],
+ "manual_review": []
+}

@@ -1,0 +1,1224 @@
+{
+ "paper": {
+  "id": "control_PMC13653501",
+  "citation": "Integrated AF management with digital health (mAFA-II + MIRACLE-AF pooled IPD), PMC13653501",
+  "set": "control"
+ },
+ "consistency": {
+  "counts": [
+   {
+    "label": "Male control",
+    "num": 1335,
+    "den": 2193,
+    "pct": "60.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Male intervention",
+    "num": 1306,
+    "den": 2170,
+    "pct": "60.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker control",
+    "num": 290,
+    "den": 2193,
+    "pct": "13.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker intervention",
+    "num": 254,
+    "den": 2170,
+    "pct": "11.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Paroxysmal AF control",
+    "num": 700,
+    "den": 2193,
+    "pct": "31.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Paroxysmal AF intervention",
+    "num": 710,
+    "den": 2170,
+    "pct": "32.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertension control",
+    "num": 1406,
+    "den": 2193,
+    "pct": "64.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertension intervention",
+    "num": 1354,
+    "den": 2170,
+    "pct": "62.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes mellitus control",
+    "num": 467,
+    "den": 2193,
+    "pct": "21.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes mellitus intervention",
+    "num": 473,
+    "den": 2170,
+    "pct": "21.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Chronic kidney disease control",
+    "num": 267,
+    "den": 2193,
+    "pct": "12.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Chronic kidney disease intervention",
+    "num": 221,
+    "den": 2170,
+    "pct": "10.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure control",
+    "num": 388,
+    "den": 2193,
+    "pct": "17.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure intervention",
+    "num": 387,
+    "den": 2170,
+    "pct": "17.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Coronary artery disease control",
+    "num": 734,
+    "den": 2193,
+    "pct": "33.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Coronary artery disease intervention",
+    "num": 646,
+    "den": 2170,
+    "pct": "29.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Peripheral artery disease control",
+    "num": 189,
+    "den": 2193,
+    "pct": "8.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Peripheral artery disease intervention",
+    "num": 191,
+    "den": 2170,
+    "pct": "8.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver dysfunction control",
+    "num": 102,
+    "den": 2193,
+    "pct": "4.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver dysfunction intervention",
+    "num": 131,
+    "den": 2170,
+    "pct": "6.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Dilated cardiomyopathy control",
+    "num": 76,
+    "den": 2193,
+    "pct": "3.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Dilated cardiomyopathy intervention",
+    "num": 55,
+    "den": 2170,
+    "pct": "2.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertrophic cardiomyopathy control",
+    "num": 31,
+    "den": 2193,
+    "pct": "1.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertrophic cardiomyopathy intervention",
+    "num": 28,
+    "den": 2170,
+    "pct": "1.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior ischaemic stroke control",
+    "num": 305,
+    "den": 2193,
+    "pct": "13.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior ischaemic stroke intervention",
+    "num": 277,
+    "den": 2170,
+    "pct": "12.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior systemic embolism control",
+    "num": 59,
+    "den": 2193,
+    "pct": "2.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior systemic embolism intervention",
+    "num": 56,
+    "den": 2170,
+    "pct": "2.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior intracranial bleeding control",
+    "num": 39,
+    "den": 2193,
+    "pct": "1.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior intracranial bleeding intervention",
+    "num": 25,
+    "den": 2170,
+    "pct": "1.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior other major bleeding control",
+    "num": 68,
+    "den": 2193,
+    "pct": "3.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior other major bleeding intervention",
+    "num": 55,
+    "den": 2170,
+    "pct": "2.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior catheter ablation control",
+    "num": 173,
+    "den": 2193,
+    "pct": "7.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior catheter ablation intervention",
+    "num": 184,
+    "den": 2170,
+    "pct": "8.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior pacemaker control",
+    "num": 87,
+    "den": 2193,
+    "pct": "4.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Prior pacemaker intervention",
+    "num": 81,
+    "den": 2170,
+    "pct": "3.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Warfarin control",
+    "num": 194,
+    "den": 2193,
+    "pct": "8.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Warfarin intervention",
+    "num": 100,
+    "den": 2170,
+    "pct": "4.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Dabigatran control",
+    "num": 416,
+    "den": 2193,
+    "pct": "19.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Dabigatran intervention",
+    "num": 805,
+    "den": 2170,
+    "pct": "37.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Rivaroxaban control",
+    "num": 256,
+    "den": 2193,
+    "pct": "11.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Rivaroxaban intervention",
+    "num": 240,
+    "den": 2170,
+    "pct": "11.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Aspirin control",
+    "num": 388,
+    "den": 2193,
+    "pct": "17.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Aspirin intervention",
+    "num": 249,
+    "den": 2170,
+    "pct": "11.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Clopidogrel control",
+    "num": 133,
+    "den": 2193,
+    "pct": "6.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Clopidogrel intervention",
+    "num": 89,
+    "den": 2170,
+    "pct": "4.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Propafenone control",
+    "num": 52,
+    "den": 2193,
+    "pct": "2.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Propafenone intervention",
+    "num": 33,
+    "den": 2170,
+    "pct": "1.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Amiodarone control",
+    "num": 82,
+    "den": 2193,
+    "pct": "3.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Amiodarone intervention",
+    "num": 200,
+    "den": 2170,
+    "pct": "9.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Beta-blockers control",
+    "num": 417,
+    "den": 2193,
+    "pct": "19.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Beta-blockers intervention",
+    "num": 612,
+    "den": 2170,
+    "pct": "28.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Digoxin control",
+    "num": 164,
+    "den": 2193,
+    "pct": "7.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Digoxin intervention",
+    "num": 178,
+    "den": 2170,
+    "pct": "8.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACEIs/ARBs control",
+    "num": 532,
+    "den": 2193,
+    "pct": "24.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACEIs/ARBs intervention",
+    "num": 580,
+    "den": 2170,
+    "pct": "26.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Calcium antagonists control",
+    "num": 357,
+    "den": 2193,
+    "pct": "16.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Calcium antagonists intervention",
+    "num": 414,
+    "den": 2170,
+    "pct": "19.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diuretics control",
+    "num": 423,
+    "den": 2193,
+    "pct": "19.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diuretics intervention",
+    "num": 310,
+    "den": 2170,
+    "pct": "14.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Statins control",
+    "num": 607,
+    "den": 2193,
+    "pct": "27.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Statins intervention",
+    "num": 695,
+    "den": 2170,
+    "pct": "32.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Nitrates control",
+    "num": 284,
+    "den": 2193,
+    "pct": "13.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Nitrates intervention",
+    "num": 229,
+    "den": 2170,
+    "pct": "10.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Gastric antiacid drugs control",
+    "num": 220,
+    "den": 2193,
+    "pct": "10.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Gastric antiacid drugs intervention",
+    "num": 139,
+    "den": 2170,
+    "pct": "6.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Primary endpoint control",
+    "num": 159,
+    "den": 2193,
+    "pct": "7.3",
+    "source": "Results"
+   },
+   {
+    "label": "Primary endpoint intervention",
+    "num": 100,
+    "den": 2170,
+    "pct": "4.6",
+    "source": "Results"
+   },
+   {
+    "label": "Male overall",
+    "num": 2641,
+    "den": 4363,
+    "pct": "60.5",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Pooled population",
+    "overall": {
+     "n": 4363
+    },
+    "rows": [
+     {
+      "sub": "control",
+      "n": 2193
+     },
+     {
+      "sub": "intervention",
+      "n": 2170
+     }
+    ],
+    "source": "Results"
+   },
+   {
+    "label": "Male",
+    "overall": {
+     "n": 2641
+    },
+    "rows": [
+     {
+      "sub": "control",
+      "n": 1335
+     },
+     {
+      "sub": "intervention",
+      "n": 1306
+     }
+    ],
+    "source": "Results"
+   }
+  ],
+  "tests": [
+   {
+    "label": "Table 1 Male",
+    "type": "chi2",
+    "table": [
+     [
+      1335,
+      858
+     ],
+     [
+      1306,
+      864
+     ]
+    ],
+    "p": "0.663",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Current smoker",
+    "type": "chi2",
+    "table": [
+     [
+      290,
+      1903
+     ],
+     [
+      254,
+      1916
+     ]
+    ],
+    "p": "0.141",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Paroxysmal AF",
+    "type": "chi2",
+    "table": [
+     [
+      700,
+      1493
+     ],
+     [
+      710,
+      1460
+     ]
+    ],
+    "p": "0.595",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Hypertension",
+    "type": "chi2",
+    "table": [
+     [
+      1406,
+      787
+     ],
+     [
+      1354,
+      816
+     ]
+    ],
+    "p": "0.252",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Diabetes mellitus",
+    "type": "chi2",
+    "table": [
+     [
+      467,
+      1726
+     ],
+     [
+      473,
+      1697
+     ]
+    ],
+    "p": "0.714",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Chronic kidney disease",
+    "type": "chi2",
+    "table": [
+     [
+      267,
+      1926
+     ],
+     [
+      221,
+      1949
+     ]
+    ],
+    "p": "0.042",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Heart failure",
+    "type": "chi2",
+    "table": [
+     [
+      388,
+      1805
+     ],
+     [
+      387,
+      1783
+     ]
+    ],
+    "p": "0.934",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Coronary artery disease",
+    "type": "chi2",
+    "table": [
+     [
+      734,
+      1459
+     ],
+     [
+      646,
+      1524
+     ]
+    ],
+    "p": "0.009",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Peripheral artery disease",
+    "type": "chi2",
+    "table": [
+     [
+      189,
+      2004
+     ],
+     [
+      191,
+      1979
+     ]
+    ],
+    "p": "0.872",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Liver dysfunction",
+    "type": "chi2",
+    "table": [
+     [
+      102,
+      2091
+     ],
+     [
+      131,
+      2039
+     ]
+    ],
+    "p": "0.049",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Dilated cardiomyopathy",
+    "type": "chi2",
+    "table": [
+     [
+      76,
+      2117
+     ],
+     [
+      55,
+      2115
+     ]
+    ],
+    "p": "0.087",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Hypertrophic cardiomyopathy",
+    "type": "chi2",
+    "table": [
+     [
+      31,
+      2162
+     ],
+     [
+      28,
+      2142
+     ]
+    ],
+    "p": "0.825",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior ischaemic stroke",
+    "type": "chi2",
+    "table": [
+     [
+      305,
+      1888
+     ],
+     [
+      277,
+      1893
+     ]
+    ],
+    "p": "0.287",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior systemic embolism",
+    "type": "chi2",
+    "table": [
+     [
+      59,
+      2134
+     ],
+     [
+      56,
+      2114
+     ]
+    ],
+    "p": "0.895",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior intracranial bleeding",
+    "type": "chi2",
+    "table": [
+     [
+      39,
+      2154
+     ],
+     [
+      25,
+      2145
+     ]
+    ],
+    "p": "0.111",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior other major bleeding",
+    "type": "chi2",
+    "table": [
+     [
+      68,
+      2125
+     ],
+     [
+      55,
+      2115
+     ]
+    ],
+    "p": "0.299",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior catheter ablation",
+    "type": "chi2",
+    "table": [
+     [
+      173,
+      2020
+     ],
+     [
+      184,
+      1986
+     ]
+    ],
+    "p": "0.512",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Prior pacemaker",
+    "type": "chi2",
+    "table": [
+     [
+      87,
+      2106
+     ],
+     [
+      81,
+      2089
+     ]
+    ],
+    "p": "0.746",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Warfarin",
+    "type": "chi2",
+    "table": [
+     [
+      194,
+      1999
+     ],
+     [
+      100,
+      2070
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Dabigatran",
+    "type": "chi2",
+    "table": [
+     [
+      416,
+      1777
+     ],
+     [
+      805,
+      1365
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Rivaroxaban",
+    "type": "chi2",
+    "table": [
+     [
+      256,
+      1937
+     ],
+     [
+      240,
+      1930
+     ]
+    ],
+    "p": "0.555",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Aspirin",
+    "type": "chi2",
+    "table": [
+     [
+      388,
+      1805
+     ],
+     [
+      249,
+      1921
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Clopidogrel",
+    "type": "chi2",
+    "table": [
+     [
+      133,
+      2060
+     ],
+     [
+      89,
+      2081
+     ]
+    ],
+    "p": "0.004",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Propafenone",
+    "type": "chi2",
+    "table": [
+     [
+      52,
+      2141
+     ],
+     [
+      33,
+      2137
+     ]
+    ],
+    "p": "0.055",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Amiodarone",
+    "type": "chi2",
+    "table": [
+     [
+      82,
+      2111
+     ],
+     [
+      200,
+      1970
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Beta-blockers",
+    "type": "chi2",
+    "table": [
+     [
+      417,
+      1776
+     ],
+     [
+      612,
+      1558
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Digoxin",
+    "type": "chi2",
+    "table": [
+     [
+      164,
+      2029
+     ],
+     [
+      178,
+      1992
+     ]
+    ],
+    "p": "0.404",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 ACEIs/ARBs",
+    "type": "chi2",
+    "table": [
+     [
+      532,
+      1661
+     ],
+     [
+      580,
+      1590
+     ]
+    ],
+    "p": "0.066",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Calcium antagonists",
+    "type": "chi2",
+    "table": [
+     [
+      357,
+      1836
+     ],
+     [
+      414,
+      1756
+     ]
+    ],
+    "p": "0.017",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Diuretics",
+    "type": "chi2",
+    "table": [
+     [
+      423,
+      1770
+     ],
+     [
+      310,
+      1860
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Statins",
+    "type": "chi2",
+    "table": [
+     [
+      607,
+      1586
+     ],
+     [
+      695,
+      1475
+     ]
+    ],
+    "p": "0.002",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Nitrates",
+    "type": "chi2",
+    "table": [
+     [
+      284,
+      1909
+     ],
+     [
+      229,
+      1941
+     ]
+    ],
+    "p": "0.016",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Gastric antiacid drugs",
+    "type": "chi2",
+    "table": [
+     [
+      220,
+      1973
+     ],
+     [
+      139,
+      2031
+     ]
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Age",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "71.4",
+      "sd": "11.8",
+      "n": 2193
+     },
+     {
+      "mean": "69.1",
+      "sd": "13.6",
+      "n": 2170
+     }
+    ],
+    "p": "<0.001",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 CHA2DS2-VASc",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "2.9",
+      "sd": "1.5",
+      "n": 2193
+     },
+     {
+      "mean": "3.0",
+      "sd": "1.6",
+      "n": 2170
+     }
+    ],
+    "p": "0.153",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 HAS-BLED",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "1.6",
+      "sd": "1.0",
+      "n": 2193
+     },
+     {
+      "mean": "1.5",
+      "sd": "1.1",
+      "n": 2170
+     }
+    ],
+    "p": "0.002",
+    "source": "Table 1"
+   }
+  ]
+ },
+ "count_outcomes": [
+  {
+   "kind": "rate_difference",
+   "name": "Table 2 rate differences (intervention - control)",
+   "per": 100,
+   "level": 95,
+   "source": "Table 2",
+   "rows": [
+    {
+     "label": "Primary endpoint",
+     "e1": 100,
+     "r1": "5.7",
+     "e0": 159,
+     "r0": "8.5",
+     "rd": "-2.81",
+     "lo": "-4.54",
+     "hi": "-1.09",
+     "p": "0.001"
+    },
+    {
+     "label": "All-cause mortality",
+     "e1": 35,
+     "r1": "2.0",
+     "e0": 59,
+     "r0": "3.1",
+     "rd": "-1.11",
+     "lo": "-2.12",
+     "hi": "-0.10",
+     "p": "0.032"
+    },
+    {
+     "label": "All stroke",
+     "e1": 13,
+     "r1": "0.7",
+     "e0": 18,
+     "r0": "0.9",
+     "rd": "-0.21",
+     "lo": "-0.80",
+     "hi": "0.38",
+     "p": "0.481"
+    },
+    {
+     "label": "Ischaemic stroke",
+     "e1": 10,
+     "r1": "0.6",
+     "e0": 12,
+     "r0": "0.6",
+     "rd": "-0.06",
+     "lo": "-0.55",
+     "hi": "0.43",
+     "p": "0.804"
+    },
+    {
+     "label": "ICH",
+     "e1": 4,
+     "r1": "0.2",
+     "e0": 7,
+     "r0": "0.4",
+     "rd": "-0.14",
+     "lo": "-0.48",
+     "hi": "0.21",
+     "p": "0.428"
+    },
+    {
+     "label": "HF/ACS composite",
+     "e1": 35,
+     "r1": "2.0",
+     "e0": 60,
+     "r0": "3.2",
+     "rd": "-1.19",
+     "lo": "-2.22",
+     "hi": "-0.16",
+     "p": "0.024"
+    },
+    {
+     "label": "HF",
+     "e1": 34,
+     "r1": "1.9",
+     "e0": 51,
+     "r0": "2.7",
+     "rd": "-0.76",
+     "lo": "-1.73",
+     "hi": "0.21",
+     "p": "0.126"
+    },
+    {
+     "label": "ACS",
+     "e1": 3,
+     "r1": "0.2",
+     "e0": 13,
+     "r0": "0.7",
+     "rd": "-0.51",
+     "lo": "-0.92",
+     "hi": "-0.09",
+     "p": "0.016"
+    },
+    {
+     "label": "Major bleeding",
+     "e1": 33,
+     "r1": "1.9",
+     "e0": 41,
+     "r0": "2.3",
+     "rd": "-0.31",
+     "lo": "-1.27",
+     "hi": "0.64",
+     "p": "0.522"
+    }
+   ]
+  }
+ ]
+}

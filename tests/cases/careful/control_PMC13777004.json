@@ -1,0 +1,160 @@
+{
+ "paper": {
+  "id": "PMC13777004",
+  "citation": "FRAGILE trial, Circulation 2026;154:1988",
+  "status": "published (control)",
+  "extraction": "careful (AI, JATS text)"
+ },
+ "consistency": {
+  "ratios": [
+   {
+    "label": "Primary 30-day composite ITT (RR, ONCAB exposed)",
+    "type": "rr",
+    "a": 28,
+    "n1": 258,
+    "b": 40,
+    "n0": 250,
+    "exposed": "ctl",
+    "est": "1.47",
+    "lo": "0.94",
+    "hi": "2.31"
+   },
+   {
+    "label": "Per-protocol RR",
+    "type": "rr",
+    "a": 24,
+    "n1": 217,
+    "b": 37,
+    "n0": 223,
+    "exposed": "ctl",
+    "est": "1.50",
+    "lo": "0.93",
+    "hi": "2.42"
+   },
+   {
+    "label": "As-treated RR",
+    "type": "rr",
+    "a": 24,
+    "n1": 244,
+    "b": 41,
+    "n0": 264,
+    "exposed": "ctl",
+    "est": "1.40",
+    "lo": "0.89",
+    "hi": "2.21"
+   }
+  ],
+  "counts": [
+   {
+    "label": "Primary ITT overall",
+    "num": 68,
+    "den": 508,
+    "pct": "13.4"
+   },
+   {
+    "label": "Primary ITT OPCAB",
+    "num": 28,
+    "den": 258,
+    "pct": "10.9"
+   },
+   {
+    "label": "Primary ITT ONCAB",
+    "num": 40,
+    "den": 250,
+    "pct": "16"
+   },
+   {
+    "label": "Per-protocol OPCAB",
+    "num": 24,
+    "den": 217,
+    "pct": "11.1"
+   },
+   {
+    "label": "Per-protocol ONCAB",
+    "num": 37,
+    "den": 223,
+    "pct": "16.6"
+   },
+   {
+    "label": "As-treated OPCAB (printed 11.1%)",
+    "num": 24,
+    "den": 244,
+    "pct": "11.1"
+   },
+   {
+    "label": "As-treated ONCAB",
+    "num": 41,
+    "den": 264,
+    "pct": "15.6"
+   },
+   {
+    "label": "Crossover ONCAB->OPCAB",
+    "num": 27,
+    "den": 508,
+    "pct": "5.3"
+   },
+   {
+    "label": "Crossover OPCAB->ONCAB",
+    "num": 41,
+    "den": 508,
+    "pct": "8.1"
+   },
+   {
+    "label": "As randomised",
+    "num": 440,
+    "den": 508,
+    "pct": "86.6"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 508
+    },
+    "rows": [
+     {
+      "sub": "OPCAB",
+      "n": 258
+     },
+     {
+      "sub": "ONCAB",
+      "n": 250
+     }
+    ]
+   },
+   {
+    "label": "Crossover total",
+    "overall": {
+     "n": 68
+    },
+    "rows": [
+     {
+      "sub": "a",
+      "n": 27
+     },
+     {
+      "sub": "b",
+      "n": 41
+     }
+    ]
+   },
+   {
+    "label": "As-treated",
+    "overall": {
+     "n": 508
+    },
+    "rows": [
+     {
+      "sub": "OPCAB",
+      "n": 244
+     },
+     {
+      "sub": "ONCAB",
+      "n": 264
+     }
+    ]
+   }
+  ]
+ }
+}

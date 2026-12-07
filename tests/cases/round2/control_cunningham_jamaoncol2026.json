@@ -1,0 +1,201 @@
+{
+ "paper": {
+  "id": "control_cunningham_jamaoncol2026",
+  "citation": "Cunningham N et al. Tissue-free vs tumour-informed ctDNA in early TNBC. JAMA Oncol 2026 (diagnostic cohort)",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "RFS by ctDNA status (tissue-free assay)",
+   "arms": [
+    {
+     "arm": "ctDNA detected",
+     "role": "arm1",
+     "time_varying_group": true,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57
+      ],
+      "at_risk": [
+       21,
+       21,
+       16,
+       24,
+       21,
+       21,
+       15,
+       15,
+       14,
+       10,
+       10,
+       10,
+       7,
+       4,
+       3,
+       2,
+       1,
+       1,
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "arm": "ctDNA not detected",
+     "role": "arm0",
+     "n_randomized": 159,
+     "time_varying_group": true,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57
+      ],
+      "at_risk": [
+       159,
+       132,
+       126,
+       110,
+       104,
+       99,
+       92,
+       88,
+       85,
+       78,
+       69,
+       62,
+       52,
+       39,
+       26,
+       17,
+       7,
+       4,
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "RFS ctDNA detected vs not",
+     "hr": "27.2",
+     "lo": "13.7",
+     "hi": "54.2",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 1",
+     "p_value": "<0.001"
+    }
+   ]
+  },
+  {
+   "name": "Lead time",
+   "hr_rows": [
+    {
+     "label": "Tissue-free vs dPCR, RFS from detection",
+     "hr": "0.57",
+     "lo": "0.34",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3D",
+     "p_value": "0.03",
+     "p_test": "mixed-effects"
+    },
+    {
+     "label": "Tissue-free vs tumour-informed",
+     "hr": "1.46",
+     "lo": "0.87",
+     "hi": "2.44",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 5D",
+     "p_value": "0.15"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "ctDNA detected",
+    "num": 54,
+    "den": 159,
+    "pct": "34.0",
+    "source": "Abstract"
+   },
+   {
+    "label": "Same time point both assays",
+    "num": 28,
+    "den": 42,
+    "pct": "66.7",
+    "source": "Results"
+   },
+   {
+    "label": "Earlier by tissue-free",
+    "num": 14,
+    "den": 42,
+    "pct": "33.3",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Detection timing",
+    "overall": {
+     "n": 42
+    },
+    "rows": [
+     {
+      "sub": "same",
+      "n": 28
+     },
+     {
+      "sub": "earlier",
+      "n": 14
+     }
+    ]
+   }
+  ]
+ }
+}

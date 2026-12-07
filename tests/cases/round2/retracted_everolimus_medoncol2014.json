@@ -1,0 +1,1579 @@
+{
+ "paper": {
+  "id": "retracted_everolimus_medoncol2014",
+  "citation": "Yao J et al. Med Oncol 2014;31:251 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "PFS/OS",
+   "hr_rows": [
+    {
+     "label": "PFS everolimus vs placebo",
+     "hr": "0.27",
+     "lo": "0.13",
+     "hi": "0.59",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": "<0.001",
+     "p_test": "log-rank"
+    },
+    {
+     "label": "OS everolimus vs placebo",
+     "hr": "0.92",
+     "lo": "0.31",
+     "hi": "2.67",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": "0.55",
+     "p_test": "log-rank"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Male everolimus",
+    "num": 23,
+    "den": 44,
+    "pct": "52",
+    "source": null
+   },
+   {
+    "label": "Male placebo",
+    "num": 19,
+    "den": 35,
+    "pct": "54",
+    "source": null
+   },
+   {
+    "label": "Female everolimus",
+    "num": 21,
+    "den": 44,
+    "pct": "48",
+    "source": null
+   },
+   {
+    "label": "Female placebo",
+    "num": 16,
+    "den": 35,
+    "pct": "56",
+    "source": null
+   },
+   {
+    "label": "WHO 0 everolimus",
+    "num": 29,
+    "den": 44,
+    "pct": "66",
+    "source": null
+   },
+   {
+    "label": "WHO 0 placebo",
+    "num": 22,
+    "den": 35,
+    "pct": "63",
+    "source": null
+   },
+   {
+    "label": "WHO 1 everolimus",
+    "num": 12,
+    "den": 44,
+    "pct": "27",
+    "source": null
+   },
+   {
+    "label": "WHO 1 placebo",
+    "num": 10,
+    "den": 35,
+    "pct": "29",
+    "source": null
+   },
+   {
+    "label": "WHO 2 everolimus",
+    "num": 3,
+    "den": 44,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "WHO 2 placebo",
+    "num": 3,
+    "den": 35,
+    "pct": "9",
+    "source": null
+   },
+   {
+    "label": "Well diff everolimus",
+    "num": 32,
+    "den": 44,
+    "pct": "73",
+    "source": null
+   },
+   {
+    "label": "Well diff placebo",
+    "num": 27,
+    "den": 35,
+    "pct": "77",
+    "source": null
+   },
+   {
+    "label": "Moderate diff everolimus",
+    "num": 10,
+    "den": 44,
+    "pct": "23",
+    "source": null
+   },
+   {
+    "label": "Moderate diff placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": null
+   },
+   {
+    "label": "Grade unknown everolimus",
+    "num": 2,
+    "den": 44,
+    "pct": "4",
+    "source": null
+   },
+   {
+    "label": "Grade unknown placebo",
+    "num": 1,
+    "den": 35,
+    "pct": "3",
+    "source": null
+   },
+   {
+    "label": "Chemotherapy everolimus",
+    "num": 37,
+    "den": 44,
+    "pct": "82",
+    "source": null
+   },
+   {
+    "label": "Chemotherapy placebo",
+    "num": 28,
+    "den": 35,
+    "pct": "80",
+    "source": null
+   },
+   {
+    "label": "Radiotherapy everolimus",
+    "num": 7,
+    "den": 44,
+    "pct": "18",
+    "source": null
+   },
+   {
+    "label": "Radiotherapy placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": null
+   },
+   {
+    "label": "SSA everolimus",
+    "num": 15,
+    "den": 44,
+    "pct": "34",
+    "source": null
+   },
+   {
+    "label": "SSA placebo",
+    "num": 10,
+    "den": 35,
+    "pct": "29",
+    "source": null
+   },
+   {
+    "label": "Dx <=6mo everolimus",
+    "num": 15,
+    "den": 44,
+    "pct": "34",
+    "source": null
+   },
+   {
+    "label": "Dx <=6mo placebo",
+    "num": 11,
+    "den": 35,
+    "pct": "31",
+    "source": null
+   },
+   {
+    "label": "Dx 6mo-2y everolimus",
+    "num": 10,
+    "den": 44,
+    "pct": "23",
+    "source": null
+   },
+   {
+    "label": "Dx 6mo-2y placebo",
+    "num": 9,
+    "den": 35,
+    "pct": "26",
+    "source": null
+   },
+   {
+    "label": "Dx 2-5y everolimus",
+    "num": 11,
+    "den": 44,
+    "pct": "25",
+    "source": null
+   },
+   {
+    "label": "Dx 2-5y placebo",
+    "num": 8,
+    "den": 35,
+    "pct": "23",
+    "source": null
+   },
+   {
+    "label": "Dx >5y everolimus",
+    "num": 8,
+    "den": 44,
+    "pct": "18",
+    "source": null
+   },
+   {
+    "label": "Dx >5y placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": null
+   },
+   {
+    "label": "Prog <=1mo everolimus",
+    "num": 25,
+    "den": 44,
+    "pct": "57",
+    "source": null
+   },
+   {
+    "label": "Prog <=1mo placebo",
+    "num": 20,
+    "den": 35,
+    "pct": "57",
+    "source": null
+   },
+   {
+    "label": "Prog 1-3mo everolimus",
+    "num": 12,
+    "den": 44,
+    "pct": "27",
+    "source": null
+   },
+   {
+    "label": "Prog 1-3mo placebo",
+    "num": 9,
+    "den": 35,
+    "pct": "26",
+    "source": null
+   },
+   {
+    "label": "Prog 3-12mo everolimus",
+    "num": 6,
+    "den": 44,
+    "pct": "14",
+    "source": null
+   },
+   {
+    "label": "Prog 3-12mo placebo",
+    "num": 6,
+    "den": 35,
+    "pct": "17",
+    "source": null
+   },
+   {
+    "label": "Prog >12mo everolimus",
+    "num": 1,
+    "den": 44,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "Prog >12mo placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": null
+   },
+   {
+    "label": "Liver everolimus",
+    "num": 40,
+    "den": 44,
+    "pct": "91",
+    "source": null
+   },
+   {
+    "label": "Liver placebo",
+    "num": 32,
+    "den": 35,
+    "pct": "91",
+    "source": null
+   },
+   {
+    "label": "Pancreas everolimus",
+    "num": 25,
+    "den": 44,
+    "pct": "57",
+    "source": null
+   },
+   {
+    "label": "Pancreas placebo",
+    "num": 22,
+    "den": 35,
+    "pct": "63",
+    "source": null
+   },
+   {
+    "label": "Lymph nodes everolimus",
+    "num": 13,
+    "den": 44,
+    "pct": "30",
+    "source": null
+   },
+   {
+    "label": "Lymph nodes placebo",
+    "num": 11,
+    "den": 35,
+    "pct": "33",
+    "source": null
+   },
+   {
+    "label": "Bone everolimus",
+    "num": 20,
+    "den": 44,
+    "pct": "45",
+    "source": null
+   },
+   {
+    "label": "Bone placebo",
+    "num": 15,
+    "den": 35,
+    "pct": "43",
+    "source": null
+   },
+   {
+    "label": "Lung everolimus",
+    "num": 12,
+    "den": 44,
+    "pct": "27",
+    "source": null
+   },
+   {
+    "label": "Lung placebo",
+    "num": 9,
+    "den": 35,
+    "pct": "26",
+    "source": null
+   },
+   {
+    "label": "Continuous everolimus",
+    "num": 25,
+    "den": 44,
+    "pct": "57",
+    "source": null
+   },
+   {
+    "label": "Continuous placebo",
+    "num": 11,
+    "den": 35,
+    "pct": "31",
+    "source": null
+   },
+   {
+    "label": "Discontinued everolimus",
+    "num": 19,
+    "den": 44,
+    "pct": "43",
+    "source": null
+   },
+   {
+    "label": "Discontinued placebo",
+    "num": 24,
+    "den": 35,
+    "pct": "69",
+    "source": null
+   },
+   {
+    "label": "Disc PD everolimus",
+    "num": 10,
+    "den": 44,
+    "pct": "23",
+    "source": null
+   },
+   {
+    "label": "Disc PD placebo",
+    "num": 22,
+    "den": 35,
+    "pct": "63",
+    "source": null
+   },
+   {
+    "label": "G3/4 AE everolimus",
+    "num": 35,
+    "den": 44,
+    "pct": "80",
+    "source": null
+   },
+   {
+    "label": "G3/4 AE placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": null
+   },
+   {
+    "label": "Death everolimus",
+    "num": 1,
+    "den": 44,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "Death placebo",
+    "num": 1,
+    "den": 35,
+    "pct": "3",
+    "source": null
+   },
+   {
+    "label": "PR everolimus",
+    "num": 2,
+    "den": 44,
+    "pct": "5",
+    "source": null
+   },
+   {
+    "label": "PR placebo",
+    "num": 1,
+    "den": 35,
+    "pct": "3",
+    "source": null
+   },
+   {
+    "label": "SD everolimus",
+    "num": 38,
+    "den": 44,
+    "pct": "86",
+    "source": null
+   },
+   {
+    "label": "SD placebo",
+    "num": 9,
+    "den": 35,
+    "pct": "26",
+    "source": null
+   },
+   {
+    "label": "PD everolimus",
+    "num": 3,
+    "den": 44,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "PD placebo",
+    "num": 25,
+    "den": 35,
+    "pct": "71",
+    "source": null
+   },
+   {
+    "label": "Unknown everolimus",
+    "num": 1,
+    "den": 44,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "Unknown placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": null
+   },
+   {
+    "label": "AE All AE all everolimus",
+    "num": 42,
+    "den": 44,
+    "pct": "95",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE All AE G3/4 everolimus",
+    "num": 35,
+    "den": 44,
+    "pct": "80",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE All AE all placebo",
+    "num": 29,
+    "den": 35,
+    "pct": "83",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE All AE G3/4 placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash all everolimus",
+    "num": 38,
+    "den": 44,
+    "pct": "86",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash G3/4 everolimus",
+    "num": 0,
+    "den": 44,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash all placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Stomatitis all everolimus",
+    "num": 30,
+    "den": 44,
+    "pct": "68",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Stomatitis G3/4 everolimus",
+    "num": 11,
+    "den": 44,
+    "pct": "25",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Stomatitis all placebo",
+    "num": 3,
+    "den": 35,
+    "pct": "9",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Stomatitis G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Infections all everolimus",
+    "num": 33,
+    "den": 44,
+    "pct": "75",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Infections G3/4 everolimus",
+    "num": 10,
+    "den": 44,
+    "pct": "22",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Infections all placebo",
+    "num": 16,
+    "den": 35,
+    "pct": "46",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Infections G3/4 placebo",
+    "num": 4,
+    "den": 35,
+    "pct": "11",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Nail all everolimus",
+    "num": 18,
+    "den": 44,
+    "pct": "41",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Nail G3/4 everolimus",
+    "num": 0,
+    "den": 44,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Nail all placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Nail G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Epistaxis all everolimus",
+    "num": 32,
+    "den": 44,
+    "pct": "73",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Epistaxis G3/4 everolimus",
+    "num": 1,
+    "den": 44,
+    "pct": "2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Epistaxis all placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Epistaxis G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Pneumonitis all everolimus",
+    "num": 27,
+    "den": 44,
+    "pct": "61",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Pneumonitis G3/4 everolimus",
+    "num": 4,
+    "den": 44,
+    "pct": "9",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Pneumonitis all placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Pneumonitis G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Dysgeusia all everolimus",
+    "num": 19,
+    "den": 44,
+    "pct": "43",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Dysgeusia G3/4 everolimus",
+    "num": 1,
+    "den": 44,
+    "pct": "2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Dysgeusia all placebo",
+    "num": 5,
+    "den": 35,
+    "pct": "14",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Dysgeusia G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Fatigue all everolimus",
+    "num": 10,
+    "den": 44,
+    "pct": "23",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Fatigue G3/4 everolimus",
+    "num": 0,
+    "den": 44,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Fatigue all placebo",
+    "num": 3,
+    "den": 35,
+    "pct": "9",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Fatigue G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Anaemia all everolimus",
+    "num": 22,
+    "den": 44,
+    "pct": "50",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Anaemia G3/4 everolimus",
+    "num": 5,
+    "den": 44,
+    "pct": "11",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Anaemia all placebo",
+    "num": 2,
+    "den": 35,
+    "pct": "6",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Anaemia G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Glossitis all everolimus",
+    "num": 15,
+    "den": 44,
+    "pct": "34",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Glossitis G3/4 everolimus",
+    "num": 2,
+    "den": 44,
+    "pct": "5",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Glossitis all placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Glossitis G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache all everolimus",
+    "num": 19,
+    "den": 44,
+    "pct": "43",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache G3/4 everolimus",
+    "num": 2,
+    "den": 44,
+    "pct": "5",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache all placebo",
+    "num": 7,
+    "den": 35,
+    "pct": "20",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache G3/4 placebo",
+    "num": 0,
+    "den": 35,
+    "pct": "0",
+    "source": "Table 4"
+   },
+   {
+    "label": "Neutropenia G3/4 everolimus (text)",
+    "num": 5,
+    "den": 44,
+    "pct": "14",
+    "source": "text"
+   },
+   {
+    "label": "Anaemia G3/4 everolimus (text)",
+    "num": 5,
+    "den": 44,
+    "pct": "14",
+    "source": "text"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Sex everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "n": 23
+     },
+     {
+      "sub": "Female",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "label": "Sex placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "n": 19
+     },
+     {
+      "sub": "Female",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "label": "WHO everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "WHO 0",
+      "n": 29
+     },
+     {
+      "sub": "WHO 1",
+      "n": 12
+     },
+     {
+      "sub": "WHO 2",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "label": "WHO placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "WHO 0",
+      "n": 22
+     },
+     {
+      "sub": "WHO 1",
+      "n": 10
+     },
+     {
+      "sub": "WHO 2",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "label": "Grade everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "Well diff",
+      "n": 32
+     },
+     {
+      "sub": "Moderate diff",
+      "n": 10
+     },
+     {
+      "sub": "Grade unknown",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Grade placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "Well diff",
+      "n": 27
+     },
+     {
+      "sub": "Moderate diff",
+      "n": 7
+     },
+     {
+      "sub": "Grade unknown",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Time from dx everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "Dx <=6mo",
+      "n": 15
+     },
+     {
+      "sub": "Dx 6mo-2y",
+      "n": 10
+     },
+     {
+      "sub": "Dx 2-5y",
+      "n": 11
+     },
+     {
+      "sub": "Dx >5y",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "label": "Time from dx placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "Dx <=6mo",
+      "n": 11
+     },
+     {
+      "sub": "Dx 6mo-2y",
+      "n": 9
+     },
+     {
+      "sub": "Dx 2-5y",
+      "n": 8
+     },
+     {
+      "sub": "Dx >5y",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "label": "Time from progression everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "Prog <=1mo",
+      "n": 25
+     },
+     {
+      "sub": "Prog 1-3mo",
+      "n": 12
+     },
+     {
+      "sub": "Prog 3-12mo",
+      "n": 6
+     },
+     {
+      "sub": "Prog >12mo",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Time from progression placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "Prog <=1mo",
+      "n": 20
+     },
+     {
+      "sub": "Prog 1-3mo",
+      "n": 9
+     },
+     {
+      "sub": "Prog 3-12mo",
+      "n": 6
+     },
+     {
+      "sub": "Prog >12mo",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "label": "Disposition everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "Continuous",
+      "n": 25
+     },
+     {
+      "sub": "Discontinued",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "label": "Disposition placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "Continuous",
+      "n": 11
+     },
+     {
+      "sub": "Discontinued",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "label": "Response everolimus",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "PR",
+      "n": 2
+     },
+     {
+      "sub": "SD",
+      "n": 38
+     },
+     {
+      "sub": "PD",
+      "n": 3
+     },
+     {
+      "sub": "Unknown",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Response placebo",
+    "overall": {
+     "n": 35
+    },
+    "rows": [
+     {
+      "sub": "PR",
+      "n": 1
+     },
+     {
+      "sub": "SD",
+      "n": 9
+     },
+     {
+      "sub": "PD",
+      "n": 25
+     },
+     {
+      "sub": "Unknown",
+      "n": 0
+     }
+    ]
+   }
+  ],
+  "cross_refs": [
+   {
+    "label": "G3/4 anaemia everolimus: Table 4 vs text",
+    "values": {
+     "Table 4": "5 (11%)",
+     "text": "5 (14%)"
+    }
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Everolimus",
+   "Placebo"
+  ],
+  "n": [
+   44,
+   35
+  ],
+  "variables": [
+   {
+    "name": "Male",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       23,
+       19
+      ],
+      "pcts": [
+       "52",
+       "54"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "WHO 0",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "WHO 0",
+      "counts": [
+       29,
+       22
+      ],
+      "pcts": [
+       "66",
+       "63"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "WHO 1",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "WHO 1",
+      "counts": [
+       12,
+       10
+      ],
+      "pcts": [
+       "27",
+       "29"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "WHO 2",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "WHO 2",
+      "counts": [
+       3,
+       3
+      ],
+      "pcts": [
+       "7",
+       "9"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Well diff",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Well diff",
+      "counts": [
+       32,
+       27
+      ],
+      "pcts": [
+       "73",
+       "77"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Moderate diff",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Moderate diff",
+      "counts": [
+       10,
+       7
+      ],
+      "pcts": [
+       "23",
+       "20"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Grade unknown",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Grade unknown",
+      "counts": [
+       2,
+       1
+      ],
+      "pcts": [
+       "4",
+       "3"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Chemotherapy",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Chemotherapy",
+      "counts": [
+       37,
+       28
+      ],
+      "pcts": [
+       "82",
+       "80"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Radiotherapy",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Radiotherapy",
+      "counts": [
+       7,
+       7
+      ],
+      "pcts": [
+       "18",
+       "20"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "SSA",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "SSA",
+      "counts": [
+       15,
+       10
+      ],
+      "pcts": [
+       "34",
+       "29"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dx <=6mo",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dx <=6mo",
+      "counts": [
+       15,
+       11
+      ],
+      "pcts": [
+       "34",
+       "31"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dx 6mo-2y",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dx 6mo-2y",
+      "counts": [
+       10,
+       9
+      ],
+      "pcts": [
+       "23",
+       "26"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dx 2-5y",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dx 2-5y",
+      "counts": [
+       11,
+       8
+      ],
+      "pcts": [
+       "25",
+       "23"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dx >5y",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dx >5y",
+      "counts": [
+       8,
+       7
+      ],
+      "pcts": [
+       "18",
+       "20"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prog <=1mo",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Prog <=1mo",
+      "counts": [
+       25,
+       20
+      ],
+      "pcts": [
+       "57",
+       "57"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prog 1-3mo",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Prog 1-3mo",
+      "counts": [
+       12,
+       9
+      ],
+      "pcts": [
+       "27",
+       "26"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prog 3-12mo",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Prog 3-12mo",
+      "counts": [
+       6,
+       6
+      ],
+      "pcts": [
+       "14",
+       "17"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prog >12mo",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Prog >12mo",
+      "counts": [
+       1,
+       0
+      ],
+      "pcts": [
+       "2",
+       "0"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Liver",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Liver",
+      "counts": [
+       40,
+       32
+      ],
+      "pcts": [
+       "91",
+       "91"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Pancreas",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Pancreas",
+      "counts": [
+       25,
+       22
+      ],
+      "pcts": [
+       "57",
+       "63"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Lymph nodes",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Lymph nodes",
+      "counts": [
+       13,
+       11
+      ],
+      "pcts": [
+       "30",
+       "33"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Bone",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Bone",
+      "counts": [
+       20,
+       15
+      ],
+      "pcts": [
+       "45",
+       "43"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Lung",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Lung",
+      "counts": [
+       12,
+       9
+      ],
+      "pcts": [
+       "27",
+       "26"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ }
+}

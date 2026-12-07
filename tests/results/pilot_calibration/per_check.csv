@@ -1,0 +1,2 @@
+set,n_articles,check:status,articles_with_any,share,mean_per_article
+control,20,C.hr_ci.wald_symmetry:flag,1,0.050,0.050

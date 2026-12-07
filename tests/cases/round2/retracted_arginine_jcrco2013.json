@@ -1,0 +1,339 @@
+{
+ "paper": {
+  "id": "retracted_arginine_jcrco2013",
+  "citation": "Zhao H et al. J Cancer Res Clin Oncol 2013;139:1465 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS arginine vs control (deaths as printed: 17/37 vs 6/36)",
+     "hr": "0.53",
+     "lo": "0.30",
+     "hi": "0.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": "0.03",
+     "p_test": "log-rank",
+     "events_arm1": 17,
+     "events_arm0": 6,
+     "events_total": 23,
+     "n_arm1": 37,
+     "n_arm0": 36
+    }
+   ]
+  },
+  {
+   "name": "Other",
+   "hr_rows": [
+    {
+     "label": "PFS arginine vs control",
+     "hr": "0.54",
+     "lo": "0.33",
+     "hi": "0.90",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": "0.02",
+     "p_test": "log-rank"
+    },
+    {
+     "label": "Gender (Table 4)",
+     "hr": "0.71",
+     "lo": "0.32",
+     "hi": "1.15",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 4",
+     "p_value": "0.33"
+    },
+    {
+     "label": "Age (Table 4)",
+     "hr": "0.94",
+     "lo": "0.87",
+     "hi": "1.09",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 4",
+     "p_value": "0.46"
+    },
+    {
+     "label": "ECOG >=2 (Table 4)",
+     "hr": "1.47",
+     "lo": "1.10",
+     "hi": "1.98",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 4",
+     "p_value": "0.02"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Male arg",
+    "num": 21,
+    "den": 37,
+    "pct": "56.8",
+    "source": null
+   },
+   {
+    "label": "Male ctl",
+    "num": 19,
+    "den": 36,
+    "pct": "52.8",
+    "source": null
+   },
+   {
+    "label": "Female arg",
+    "num": 16,
+    "den": 37,
+    "pct": "43.2",
+    "source": null
+   },
+   {
+    "label": "Female ctl",
+    "num": 17,
+    "den": 36,
+    "pct": "47.2",
+    "source": null
+   },
+   {
+    "label": "ECOG0 arg",
+    "num": 19,
+    "den": 37,
+    "pct": "51.4",
+    "source": null
+   },
+   {
+    "label": "ECOG0 ctl",
+    "num": 18,
+    "den": 36,
+    "pct": "50.0",
+    "source": null
+   },
+   {
+    "label": "ECOG1 arg",
+    "num": 8,
+    "den": 37,
+    "pct": "21.6",
+    "source": null
+   },
+   {
+    "label": "ECOG1 ctl",
+    "num": 11,
+    "den": 36,
+    "pct": "30.6",
+    "source": null
+   },
+   {
+    "label": "ECOG2 arg",
+    "num": 10,
+    "den": 37,
+    "pct": "27.0",
+    "source": null
+   },
+   {
+    "label": "ECOG2 ctl",
+    "num": 7,
+    "den": 36,
+    "pct": "19.4",
+    "source": null
+   },
+   {
+    "label": "Radical arg",
+    "num": 32,
+    "den": 37,
+    "pct": "86.5",
+    "source": null
+   },
+   {
+    "label": "Radical ctl",
+    "num": 28,
+    "den": 36,
+    "pct": "77.8",
+    "source": null
+   },
+   {
+    "label": "Palliative arg",
+    "num": 5,
+    "den": 37,
+    "pct": "13.5",
+    "source": null
+   },
+   {
+    "label": "Palliative ctl",
+    "num": 8,
+    "den": 36,
+    "pct": "22.2",
+    "source": null
+   }
+  ],
+  "tests": [
+   {
+    "label": "Table 1 sex",
+    "type": "chi2",
+    "table": [
+     [
+      21,
+      16
+     ],
+     [
+      19,
+      17
+     ]
+    ],
+    "p": "0.82"
+   },
+   {
+    "label": "Table 1 operation",
+    "type": "chi2",
+    "table": [
+     [
+      32,
+      5
+     ],
+     [
+      28,
+      8
+     ]
+    ],
+    "p": "0.95"
+   },
+   {
+    "label": "Table 1 ECOG",
+    "type": "chi2",
+    "table": [
+     [
+      19,
+      8,
+      10
+     ],
+     [
+      18,
+      11,
+      7
+     ]
+    ],
+    "p": "0.60"
+   },
+   {
+    "label": "Table 1 weight loss",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "13.6",
+      "sd": "6.2",
+      "n": 37
+     },
+     {
+      "mean": "13.2",
+      "sd": "5.8",
+      "n": 36
+     }
+    ],
+    "p": "0.76"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Arginine",
+   "Control"
+  ],
+  "n": [
+   37,
+   36
+  ],
+  "variables": [
+   {
+    "name": "Male",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       21,
+       19
+      ],
+      "pcts": [
+       "56.8",
+       "52.8"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ECOG",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "0",
+      "counts": [
+       19,
+       18
+      ]
+     },
+     {
+      "level": "1",
+      "counts": [
+       8,
+       11
+      ]
+     },
+     {
+      "level": ">=2",
+      "counts": [
+       10,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Radical",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Radical",
+      "counts": [
+       32,
+       28
+      ],
+      "pcts": [
+       "86.5",
+       "77.8"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Weight loss",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "13.6",
+      "sd": "6.2"
+     },
+     {
+      "mean": "13.2",
+      "sd": "5.8"
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1697 @@
+{
+ "paper": {
+  "id": "control_keynote826_jamaoncol2026",
+  "citation": "Hasegawa K et al. KEYNOTE-826 5-year update. JAMA Oncol 2026",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "OS CPS>=1",
+   "hr_rows": [
+    {
+     "label": "OS CPS>=1 / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 385,
+     "n_total": 548,
+     "hr": "0.62",
+     "lo": "0.50",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Age / <65",
+     "partition": "Age",
+     "subgroup": "<65",
+     "events_total": 324,
+     "n_total": 461,
+     "hr": "0.61",
+     "lo": "0.49",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Age / >=65",
+     "partition": "Age",
+     "subgroup": ">=65",
+     "events_total": 61,
+     "n_total": 87,
+     "hr": "0.72",
+     "lo": "0.41",
+     "hi": "1.28",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Race / White",
+     "partition": "Race",
+     "subgroup": "White",
+     "events_total": 234,
+     "n_total": 325,
+     "hr": "0.57",
+     "lo": "0.43",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Race / Other",
+     "partition": "Race",
+     "subgroup": "Other",
+     "events_total": 127,
+     "n_total": 189,
+     "hr": "0.69",
+     "lo": "0.48",
+     "hi": "0.99",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 187,
+     "n_total": 308,
+     "hr": "0.60",
+     "lo": "0.44",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 196,
+     "n_total": 238,
+     "hr": "0.66",
+     "lo": "0.49",
+     "hi": "0.89",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Bev / Yes",
+     "partition": "Bev",
+     "subgroup": "Yes",
+     "events_total": 216,
+     "n_total": 346,
+     "hr": "0.62",
+     "lo": "0.47",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Bev / No",
+     "partition": "Bev",
+     "subgroup": "No",
+     "events_total": 169,
+     "n_total": 202,
+     "hr": "0.62",
+     "lo": "0.45",
+     "hi": "0.86",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Metastatic / Yes",
+     "partition": "Metastatic",
+     "subgroup": "Yes",
+     "events_total": 127,
+     "n_total": 174,
+     "hr": "0.85",
+     "lo": "0.59",
+     "hi": "1.22",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Metastatic / No",
+     "partition": "Metastatic",
+     "subgroup": "No",
+     "events_total": 258,
+     "n_total": 374,
+     "hr": "0.52",
+     "lo": "0.40",
+     "hi": "0.67",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Histology / Nonsquamous",
+     "partition": "Histology",
+     "subgroup": "Nonsquamous",
+     "events_total": 88,
+     "n_total": 138,
+     "hr": "0.72",
+     "lo": "0.46",
+     "hi": "1.12",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS CPS>=1 / Histology / Squamous",
+     "partition": "Histology",
+     "subgroup": "Squamous",
+     "events_total": 296,
+     "n_total": 409,
+     "hr": "0.57",
+     "lo": "0.45",
+     "hi": "0.73",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "role": "arm1",
+     "n_randomized": 273,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       273,
+       251,
+       206,
+       168,
+       146,
+       130,
+       120,
+       104,
+       92,
+       59,
+       11,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "53.5",
+       "lo": "47.4",
+       "hi": "59.2"
+      },
+      {
+       "t": 60,
+       "S": "33.9",
+       "lo": "27.8",
+       "hi": "40.2"
+      }
+     ]
+    },
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 275,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       275,
+       235,
+       173,
+       129,
+       107,
+       85,
+       69,
+       45,
+       33,
+       21,
+       4,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "39.1",
+       "lo": "33.3",
+       "hi": "44.8"
+      },
+      {
+       "t": 60,
+       "S": "19.7",
+       "lo": "14.5",
+       "hi": "25.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OS ITT",
+   "hr_rows": [
+    {
+     "label": "OS ITT / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 440,
+     "n_total": 617,
+     "hr": "0.64",
+     "lo": "0.53",
+     "hi": "0.78",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Age / <65",
+     "partition": "Age",
+     "subgroup": "<65",
+     "events_total": 370,
+     "n_total": 517,
+     "hr": "0.62",
+     "lo": "0.50",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Age / >=65",
+     "partition": "Age",
+     "subgroup": ">=65",
+     "events_total": 70,
+     "n_total": 100,
+     "hr": "0.81",
+     "lo": "0.47",
+     "hi": "1.39",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Race / White",
+     "partition": "Race",
+     "subgroup": "White",
+     "events_total": 262,
+     "n_total": 360,
+     "hr": "0.63",
+     "lo": "0.49",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Race / Other",
+     "partition": "Race",
+     "subgroup": "Other",
+     "events_total": 153,
+     "n_total": 221,
+     "hr": "0.65",
+     "lo": "0.47",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 217,
+     "n_total": 348,
+     "hr": "0.61",
+     "lo": "0.46",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 221,
+     "n_total": 267,
+     "hr": "0.69",
+     "lo": "0.52",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / CPS / <1",
+     "partition": "CPS",
+     "subgroup": "<1",
+     "events_total": 55,
+     "n_total": 69,
+     "hr": "0.82",
+     "lo": "0.47",
+     "hi": "1.42",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / CPS / 1-<10",
+     "partition": "CPS",
+     "subgroup": "1-<10",
+     "events_total": 168,
+     "n_total": 231,
+     "hr": "0.69",
+     "lo": "0.50",
+     "hi": "0.94",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / CPS / >=10",
+     "partition": "CPS",
+     "subgroup": ">=10",
+     "events_total": 217,
+     "n_total": 317,
+     "hr": "0.57",
+     "lo": "0.43",
+     "hi": "0.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Bev / Yes",
+     "partition": "Bev",
+     "subgroup": "Yes",
+     "events_total": 249,
+     "n_total": 389,
+     "hr": "0.62",
+     "lo": "0.48",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Bev / No",
+     "partition": "Bev",
+     "subgroup": "No",
+     "events_total": 191,
+     "n_total": 228,
+     "hr": "0.68",
+     "lo": "0.50",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Metastatic / Yes",
+     "partition": "Metastatic",
+     "subgroup": "Yes",
+     "events_total": 142,
+     "n_total": 190,
+     "hr": "0.85",
+     "lo": "0.60",
+     "hi": "1.19",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "OS ITT / Metastatic / No",
+     "partition": "Metastatic",
+     "subgroup": "No",
+     "events_total": 298,
+     "n_total": 427,
+     "hr": "0.55",
+     "lo": "0.43",
+     "hi": "0.69",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "role": "arm1",
+     "n_randomized": 308,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       308,
+       278,
+       230,
+       187,
+       159,
+       139,
+       128,
+       111,
+       98,
+       62,
+       13,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "52.1",
+       "lo": "46.4",
+       "hi": "57.5"
+      },
+      {
+       "t": 60,
+       "S": "33.0",
+       "lo": "27.2",
+       "hi": "38.8"
+      }
+     ]
+    },
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 309,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       309,
+       268,
+       196,
+       149,
+       118,
+       93,
+       76,
+       50,
+       37,
+       22,
+       4,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "38.4",
+       "lo": "32.9",
+       "hi": "43.8"
+      },
+      {
+       "t": 60,
+       "S": "18.1",
+       "lo": "13.3",
+       "hi": "23.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PFS CPS>=1",
+   "contains": "OS CPS>=1",
+   "hr_rows": [
+    {
+     "label": "PFS CPS>=1 / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 405,
+     "n_total": 548,
+     "hr": "0.58",
+     "lo": "0.48",
+     "hi": "0.71",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Age / <65",
+     "partition": "Age",
+     "subgroup": "<65",
+     "events_total": 345,
+     "n_total": 461,
+     "hr": "0.57",
+     "lo": "0.46",
+     "hi": "0.70",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Age / >=65",
+     "partition": "Age",
+     "subgroup": ">=65",
+     "events_total": 60,
+     "n_total": 87,
+     "hr": "0.70",
+     "lo": "0.39",
+     "hi": "1.25",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Race / White",
+     "partition": "Race",
+     "subgroup": "White",
+     "events_total": 244,
+     "n_total": 325,
+     "hr": "0.58",
+     "lo": "0.44",
+     "hi": "0.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Race / Other",
+     "partition": "Race",
+     "subgroup": "Other",
+     "events_total": 134,
+     "n_total": 189,
+     "hr": "0.62",
+     "lo": "0.44",
+     "hi": "0.88",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 203,
+     "n_total": 308,
+     "hr": "0.55",
+     "lo": "0.41",
+     "hi": "0.73",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 200,
+     "n_total": 238,
+     "hr": "0.64",
+     "lo": "0.47",
+     "hi": "0.86",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Bev / Yes",
+     "partition": "Bev",
+     "subgroup": "Yes",
+     "events_total": 244,
+     "n_total": 346,
+     "hr": "0.57",
+     "lo": "0.44",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Bev / No",
+     "partition": "Bev",
+     "subgroup": "No",
+     "events_total": 161,
+     "n_total": 202,
+     "hr": "0.61",
+     "lo": "0.44",
+     "hi": "0.85",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Metastatic / Yes",
+     "partition": "Metastatic",
+     "subgroup": "Yes",
+     "events_total": 138,
+     "n_total": 174,
+     "hr": "0.83",
+     "lo": "0.58",
+     "hi": "1.17",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Metastatic / No",
+     "partition": "Metastatic",
+     "subgroup": "No",
+     "events_total": 267,
+     "n_total": 374,
+     "hr": "0.51",
+     "lo": "0.39",
+     "hi": "0.65",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Histology / Nonsquamous",
+     "partition": "Histology",
+     "subgroup": "Nonsquamous",
+     "events_total": 96,
+     "n_total": 138,
+     "hr": "0.60",
+     "lo": "0.39",
+     "hi": "0.92",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS CPS>=1 / Histology / Squamous",
+     "partition": "Histology",
+     "subgroup": "Squamous",
+     "events_total": 308,
+     "n_total": 409,
+     "hr": "0.56",
+     "lo": "0.45",
+     "hi": "0.71",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "role": "arm1",
+     "n_randomized": 273,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       273,
+       208,
+       113,
+       97,
+       88,
+       83,
+       75,
+       71,
+       68,
+       39,
+       9,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "35.9",
+       "lo": "30.0",
+       "hi": "41.8"
+      },
+      {
+       "t": 60,
+       "S": "27.3",
+       "lo": "21.8",
+       "hi": "33.0"
+      }
+     ]
+    },
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 275,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       275,
+       170,
+       81,
+       55,
+       43,
+       35,
+       27,
+       24,
+       20,
+       14,
+       1,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "18.8",
+       "lo": "14.1",
+       "hi": "24.0"
+      },
+      {
+       "t": 60,
+       "S": "9.9",
+       "lo": "6.5",
+       "hi": "14.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PFS ITT",
+   "contains": "OS ITT",
+   "hr_rows": [
+    {
+     "label": "PFS ITT / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 459,
+     "n_total": 617,
+     "hr": "0.61",
+     "lo": "0.51",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Age / <65",
+     "partition": "Age",
+     "subgroup": "<65",
+     "events_total": 388,
+     "n_total": 517,
+     "hr": "0.58",
+     "lo": "0.47",
+     "hi": "0.72",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Age / >=65",
+     "partition": "Age",
+     "subgroup": ">=65",
+     "events_total": 71,
+     "n_total": 100,
+     "hr": "0.85",
+     "lo": "0.48",
+     "hi": "1.49",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Race / White",
+     "partition": "Race",
+     "subgroup": "White",
+     "events_total": 271,
+     "n_total": 360,
+     "hr": "0.64",
+     "lo": "0.50",
+     "hi": "0.83",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Race / Other",
+     "partition": "Race",
+     "subgroup": "Other",
+     "events_total": 160,
+     "n_total": 221,
+     "hr": "0.59",
+     "lo": "0.42",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 235,
+     "n_total": 348,
+     "hr": "0.57",
+     "lo": "0.43",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 222,
+     "n_total": 267,
+     "hr": "0.69",
+     "lo": "0.52",
+     "hi": "0.92",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / CPS / <1",
+     "partition": "CPS",
+     "subgroup": "<1",
+     "events_total": 54,
+     "n_total": 69,
+     "hr": "0.91",
+     "lo": "0.51",
+     "hi": "1.62",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / CPS / 1-<10",
+     "partition": "CPS",
+     "subgroup": "1-<10",
+     "events_total": 174,
+     "n_total": 231,
+     "hr": "0.68",
+     "lo": "0.50",
+     "hi": "0.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / CPS / >=10",
+     "partition": "CPS",
+     "subgroup": ">=10",
+     "events_total": 231,
+     "n_total": 317,
+     "hr": "0.52",
+     "lo": "0.40",
+     "hi": "0.68",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Bev / Yes",
+     "partition": "Bev",
+     "subgroup": "Yes",
+     "events_total": 278,
+     "n_total": 389,
+     "hr": "0.58",
+     "lo": "0.45",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Bev / No",
+     "partition": "Bev",
+     "subgroup": "No",
+     "events_total": 181,
+     "n_total": 228,
+     "hr": "0.68",
+     "lo": "0.50",
+     "hi": "0.94",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Metastatic / Yes",
+     "partition": "Metastatic",
+     "subgroup": "Yes",
+     "events_total": 151,
+     "n_total": 190,
+     "hr": "0.83",
+     "lo": "0.59",
+     "hi": "1.16",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    },
+    {
+     "label": "PFS ITT / Metastatic / No",
+     "partition": "Metastatic",
+     "subgroup": "No",
+     "events_total": 308,
+     "n_total": 427,
+     "hr": "0.55",
+     "lo": "0.44",
+     "hi": "0.70",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "role": "arm1",
+     "n_randomized": 308,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       308,
+       229,
+       124,
+       105,
+       95,
+       89,
+       81,
+       76,
+       73,
+       41,
+       10,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "34.6",
+       "lo": "29.1",
+       "hi": "40.2"
+      },
+      {
+       "t": 60,
+       "S": "26.2",
+       "lo": "21.1",
+       "hi": "31.6"
+      }
+     ]
+    },
+    {
+     "arm": "Placebo",
+     "role": "arm0",
+     "n_randomized": 309,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54,
+       60,
+       66
+      ],
+      "at_risk": [
+       309,
+       195,
+       89,
+       57,
+       44,
+       36,
+       28,
+       25,
+       20,
+       14,
+       1,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "17.5",
+       "lo": "13.2",
+       "hi": "22.3"
+      },
+      {
+       "t": 60,
+       "S": "9.0",
+       "lo": "5.9",
+       "hi": "12.9"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "partitions": [
+   {
+    "label": "OS CPS>=1 forest Age",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 324,
+      "n": 461
+     },
+     {
+      "sub": ">=65",
+      "events": 61,
+      "n": 87
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS CPS>=1 forest Race",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "White",
+      "events": 234,
+      "n": 325
+     },
+     {
+      "sub": "Other",
+      "events": 127,
+      "n": 189
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS CPS>=1 forest ECOG",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 187,
+      "n": 308
+     },
+     {
+      "sub": "1",
+      "events": 196,
+      "n": 238
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS CPS>=1 forest Bev",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 216,
+      "n": 346
+     },
+     {
+      "sub": "No",
+      "events": 169,
+      "n": 202
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS CPS>=1 forest Metastatic",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 127,
+      "n": 174
+     },
+     {
+      "sub": "No",
+      "events": 258,
+      "n": 374
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS CPS>=1 forest Histology",
+    "overall": {
+     "events": 385,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Nonsquamous",
+      "events": 88,
+      "n": 138
+     },
+     {
+      "sub": "Squamous",
+      "events": 296,
+      "n": 409
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS ITT forest Age",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 370,
+      "n": 517
+     },
+     {
+      "sub": ">=65",
+      "events": 70,
+      "n": 100
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS ITT forest Race",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "White",
+      "events": 262,
+      "n": 360
+     },
+     {
+      "sub": "Other",
+      "events": 153,
+      "n": 221
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS ITT forest ECOG",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 217,
+      "n": 348
+     },
+     {
+      "sub": "1",
+      "events": 221,
+      "n": 267
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS ITT forest CPS",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "<1",
+      "events": 55,
+      "n": 69
+     },
+     {
+      "sub": "1-<10",
+      "events": 168,
+      "n": 231
+     },
+     {
+      "sub": ">=10",
+      "events": 217,
+      "n": 317
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS ITT forest Bev",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 249,
+      "n": 389
+     },
+     {
+      "sub": "No",
+      "events": 191,
+      "n": 228
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS ITT forest Metastatic",
+    "overall": {
+     "events": 440,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 142,
+      "n": 190
+     },
+     {
+      "sub": "No",
+      "events": 298,
+      "n": 427
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS CPS>=1 forest Age",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 345,
+      "n": 461
+     },
+     {
+      "sub": ">=65",
+      "events": 60,
+      "n": 87
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS CPS>=1 forest Race",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "White",
+      "events": 244,
+      "n": 325
+     },
+     {
+      "sub": "Other",
+      "events": 134,
+      "n": 189
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "PFS CPS>=1 forest ECOG",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 203,
+      "n": 308
+     },
+     {
+      "sub": "1",
+      "events": 200,
+      "n": 238
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "PFS CPS>=1 forest Bev",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 244,
+      "n": 346
+     },
+     {
+      "sub": "No",
+      "events": 161,
+      "n": 202
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS CPS>=1 forest Metastatic",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 138,
+      "n": 174
+     },
+     {
+      "sub": "No",
+      "events": 267,
+      "n": 374
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS CPS>=1 forest Histology",
+    "overall": {
+     "events": 405,
+     "n": 548
+    },
+    "rows": [
+     {
+      "sub": "Nonsquamous",
+      "events": 96,
+      "n": 138
+     },
+     {
+      "sub": "Squamous",
+      "events": 308,
+      "n": 409
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "PFS ITT forest Age",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 388,
+      "n": 517
+     },
+     {
+      "sub": ">=65",
+      "events": 71,
+      "n": 100
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS ITT forest Race",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "White",
+      "events": 271,
+      "n": 360
+     },
+     {
+      "sub": "Other",
+      "events": 160,
+      "n": 221
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "PFS ITT forest ECOG",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 235,
+      "n": 348
+     },
+     {
+      "sub": "1",
+      "events": 222,
+      "n": 267
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "PFS ITT forest CPS",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "<1",
+      "events": 54,
+      "n": 69
+     },
+     {
+      "sub": "1-<10",
+      "events": 174,
+      "n": 231
+     },
+     {
+      "sub": ">=10",
+      "events": 231,
+      "n": 317
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS ITT forest Bev",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 278,
+      "n": 389
+     },
+     {
+      "sub": "No",
+      "events": 181,
+      "n": 228
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "PFS ITT forest Metastatic",
+    "overall": {
+     "events": 459,
+     "n": 617
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 151,
+      "n": 190
+     },
+     {
+      "sub": "No",
+      "events": 308,
+      "n": 427
+     }
+    ],
+    "exhaustive": true
+   }
+  ]
+ }
+}

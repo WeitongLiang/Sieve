@@ -1,0 +1,255 @@
+{
+ "paper": {
+  "id": "retracted_hollon_jamapsych2014",
+  "citation": "Hollon SD et al. JAMA Psychiatry 2014;71:1157 (retracted and replaced 2016; this is the replacement)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Recovery (subdistribution hazards)",
+   "hr_rows": [
+    {
+     "label": "Recovery, overall",
+     "hr": "1.32",
+     "lo": "1.06",
+     "hi": "1.65",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".02",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, severe nonchronic",
+     "hr": "2.21",
+     "lo": "1.48",
+     "hi": "3.31",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".001",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Attrition",
+     "hr": "0.70",
+     "lo": "0.47",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".08",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, Axis II",
+     "hr": "1.46",
+     "lo": "1.16",
+     "hi": "1.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".001",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, low severity",
+     "hr": "1.13",
+     "lo": "0.83",
+     "hi": "1.55",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".44",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, high severity",
+     "hr": "1.61",
+     "lo": "1.18",
+     "hi": "2.20",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".003",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, nonchronic",
+     "hr": "1.64",
+     "lo": "1.23",
+     "hi": "2.20",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".001",
+     "p_test": "Wald (subdistribution hazard, t)"
+    },
+    {
+     "label": "Recovery, chronic",
+     "hr": "0.83",
+     "lo": "0.58",
+     "hi": "1.20",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Results",
+     "p_value": ".33",
+     "p_test": "Wald (subdistribution hazard, t)"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Terminated ADM+CT",
+    "num": 16,
+    "den": 227,
+    "pct": "7.0",
+    "source": null
+   },
+   {
+    "label": "Terminated ADM",
+    "num": 21,
+    "den": 225,
+    "pct": "9.3",
+    "source": null
+   },
+   {
+    "label": "Did not complete",
+    "num": 97,
+    "den": 452,
+    "pct": "21.5",
+    "source": null
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Non-completion",
+    "overall": {
+     "n": 97
+    },
+    "rows": [
+     {
+      "sub": "dropout",
+      "n": 91
+     },
+     {
+      "sub": "withdrawn",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "Non-completion by phase",
+    "overall": {
+     "n": 97
+    },
+    "rows": [
+     {
+      "sub": "acute",
+      "n": 68
+     },
+     {
+      "sub": "continuation",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "label": "Withdrawn reasons",
+    "overall": {
+     "n": 6
+    },
+    "rows": [
+     {
+      "sub": "substance",
+      "n": 4
+     },
+     {
+      "sub": "manic",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Terminations",
+    "overall": {
+     "n": 37
+    },
+    "rows": [
+     {
+      "sub": "no remission",
+      "n": 29
+     },
+     {
+      "sub": "no recovery",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "label": "Terminations by arm",
+    "overall": {
+     "n": 37
+    },
+    "rows": [
+     {
+      "sub": "ADM+CT",
+      "n": 16
+     },
+     {
+      "sub": "ADM",
+      "n": 21
+     }
+    ]
+   }
+  ],
+  "nnt": [
+   {
+    "label": "Recovery overall",
+    "p1": "75.2",
+    "p0": "65.6",
+    "nnt": "11"
+   },
+   {
+    "label": "Severe nonchronic",
+    "p1": "84.7",
+    "p0": "57.7",
+    "nnt": "4"
+   },
+   {
+    "label": "Low severity",
+    "p1": "74.2",
+    "p0": "70.1",
+    "nnt": "28"
+   },
+   {
+    "label": "High severity",
+    "p1": "76.9",
+    "p0": "60.3",
+    "nnt": "6"
+   },
+   {
+    "label": "Nonchronic",
+    "p1": "79.5",
+    "p0": "62.8",
+    "nnt": "6"
+   },
+   {
+    "label": "Chronic",
+    "p1": "65.8",
+    "p0": "72.1",
+    "nnt": "-17"
+   }
+  ]
+ }
+}

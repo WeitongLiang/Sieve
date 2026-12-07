@@ -1,0 +1,2740 @@
+{
+ "paper": {
+  "id": "retracted_tace_rfa_jama2008",
+  "citation": "Cheng BQ et al. JAMA 2008;299:1669 (retracted 2009)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "OS TACE vs TACE-RFA",
+   "arms": [
+    {
+     "arm": "TACE",
+     "role": "arm1",
+     "n_randomized": 95,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       95,
+       70,
+       48,
+       30,
+       15,
+       8
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "74",
+       "lo": "64",
+       "hi": "81"
+      },
+      {
+       "t": 36,
+       "S": "32",
+       "lo": "23",
+       "hi": "41"
+      },
+      {
+       "t": 60,
+       "S": "13",
+       "lo": "7",
+       "hi": "21"
+      }
+     ],
+     "events": 80
+    },
+    {
+     "arm": "TACE-RFA",
+     "role": "arm0",
+     "n_randomized": 96,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       96,
+       78,
+       65,
+       50,
+       33,
+       22
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "83",
+       "lo": "74",
+       "hi": "89"
+      },
+      {
+       "t": 36,
+       "S": "55",
+       "lo": "45",
+       "hi": "65"
+      },
+      {
+       "t": 60,
+       "S": "31",
+       "lo": "21",
+       "hi": "41"
+      }
+     ],
+     "events": 66
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "OS TACE vs TACE-RFA",
+     "hr": "1.87",
+     "lo": "1.33",
+     "hi": "2.63",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "<0.001",
+     "p_test": "log-rank",
+     "events_arm1": 80,
+     "events_arm0": 66,
+     "events_total": 146,
+     "n_arm1": 95,
+     "n_arm0": 96
+    }
+   ]
+  },
+  {
+   "name": "OS RFA vs TACE-RFA",
+   "arms": [
+    {
+     "arm": "RFA",
+     "role": "arm1",
+     "n_randomized": 100,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       100,
+       66,
+       48,
+       30,
+       16,
+       4
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "67",
+       "lo": "57",
+       "hi": "75"
+      },
+      {
+       "t": 36,
+       "S": "32",
+       "lo": "23",
+       "hi": "42"
+      },
+      {
+       "t": 60,
+       "S": "8",
+       "lo": "3",
+       "hi": "16"
+      }
+     ],
+     "events": 84
+    },
+    {
+     "arm": "TACE-RFA",
+     "role": "arm0",
+     "n_randomized": 96,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       96,
+       78,
+       65,
+       50,
+       33,
+       22
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "83",
+       "lo": "74",
+       "hi": "89"
+      },
+      {
+       "t": 36,
+       "S": "55",
+       "lo": "45",
+       "hi": "65"
+      },
+      {
+       "t": 60,
+       "S": "31",
+       "lo": "21",
+       "hi": "41"
+      }
+     ],
+     "events": 66
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "OS RFA vs TACE-RFA",
+     "hr": "1.88",
+     "lo": "1.34",
+     "hi": "2.65",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "<0.001",
+     "p_test": "log-rank",
+     "events_arm1": 84,
+     "events_arm0": 66,
+     "events_total": 150,
+     "n_arm1": 100,
+     "n_arm0": 96
+    }
+   ]
+  },
+  {
+   "name": "OS uninodular",
+   "arms": [
+    {
+     "arm": "RFA",
+     "role": "arm1",
+     "n_randomized": 45,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       45,
+       38,
+       32,
+       21,
+       12,
+       4
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "87",
+       "lo": "72",
+       "hi": "94"
+      },
+      {
+       "t": 36,
+       "S": "50",
+       "lo": "34",
+       "hi": "63"
+      },
+      {
+       "t": 60,
+       "S": "15",
+       "lo": "6",
+       "hi": "30"
+      }
+     ]
+    },
+    {
+     "arm": "TACE-RFA",
+     "role": "arm0",
+     "n_randomized": 43,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       43,
+       39,
+       35,
+       32,
+       24,
+       17
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "93",
+       "lo": "80",
+       "hi": "98"
+      },
+      {
+       "t": 36,
+       "S": "79",
+       "lo": "63",
+       "hi": "88"
+      },
+      {
+       "t": 60,
+       "S": "53",
+       "lo": "36",
+       "hi": "68"
+      }
+     ]
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "OS uninodular RFA vs TACE-RFA",
+     "hr": "2.50",
+     "lo": "1.42",
+     "hi": "4.42",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "0.001",
+     "p_test": "log-rank"
+    }
+   ]
+  },
+  {
+   "name": "OS multinodular",
+   "arms": [
+    {
+     "arm": "TACE",
+     "role": "arm1",
+     "n_randomized": 52,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       52,
+       29,
+       15,
+       6,
+       3,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "56",
+       "lo": "41",
+       "hi": "68"
+      },
+      {
+       "t": 36,
+       "S": "13",
+       "lo": "6",
+       "hi": "24"
+      },
+      {
+       "t": 60,
+       "S": "0"
+      }
+     ]
+    },
+    {
+     "arm": "TACE-RFA",
+     "role": "arm0",
+     "n_randomized": 53,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "at_risk": [
+       53,
+       39,
+       30,
+       18,
+       9,
+       5
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "75",
+       "lo": "61",
+       "hi": "85"
+      },
+      {
+       "t": 36,
+       "S": "36",
+       "lo": "23",
+       "hi": "49"
+      },
+      {
+       "t": 60,
+       "S": "13",
+       "lo": "5",
+       "hi": "24"
+      }
+     ]
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "OS multinodular TACE vs TACE-RFA",
+     "hr": "1.99",
+     "lo": "1.31",
+     "hi": "3.00",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "<0.001",
+     "p_test": "log-rank"
+    }
+   ]
+  },
+  {
+   "name": "Other HR",
+   "hr_rows": [
+    {
+     "label": "Cox TACE-RFA vs TACE",
+     "hr": "2.53",
+     "lo": "1.78",
+     "hi": "3.58",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "Cox TACE-RFA vs RFA",
+     "hr": "2.58",
+     "lo": "1.82",
+     "hi": "3.65",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "CLIP 0-1 vs 2-4",
+     "hr": "7.78",
+     "lo": "5.59",
+     "hi": "10.83",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "Recurrence TACE vs TACE-RFA",
+     "hr": "1.82",
+     "lo": "1.28",
+     "hi": "2.58",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text",
+     "p_value": "0.001"
+    },
+    {
+     "label": "Recurrence RFA vs TACE-RFA",
+     "hr": "1.90",
+     "lo": "1.35",
+     "hi": "2.68",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text",
+     "p_value": "<0.001"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Sex Male TACE",
+    "num": 66,
+    "den": 95,
+    "pct": "69",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male RFA",
+    "num": 77,
+    "den": 100,
+    "pct": "77",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male TACE-RFA",
+    "num": 69,
+    "den": 96,
+    "pct": "72",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female TACE",
+    "num": 29,
+    "den": 95,
+    "pct": "31",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female RFA",
+    "num": 23,
+    "den": 100,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female TACE-RFA",
+    "num": 27,
+    "den": 96,
+    "pct": "28",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HBV TACE",
+    "num": 69,
+    "den": 95,
+    "pct": "73",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HBV RFA",
+    "num": 72,
+    "den": 100,
+    "pct": "72",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HBV TACE-RFA",
+    "num": 63,
+    "den": 96,
+    "pct": "66",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HCV TACE",
+    "num": 19,
+    "den": 95,
+    "pct": "20",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HCV RFA",
+    "num": 18,
+    "den": 100,
+    "pct": "18",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease HCV TACE-RFA",
+    "num": 22,
+    "den": 96,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease Other TACE",
+    "num": 7,
+    "den": 95,
+    "pct": "7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease Other RFA",
+    "num": 10,
+    "den": 100,
+    "pct": "10",
+    "source": "Table 1"
+   },
+   {
+    "label": "Liver disease Other TACE-RFA",
+    "num": 11,
+    "den": 96,
+    "pct": "11",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 1 TACE",
+    "num": 43,
+    "den": 95,
+    "pct": "45",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 1 RFA",
+    "num": 45,
+    "den": 100,
+    "pct": "45",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 1 TACE-RFA",
+    "num": 43,
+    "den": 96,
+    "pct": "45",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 2 TACE",
+    "num": 32,
+    "den": 95,
+    "pct": "34",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 2 RFA",
+    "num": 33,
+    "den": 100,
+    "pct": "33",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 2 TACE-RFA",
+    "num": 31,
+    "den": 96,
+    "pct": "32",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 3 TACE",
+    "num": 20,
+    "den": 95,
+    "pct": "21",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 3 RFA",
+    "num": 22,
+    "den": 100,
+    "pct": "22",
+    "source": "Table 1"
+   },
+   {
+    "label": "No. of tumours 3 TACE-RFA",
+    "num": 22,
+    "den": 96,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 3.1-5 TACE",
+    "num": 46,
+    "den": 95,
+    "pct": "48",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 3.1-5 RFA",
+    "num": 48,
+    "den": 100,
+    "pct": "48",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 3.1-5 TACE-RFA",
+    "num": 46,
+    "den": 96,
+    "pct": "48",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 5.1-7 TACE",
+    "num": 44,
+    "den": 95,
+    "pct": "46",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 5.1-7 RFA",
+    "num": 45,
+    "den": 100,
+    "pct": "45",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range 5.1-7 TACE-RFA",
+    "num": 44,
+    "den": 96,
+    "pct": "46",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range >7 TACE",
+    "num": 5,
+    "den": 95,
+    "pct": "5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range >7 RFA",
+    "num": 7,
+    "den": 100,
+    "pct": "7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Size range >7 TACE-RFA",
+    "num": 6,
+    "den": 96,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP <100 TACE",
+    "num": 32,
+    "den": 95,
+    "pct": "34",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP <100 RFA",
+    "num": 32,
+    "den": 100,
+    "pct": "32",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP <100 TACE-RFA",
+    "num": 33,
+    "den": 96,
+    "pct": "34",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 100-200 TACE",
+    "num": 13,
+    "den": 95,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 100-200 RFA",
+    "num": 17,
+    "den": 100,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 100-200 TACE-RFA",
+    "num": 13,
+    "den": 96,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 201-400 TACE",
+    "num": 12,
+    "den": 95,
+    "pct": "13",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 201-400 RFA",
+    "num": 13,
+    "den": 100,
+    "pct": "13",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP 201-400 TACE-RFA",
+    "num": 13,
+    "den": 96,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP >400 TACE",
+    "num": 38,
+    "den": 95,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP >400 RFA",
+    "num": 38,
+    "den": 100,
+    "pct": "38",
+    "source": "Table 1"
+   },
+   {
+    "label": "AFP >400 TACE-RFA",
+    "num": 37,
+    "den": 96,
+    "pct": "39",
+    "source": "Table 1"
+   },
+   {
+    "label": "Ascites Yes TACE",
+    "num": 16,
+    "den": 95,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Ascites Yes RFA",
+    "num": 15,
+    "den": 100,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Ascites Yes TACE-RFA",
+    "num": 16,
+    "den": 96,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh A TACE",
+    "num": 57,
+    "den": 95,
+    "pct": "60",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh A RFA",
+    "num": 60,
+    "den": 100,
+    "pct": "60",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh A TACE-RFA",
+    "num": 55,
+    "den": 96,
+    "pct": "57",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh B TACE",
+    "num": 38,
+    "den": 95,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh B RFA",
+    "num": 40,
+    "den": 100,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "Child-Pugh B TACE-RFA",
+    "num": 41,
+    "den": 96,
+    "pct": "43",
+    "source": "Table 1"
+   },
+   {
+    "label": "Pain Yes TACE",
+    "num": 13,
+    "den": 95,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "Pain Yes RFA",
+    "num": 14,
+    "den": 100,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "Pain Yes TACE-RFA",
+    "num": 14,
+    "den": 96,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Constitutional Yes TACE",
+    "num": 16,
+    "den": 95,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Constitutional Yes RFA",
+    "num": 16,
+    "den": 100,
+    "pct": "16",
+    "source": "Table 1"
+   },
+   {
+    "label": "Constitutional Yes TACE-RFA",
+    "num": 16,
+    "den": 96,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 0 TACE",
+    "num": 74,
+    "den": 95,
+    "pct": "78",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 0 RFA",
+    "num": 78,
+    "den": 100,
+    "pct": "78",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 0 TACE-RFA",
+    "num": 73,
+    "den": 96,
+    "pct": "76",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 1 TACE",
+    "num": 6,
+    "den": 95,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 1 RFA",
+    "num": 15,
+    "den": 100,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 1 TACE-RFA",
+    "num": 16,
+    "den": 96,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 2 TACE",
+    "num": 6,
+    "den": 95,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 2 RFA",
+    "num": 15,
+    "den": 100,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Performance status 2 TACE-RFA",
+    "num": 7,
+    "den": 96,
+    "pct": "7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda I TACE",
+    "num": 62,
+    "den": 95,
+    "pct": "65",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda I RFA",
+    "num": 66,
+    "den": 100,
+    "pct": "66",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda I TACE-RFA",
+    "num": 63,
+    "den": 96,
+    "pct": "66",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda II TACE",
+    "num": 33,
+    "den": 95,
+    "pct": "35",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda II RFA",
+    "num": 34,
+    "den": 100,
+    "pct": "34",
+    "source": "Table 1"
+   },
+   {
+    "label": "Okuda II TACE-RFA",
+    "num": 33,
+    "den": 96,
+    "pct": "34",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 0-1 TACE",
+    "num": 54,
+    "den": 95,
+    "pct": "57",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 0-1 RFA",
+    "num": 58,
+    "den": 100,
+    "pct": "58",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 0-1 TACE-RFA",
+    "num": 55,
+    "den": 96,
+    "pct": "57",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 2-4 TACE",
+    "num": 41,
+    "den": 95,
+    "pct": "43",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 2-4 RFA",
+    "num": 42,
+    "den": 100,
+    "pct": "42",
+    "source": "Table 1"
+   },
+   {
+    "label": "CLIP 2-4 TACE-RFA",
+    "num": 41,
+    "den": 96,
+    "pct": "43",
+    "source": "Table 1"
+   },
+   {
+    "label": "Death cause 0 TACE",
+    "num": 54,
+    "den": 95,
+    "pct": "57",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 1 TACE",
+    "num": 16,
+    "den": 95,
+    "pct": "17",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 2 TACE",
+    "num": 7,
+    "den": 95,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 3 TACE",
+    "num": 2,
+    "den": 95,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 4 TACE",
+    "num": 1,
+    "den": 95,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 0 RFA",
+    "num": 58,
+    "den": 100,
+    "pct": "58",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 1 RFA",
+    "num": 17,
+    "den": 100,
+    "pct": "17",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 2 RFA",
+    "num": 7,
+    "den": 100,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 3 RFA",
+    "num": 1,
+    "den": 100,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 4 RFA",
+    "num": 1,
+    "den": 100,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 0 TACE-RFA",
+    "num": 40,
+    "den": 96,
+    "pct": "42",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 1 TACE-RFA",
+    "num": 17,
+    "den": 96,
+    "pct": "18",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 2 TACE-RFA",
+    "num": 6,
+    "den": 96,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 3 TACE-RFA",
+    "num": 2,
+    "den": 96,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Death cause 4 TACE-RFA",
+    "num": 1,
+    "den": 96,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Deaths TACE",
+    "num": 80,
+    "den": 95,
+    "pct": "84",
+    "source": "text"
+   },
+   {
+    "label": "Deaths RFA",
+    "num": 84,
+    "den": 100,
+    "pct": "84",
+    "source": "text"
+   },
+   {
+    "label": "Deaths TACE-RFA",
+    "num": 66,
+    "den": 96,
+    "pct": "69",
+    "source": "text"
+   },
+   {
+    "label": "Tumour progression deaths total",
+    "num": 152,
+    "den": 291,
+    "pct": "52",
+    "source": "Table 2"
+   },
+   {
+    "label": "Liver failure total",
+    "num": 50,
+    "den": 291,
+    "pct": "17",
+    "source": null
+   },
+   {
+    "label": "Variceal total",
+    "num": 20,
+    "den": 291,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "Tx-related total",
+    "num": 5,
+    "den": 291,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "SBP total",
+    "num": 3,
+    "den": 291,
+    "pct": "1",
+    "source": null
+   },
+   {
+    "label": "CR TACE",
+    "num": 5,
+    "den": 95,
+    "pct": "5",
+    "source": null
+   },
+   {
+    "label": "CR RFA",
+    "num": 37,
+    "den": 100,
+    "pct": "37",
+    "source": null
+   },
+   {
+    "label": "CR TACE-RFA",
+    "num": 53,
+    "den": 96,
+    "pct": "55",
+    "source": null
+   },
+   {
+    "label": "OR TACE",
+    "num": 56,
+    "den": 95,
+    "pct": "59",
+    "source": null
+   },
+   {
+    "label": "OR RFA",
+    "num": 69,
+    "den": 100,
+    "pct": "69",
+    "source": null
+   },
+   {
+    "label": "OR TACE-RFA",
+    "num": 76,
+    "den": 96,
+    "pct": "79",
+    "source": null
+   },
+   {
+    "label": "Sustained OR TACE",
+    "num": 33,
+    "den": 95,
+    "pct": "35",
+    "source": null
+   },
+   {
+    "label": "Sustained OR RFA",
+    "num": 36,
+    "den": 100,
+    "pct": "36",
+    "source": null
+   },
+   {
+    "label": "Sustained OR TACE-RFA",
+    "num": 52,
+    "den": 96,
+    "pct": "54",
+    "source": null
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Sex TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "n": 66
+     },
+     {
+      "sub": "Female",
+      "n": 29
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Sex RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "n": 77
+     },
+     {
+      "sub": "Female",
+      "n": 23
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Sex TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "n": 69
+     },
+     {
+      "sub": "Female",
+      "n": 27
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Liver disease TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "HBV",
+      "n": 69
+     },
+     {
+      "sub": "HCV",
+      "n": 19
+     },
+     {
+      "sub": "Other",
+      "n": 7
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Liver disease RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "HBV",
+      "n": 72
+     },
+     {
+      "sub": "HCV",
+      "n": 18
+     },
+     {
+      "sub": "Other",
+      "n": 10
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Liver disease TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "HBV",
+      "n": 63
+     },
+     {
+      "sub": "HCV",
+      "n": 22
+     },
+     {
+      "sub": "Other",
+      "n": 11
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "No. of tumours TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 43
+     },
+     {
+      "sub": "2",
+      "n": 32
+     },
+     {
+      "sub": "3",
+      "n": 20
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "No. of tumours RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 45
+     },
+     {
+      "sub": "2",
+      "n": 33
+     },
+     {
+      "sub": "3",
+      "n": 22
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "No. of tumours TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 43
+     },
+     {
+      "sub": "2",
+      "n": 31
+     },
+     {
+      "sub": "3",
+      "n": 22
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Size range TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 46
+     },
+     {
+      "sub": "5.1-7",
+      "n": 44
+     },
+     {
+      "sub": ">7",
+      "n": 5
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Size range RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 48
+     },
+     {
+      "sub": "5.1-7",
+      "n": 45
+     },
+     {
+      "sub": ">7",
+      "n": 7
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Size range TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 46
+     },
+     {
+      "sub": "5.1-7",
+      "n": 44
+     },
+     {
+      "sub": ">7",
+      "n": 6
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "AFP TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "<100",
+      "n": 32
+     },
+     {
+      "sub": "100-200",
+      "n": 13
+     },
+     {
+      "sub": "201-400",
+      "n": 12
+     },
+     {
+      "sub": ">400",
+      "n": 38
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "AFP RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "<100",
+      "n": 32
+     },
+     {
+      "sub": "100-200",
+      "n": 17
+     },
+     {
+      "sub": "201-400",
+      "n": 13
+     },
+     {
+      "sub": ">400",
+      "n": 38
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "AFP TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "<100",
+      "n": 33
+     },
+     {
+      "sub": "100-200",
+      "n": 13
+     },
+     {
+      "sub": "201-400",
+      "n": 13
+     },
+     {
+      "sub": ">400",
+      "n": 37
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Child-Pugh TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "A",
+      "n": 57
+     },
+     {
+      "sub": "B",
+      "n": 38
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Child-Pugh RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "A",
+      "n": 60
+     },
+     {
+      "sub": "B",
+      "n": 40
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Child-Pugh TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "A",
+      "n": 55
+     },
+     {
+      "sub": "B",
+      "n": 41
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Okuda TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "I",
+      "n": 62
+     },
+     {
+      "sub": "II",
+      "n": 33
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Okuda RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "I",
+      "n": 66
+     },
+     {
+      "sub": "II",
+      "n": 34
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Okuda TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "I",
+      "n": 63
+     },
+     {
+      "sub": "II",
+      "n": 33
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "CLIP TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "0-1",
+      "n": 54
+     },
+     {
+      "sub": "2-4",
+      "n": 41
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "CLIP RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "0-1",
+      "n": 58
+     },
+     {
+      "sub": "2-4",
+      "n": 42
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "CLIP TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "0-1",
+      "n": 55
+     },
+     {
+      "sub": "2-4",
+      "n": 41
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": true
+   },
+   {
+    "label": "Performance status TACE",
+    "overall": {
+     "n": 95
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 74
+     },
+     {
+      "sub": "1",
+      "n": 6
+     },
+     {
+      "sub": "2",
+      "n": 6
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": false
+   },
+   {
+    "label": "Performance status RFA",
+    "overall": {
+     "n": 100
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 78
+     },
+     {
+      "sub": "1",
+      "n": 15
+     },
+     {
+      "sub": "2",
+      "n": 15
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": false
+   },
+   {
+    "label": "Performance status TACE-RFA",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 73
+     },
+     {
+      "sub": "1",
+      "n": 16
+     },
+     {
+      "sub": "2",
+      "n": 7
+     }
+    ],
+    "source": "Table 1",
+    "exhaustive": false
+   },
+   {
+    "label": "Uninodular size split TACE (= no. tumours 1)",
+    "overall": {
+     "n": 43
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 29
+     },
+     {
+      "sub": ">5",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "label": "Size 3.1-5 TACE: Table 1 size range vs uni+multinodular 3.1-5",
+    "overall": {
+     "n": 46
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 29
+     },
+     {
+      "sub": "multi",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "label": "Size >5 TACE: Table 1 size range 5.1-7 + >7 vs uni+multinodular >5",
+    "overall": {
+     "n": 49
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 14
+     },
+     {
+      "sub": "multi",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "label": "Uninodular size split RFA (= no. tumours 1)",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 30
+     },
+     {
+      "sub": ">5",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "label": "Size 3.1-5 RFA: Table 1 size range vs uni+multinodular 3.1-5",
+    "overall": {
+     "n": 48
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 30
+     },
+     {
+      "sub": "multi",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "label": "Size >5 RFA: Table 1 size range 5.1-7 + >7 vs uni+multinodular >5",
+    "overall": {
+     "n": 52
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 15
+     },
+     {
+      "sub": "multi",
+      "n": 38
+     }
+    ]
+   },
+   {
+    "label": "Uninodular size split TACE-RFA (= no. tumours 1)",
+    "overall": {
+     "n": 43
+    },
+    "rows": [
+     {
+      "sub": "3.1-5",
+      "n": 29
+     },
+     {
+      "sub": ">5",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "label": "Size 3.1-5 TACE-RFA: Table 1 size range vs uni+multinodular 3.1-5",
+    "overall": {
+     "n": 46
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 29
+     },
+     {
+      "sub": "multi",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "label": "Size >5 TACE-RFA: Table 1 size range 5.1-7 + >7 vs uni+multinodular >5",
+    "overall": {
+     "n": 50
+    },
+    "rows": [
+     {
+      "sub": "uni",
+      "n": 14
+     },
+     {
+      "sub": "multi",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "label": "Deaths by cause TACE (text total)",
+    "overall": {
+     "n": 80
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 54
+     },
+     {
+      "sub": "1",
+      "n": 16
+     },
+     {
+      "sub": "2",
+      "n": 7
+     },
+     {
+      "sub": "3",
+      "n": 2
+     },
+     {
+      "sub": "4",
+      "n": 1
+     }
+    ],
+    "source": "Table 2 vs text"
+   },
+   {
+    "label": "Deaths by cause RFA (text total)",
+    "overall": {
+     "n": 84
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 58
+     },
+     {
+      "sub": "1",
+      "n": 17
+     },
+     {
+      "sub": "2",
+      "n": 7
+     },
+     {
+      "sub": "3",
+      "n": 1
+     },
+     {
+      "sub": "4",
+      "n": 1
+     }
+    ],
+    "source": "Table 2 vs text"
+   },
+   {
+    "label": "Deaths by cause TACE-RFA (text total)",
+    "overall": {
+     "n": 66
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "n": 40
+     },
+     {
+      "sub": "1",
+      "n": 17
+     },
+     {
+      "sub": "2",
+      "n": 6
+     },
+     {
+      "sub": "3",
+      "n": 2
+     },
+     {
+      "sub": "4",
+      "n": 1
+     }
+    ],
+    "source": "Table 2 vs text"
+   },
+   {
+    "label": "Deaths by cause total",
+    "overall": {
+     "n": 230
+    },
+    "rows": [
+     {
+      "sub": "prog",
+      "n": 152
+     },
+     {
+      "sub": "liver",
+      "n": 50
+     },
+     {
+      "sub": "varix",
+      "n": 20
+     },
+     {
+      "sub": "tx",
+      "n": 5
+     },
+     {
+      "sub": "SBP",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "TACE",
+   "RFA",
+   "TACE-RFA"
+  ],
+  "n": [
+   95,
+   100,
+   96
+  ],
+  "variables": [
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       66,
+       77,
+       69
+      ],
+      "pcts": [
+       "69",
+       "77",
+       "72"
+      ]
+     },
+     {
+      "level": "Female",
+      "counts": [
+       29,
+       23,
+       27
+      ],
+      "pcts": [
+       "31",
+       "23",
+       "28"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Liver disease",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "HBV",
+      "counts": [
+       69,
+       72,
+       63
+      ],
+      "pcts": [
+       "73",
+       "72",
+       "66"
+      ]
+     },
+     {
+      "level": "HCV",
+      "counts": [
+       19,
+       18,
+       22
+      ],
+      "pcts": [
+       "20",
+       "18",
+       "23"
+      ]
+     },
+     {
+      "level": "Other",
+      "counts": [
+       7,
+       10,
+       11
+      ],
+      "pcts": [
+       "7",
+       "10",
+       "11"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "No. of tumours",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "1",
+      "counts": [
+       43,
+       45,
+       43
+      ],
+      "pcts": [
+       "45",
+       "45",
+       "45"
+      ]
+     },
+     {
+      "level": "2",
+      "counts": [
+       32,
+       33,
+       31
+      ],
+      "pcts": [
+       "34",
+       "33",
+       "32"
+      ]
+     },
+     {
+      "level": "3",
+      "counts": [
+       20,
+       22,
+       22
+      ],
+      "pcts": [
+       "21",
+       "22",
+       "23"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Size range",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "3.1-5",
+      "counts": [
+       46,
+       48,
+       46
+      ],
+      "pcts": [
+       "48",
+       "48",
+       "48"
+      ]
+     },
+     {
+      "level": "5.1-7",
+      "counts": [
+       44,
+       45,
+       44
+      ],
+      "pcts": [
+       "46",
+       "45",
+       "46"
+      ]
+     },
+     {
+      "level": ">7",
+      "counts": [
+       5,
+       7,
+       6
+      ],
+      "pcts": [
+       "5",
+       "7",
+       "6"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "AFP",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "<100",
+      "counts": [
+       32,
+       32,
+       33
+      ],
+      "pcts": [
+       "34",
+       "32",
+       "34"
+      ]
+     },
+     {
+      "level": "100-200",
+      "counts": [
+       13,
+       17,
+       13
+      ],
+      "pcts": [
+       "14",
+       "17",
+       "14"
+      ]
+     },
+     {
+      "level": "201-400",
+      "counts": [
+       12,
+       13,
+       13
+      ],
+      "pcts": [
+       "13",
+       "13",
+       "14"
+      ]
+     },
+     {
+      "level": ">400",
+      "counts": [
+       38,
+       38,
+       37
+      ],
+      "pcts": [
+       "40",
+       "38",
+       "39"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Ascites",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       16,
+       15,
+       16
+      ],
+      "pcts": [
+       "17",
+       "15",
+       "17"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Child-Pugh",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "A",
+      "counts": [
+       57,
+       60,
+       55
+      ],
+      "pcts": [
+       "60",
+       "60",
+       "57"
+      ]
+     },
+     {
+      "level": "B",
+      "counts": [
+       38,
+       40,
+       41
+      ],
+      "pcts": [
+       "40",
+       "40",
+       "43"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Pain",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       13,
+       14,
+       14
+      ],
+      "pcts": [
+       "14",
+       "14",
+       "15"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Constitutional",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Yes",
+      "counts": [
+       16,
+       16,
+       16
+      ],
+      "pcts": [
+       "17",
+       "16",
+       "17"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Okuda",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "I",
+      "counts": [
+       62,
+       66,
+       63
+      ],
+      "pcts": [
+       "65",
+       "66",
+       "66"
+      ]
+     },
+     {
+      "level": "II",
+      "counts": [
+       33,
+       34,
+       33
+      ],
+      "pcts": [
+       "35",
+       "34",
+       "34"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "CLIP",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "0-1",
+      "counts": [
+       54,
+       58,
+       55
+      ],
+      "pcts": [
+       "57",
+       "58",
+       "57"
+      ]
+     },
+     {
+      "level": "2-4",
+      "counts": [
+       41,
+       42,
+       41
+      ],
+      "pcts": [
+       "43",
+       "42",
+       "43"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "63.5",
+      "sd": "5.5"
+     },
+     {
+      "mean": "63.9",
+      "sd": "5.4"
+     },
+     {
+      "mean": "63.8",
+      "sd": "5.6"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Main tumour size",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.92",
+      "sd": "1.31"
+     },
+     {
+      "mean": "4.98",
+      "sd": "1.35"
+     },
+     {
+      "mean": "4.96",
+      "sd": "1.34"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Bilirubin",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "1.21",
+      "sd": "0.38"
+     },
+     {
+      "mean": "1.24",
+      "sd": "0.36"
+     },
+     {
+      "mean": "1.22",
+      "sd": "0.37"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "AST",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "62.93",
+      "sd": "19.42"
+     },
+     {
+      "mean": "64.08",
+      "sd": "19.21"
+     },
+     {
+      "mean": "63.18",
+      "sd": "18.90"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ALT",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "88.84",
+      "sd": "31.00"
+     },
+     {
+      "mean": "90.43",
+      "sd": "31.48"
+     },
+     {
+      "mean": "89.57",
+      "sd": "31.45"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Albumin",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "3.69",
+      "sd": "0.52"
+     },
+     {
+      "mean": "3.67",
+      "sd": "0.49"
+     },
+     {
+      "mean": "3.66",
+      "sd": "0.49"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "AKP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "185.36",
+      "sd": "77.34"
+     },
+     {
+      "mean": "187.63",
+      "sd": "78.06"
+     },
+     {
+      "mean": "187.70",
+      "sd": "76.31"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "GGT",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "119.67",
+      "sd": "30.07"
+     },
+     {
+      "mean": "120.17",
+      "sd": "29.74"
+     },
+     {
+      "mean": "120.23",
+      "sd": "29.97"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BUN",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "14.15",
+      "sd": "3.16"
+     },
+     {
+      "mean": "14.28",
+      "sd": "3.19"
+     },
+     {
+      "mean": "14.33",
+      "sd": "3.45"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Platelets",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "102.7",
+      "sd": "27.7"
+     },
+     {
+      "mean": "102.3",
+      "sd": "25.3"
+     },
+     {
+      "mean": "102.5",
+      "sd": "27.0"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prothrombin activity",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "75.20",
+      "sd": "8.65"
+     },
+     {
+      "mean": "74.77",
+      "sd": "8.69"
+     },
+     {
+      "mean": "75.30",
+      "sd": "8.51"
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ }
+}

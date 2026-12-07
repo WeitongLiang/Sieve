@@ -1,0 +1,436 @@
+{
+ "paper": {
+  "id": "PMC9586802",
+  "citation": "Disease Markers 2022:2483816 (anlotinib + docetaxel)",
+  "status": "retracted",
+  "extraction": "careful (AI, JATS text/tables)"
+ },
+ "endpoints": [
+  {
+   "name": "2-year survival",
+   "arms": [
+    {
+     "arm": "Control",
+     "n_randomized": 42,
+     "events": 34
+    },
+    {
+     "arm": "Experimental",
+     "n_randomized": 42,
+     "events": 19
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "CR control",
+    "num": 0,
+    "den": 42,
+    "pct": "0.00"
+   },
+   {
+    "label": "PR control",
+    "num": 7,
+    "den": 42,
+    "pct": "16.67"
+   },
+   {
+    "label": "SD control",
+    "num": 22,
+    "den": 42,
+    "pct": "52.38"
+   },
+   {
+    "label": "PD control",
+    "num": 13,
+    "den": 42,
+    "pct": "30.95"
+   },
+   {
+    "label": "CR exp",
+    "num": 4,
+    "den": 42,
+    "pct": "9.52"
+   },
+   {
+    "label": "PR exp",
+    "num": 20,
+    "den": 42,
+    "pct": "47.62"
+   },
+   {
+    "label": "SD exp",
+    "num": 11,
+    "den": 42,
+    "pct": "26.19"
+   },
+   {
+    "label": "PD exp",
+    "num": 7,
+    "den": 42,
+    "pct": "16.67"
+   },
+   {
+    "label": "Overall effectiveness exp",
+    "num": 24,
+    "den": 42,
+    "pct": "57.18",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anemia control",
+    "num": 3,
+    "den": 42,
+    "pct": "7.14"
+   },
+   {
+    "label": "Pyrexia control",
+    "num": 5,
+    "den": 42,
+    "pct": "11.90"
+   },
+   {
+    "label": "Proteinuria control",
+    "num": 6,
+    "den": 42,
+    "pct": "9.52",
+    "source": "Table 3 and text"
+   },
+   {
+    "label": "Nausea control",
+    "num": 9,
+    "den": 42,
+    "pct": "21.43"
+   },
+   {
+    "label": "Liver/kidney control",
+    "num": 4,
+    "den": 42,
+    "pct": "9.52"
+   },
+   {
+    "label": "Overall AE control",
+    "num": 27,
+    "den": 42,
+    "pct": "64.29"
+   },
+   {
+    "label": "Overall AE exp",
+    "num": 12,
+    "den": 42,
+    "pct": "28.57"
+   },
+   {
+    "label": "2-y survival control",
+    "num": 8,
+    "den": 42,
+    "pct": "19.05"
+   },
+   {
+    "label": "2-y survival exp",
+    "num": 23,
+    "den": 42,
+    "pct": "54.76"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Response control",
+    "overall": {
+     "n": 42
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 0
+     },
+     {
+      "sub": "PR",
+      "n": 7
+     },
+     {
+      "sub": "SD",
+      "n": 22
+     },
+     {
+      "sub": "PD",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "label": "Response exp",
+    "overall": {
+     "n": 42
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 4
+     },
+     {
+      "sub": "PR",
+      "n": 20
+     },
+     {
+      "sub": "SD",
+      "n": 11
+     },
+     {
+      "sub": "PD",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "label": "AE control (if one AE per patient)",
+    "overall": {
+     "n": 27
+    },
+    "rows": [
+     {
+      "sub": "a",
+      "n": 3
+     },
+     {
+      "sub": "b",
+      "n": 5
+     },
+     {
+      "sub": "c",
+      "n": 6
+     },
+     {
+      "sub": "d",
+      "n": 9
+     },
+     {
+      "sub": "e",
+      "n": 4
+     }
+    ],
+    "exhaustive": false
+   }
+  ],
+  "tests": [
+   {
+    "label": "2-y survival chi2",
+    "type": "chi2",
+    "table": [
+     [
+      8,
+      34
+     ],
+     [
+      23,
+      19
+     ]
+    ],
+    "stat": "11.503",
+    "p": "0.001"
+   },
+   {
+    "label": "Overall AE chi2",
+    "type": "chi2",
+    "table": [
+     [
+      27,
+      15
+     ],
+     [
+      12,
+      30
+     ]
+    ],
+    "stat": "10769",
+    "p": "0.001",
+    "source": "Table 3"
+   },
+   {
+    "label": "Response chi2 (4 categories)",
+    "type": "chi2",
+    "table": [
+     [
+      0,
+      7,
+      22,
+      13
+     ],
+     [
+      4,
+      20,
+      11,
+      7
+     ]
+    ],
+    "stat": "14.775",
+    "p": "<0.001",
+    "source": "Table 2"
+   },
+   {
+    "label": "Age t",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "62.23",
+      "sd": "5.76",
+      "n": 42
+     },
+     {
+      "mean": "63.07",
+      "sd": "6.21",
+      "n": 42
+     }
+    ],
+    "stat": "0.643",
+    "p": "0.522"
+   },
+   {
+    "label": "Disease duration t",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "5.17",
+      "sd": "2.11",
+      "n": 42
+     },
+     {
+      "mean": "5.23",
+      "sd": "1.98",
+      "n": 42
+     }
+    ],
+    "stat": "0.134",
+    "p": "0.894"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Control",
+   "Experimental"
+  ],
+  "n": [
+   42,
+   42
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "62.23",
+      "sd": "5.76",
+      "n": 42
+     },
+     {
+      "mean": "63.07",
+      "sd": "6.21",
+      "n": 42
+     }
+    ]
+   },
+   {
+    "name": "Disease duration",
+    "type": "continuous",
+    "summary": "sd",
+    "source": "Table 1",
+    "values": [
+     {
+      "mean": "5.17",
+      "sd": "2.11",
+      "n": 42
+     },
+     {
+      "mean": "5.23",
+      "sd": "1.98",
+      "n": 42
+     }
+    ]
+   },
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       26,
+       27
+      ]
+     },
+     {
+      "level": "Female",
+      "counts": [
+       16,
+       15
+      ]
+     }
+    ]
+   },
+   {
+    "name": "TNM",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "II",
+      "counts": [
+       20,
+       19
+      ]
+     },
+     {
+      "level": "III",
+      "counts": [
+       16,
+       15
+      ]
+     },
+     {
+      "level": "IV",
+      "counts": [
+       6,
+       8
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "anlotinib",
+   "timeline": {
+    "enrol_start": "2019-10",
+    "enrol_end": "2021-12",
+    "published": "2022-10",
+    "all_followed_months": 24
+   }
+  }
+ ],
+ "manual_review": [
+  {
+   "module": "other",
+   "item": "Abstract",
+   "finding": "Abstract lists '20 cases of CR' for the experimental arm where Results give 20 PR (typo).",
+   "status": "flag"
+  },
+  {
+   "module": "km_shape",
+   "item": "Survival analysis",
+   "finding": "'Long-term survival' reported only as 2-year proportions with no censoring (8+34=42, 23+19=42) and no time-to-event analysis.",
+   "status": "flag"
+  }
+ ]
+}

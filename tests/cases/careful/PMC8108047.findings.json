@@ -1,0 +1,186 @@
+{
+  "paper": {
+    "id": "PMC8108047",
+    "citation": "Frass M et al. Oncologist 2020;25:e1930 (homeopathy in NSCLC)",
+    "status": "retracted",
+    "extraction": "careful (AI, JATS text; Table 4 and KM figure are images, not available)"
+  },
+  "grade": {
+    "level": 1,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 1,
+      "reporting_error_rate": 0.091,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 4
+    },
+    "reasons": [
+      "1 arithmetic failure(s), soft flags on 4 item(s)"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 1,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 4,
+    "coverage": {
+      "A.cons": {
+        "run": 11,
+        "not_applicable": 0
+      },
+      "C.design": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "C.manual": {
+        "run": 3,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival homeopathy",
+      "message": "23/51 = 45.098% matches 45.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival placebo",
+      "message": "11/47 = 23.404% matches 23.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Survival control",
+      "message": "7/52 = 13.462% matches 13.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y mortality homeopathy",
+      "message": "28/51 = 54.902% matches 54.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y mortality placebo",
+      "message": "36/47 = 76.596% matches 76.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y mortality control",
+      "message": "45/52 = 86.538% matches 86.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Q-potency change homeopathy",
+      "message": "11/51 = 21.569% matches 21.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Q-potency change placebo",
+      "message": "14/47 = 29.787% matches 29.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Enrolled",
+      "message": "Subgroup n sum to overall (158).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Randomised after exclusions",
+      "message": "Subgroup n sum to overall (98).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Q-potency change (Fisher stated)",
+      "message": "Printed p 0.242 not attainable from the printed data: {'Pearson': [0.35112, 0.35112], 'Yates': [0.48361, 0.48361], 'Fisher exact': [0.36565, 0.36565]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "details": {
+        "Pearson": [
+          0.35112,
+          0.35112
+        ],
+        "Yates": [
+          0.48361,
+          0.48361
+        ],
+        "Fisher exact": [
+          0.36565,
+          0.36565
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "C.design.interim_events",
+      "tier": "C",
+      "status": "flag",
+      "item": "Homeopathy NSCLC",
+      "message": "Reported 64 vs planned trigger 140 events (ratio 0.46).",
+      "evidence": "soft"
+    },
+    {
+      "check": "C.manual.protocol",
+      "tier": "C",
+      "status": "flag",
+      "item": "Interim analysis",
+      "message": "Enrolment said to stop because 'the proposed number for an interim analysis was reached' (140 events planned), but the randomised arms report 28+36 = 64 deaths (109 including the non-randomised controls).",
+      "evidence": "soft"
+    },
+    {
+      "check": "C.manual.protocol",
+      "tier": "C",
+      "status": "flag",
+      "item": "ITT",
+      "message": "8 randomised patients excluded after randomisation (EGFR/ALK), yet efficacy described as ITT including all randomised patients.",
+      "evidence": "soft"
+    },
+    {
+      "check": "C.manual.derivation",
+      "tier": "C",
+      "status": "flag",
+      "item": "Estimand wording",
+      "message": "'Estimated survival time (hazard ratio for mean)' conflates restricted mean survival with a hazard ratio.",
+      "evidence": "soft"
+    }
+  ]
+}

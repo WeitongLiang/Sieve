@@ -1,0 +1,5157 @@
+{
+  "paper": {
+    "id": "control_keynote826_jamaoncol2026",
+    "citation": "Hasegawa K et al. KEYNOTE-826 5-year update. JAMA Oncol 2026",
+    "set": "control"
+  },
+  "grade": {
+    "level": 0,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 1.0,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "nothing found infeasible or implausible by the applicable checks"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": 1.0,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 162,
+        "not_applicable": 0
+      },
+      "info.hr_ci": {
+        "run": 54,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 52,
+        "not_applicable": 0
+      },
+      "B.subgroup_underdispersion": {
+        "run": 24,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 28,
+        "not_applicable": 0
+      },
+      "info.cons": {
+        "run": 20,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Overall / Overall",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01059.",
+      "margin": 0.010594863744430028,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Overall / Overall",
+      "message": "Wald width bound (total) satisfiable; slack 0.03576 on log scale.",
+      "margin": 0.03576201524195105,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.9106,
+        "D": 385,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Overall / Overall",
+      "message": "LR one-sided width bound satisfiable; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.9106,
+        "D": 385,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Overall / Overall",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9106 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.9106,
+        "D": 385,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / <65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01619.",
+      "margin": 0.016188947713264012,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / <65",
+      "message": "Wald width bound (total) satisfiable; slack 0.02018 on log scale.",
+      "margin": 0.020179390769040795,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11197,
+        "rho_printed": 0.98472,
+        "D": 324,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / <65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01639.",
+      "margin": 0.01639380977567645,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11197,
+        "rho_printed": 0.98472,
+        "D": 324,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / <65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9847 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11197,
+        "rho_printed": 0.98472,
+        "D": 324,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / >=65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00888.",
+      "margin": 0.008877392505141857,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / >=65",
+      "message": "Wald width bound (total) satisfiable; slack 0.15084 on log scale.",
+      "margin": 0.1508362367773599,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29043,
+        "rho_printed": 0.77741,
+        "D": 61,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / >=65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01389.",
+      "margin": 0.013889112160667128,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29043,
+        "rho_printed": 0.77741,
+        "D": 61,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age / >=65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7774 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29043,
+        "rho_printed": 0.77741,
+        "D": 61,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / White",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00754.",
+      "margin": 0.007539393587680854,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / White",
+      "message": "Wald width bound (total) satisfiable; slack 0.04061 on log scale.",
+      "margin": 0.040609558922195976,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.89129,
+        "D": 234,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / White",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.89129,
+        "D": 234,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / White",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8913 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.89129,
+        "D": 234,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / Other",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01403.",
+      "margin": 0.014026975785812745,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / Other",
+      "message": "Wald width bound (total) satisfiable; slack 0.04375 on log scale.",
+      "margin": 0.04375321316284764,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18468,
+        "rho_printed": 0.92349,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / Other",
+      "message": "LR one-sided width bound satisfiable; slack 0.01449.",
+      "margin": 0.014493007302566863,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18468,
+        "rho_printed": 0.92349,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race / Other",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9235 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18468,
+        "rho_printed": 0.92349,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 0",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00590.",
+      "margin": 0.00589687424677221,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 0",
+      "message": "Wald width bound (total) satisfiable; slack 0.03125 on log scale.",
+      "margin": 0.031254698075277365,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15251,
+        "rho_printed": 0.91962,
+        "D": 187,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 0",
+      "message": "LR one-sided width bound satisfiable; slack 0.01563.",
+      "margin": 0.015627349037638627,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15251,
+        "rho_printed": 0.91962,
+        "D": 187,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 0",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9196 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15251,
+        "rho_printed": 0.91962,
+        "D": 187,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01492.",
+      "margin": 0.01491877268314784,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 1",
+      "message": "Wald width bound (total) satisfiable; slack 0.05269 on log scale.",
+      "margin": 0.05268511746878557,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15225,
+        "rho_printed": 0.8804,
+        "D": 196,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01515.",
+      "margin": 0.015151805020602205,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15225,
+        "rho_printed": 0.8804,
+        "D": 196,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG / 1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8804 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15225,
+        "rho_printed": 0.8804,
+        "D": 196,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01163.",
+      "margin": 0.011629190831234093,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.02772 on log scale.",
+      "margin": 0.027716076947361,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13885,
+        "rho_printed": 0.96047,
+        "D": 216,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01485.",
+      "margin": 0.014848530081272182,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13885,
+        "rho_printed": 0.96047,
+        "D": 216,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9605 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13885,
+        "rho_printed": 0.96047,
+        "D": 216,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01316.",
+      "margin": 0.013163774184901222,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.06159 on log scale.",
+      "margin": 0.061589383368699346,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16523,
+        "rho_printed": 0.86697,
+        "D": 169,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16523,
+        "rho_printed": 0.86697,
+        "D": 169,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8670 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16523,
+        "rho_printed": 0.86697,
+        "D": 169,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01029.",
+      "margin": 0.010292136905054677,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.04341 on log scale.",
+      "margin": 0.043409555785866916,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18533,
+        "rho_printed": 0.91698,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01176.",
+      "margin": 0.011764841579586405,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18533,
+        "rho_printed": 0.91698,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9170 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.18533,
+        "rho_printed": 0.91698,
+        "D": 127,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01513.",
+      "margin": 0.015132978325798407,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.04774 on log scale.",
+      "margin": 0.04773881467987917,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13159,
+        "rho_printed": 0.89539,
+        "D": 258,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01923.",
+      "margin": 0.019231361927887658,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13159,
+        "rho_printed": 0.89539,
+        "D": 258,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8954 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13159,
+        "rho_printed": 0.89539,
+        "D": 258,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Nonsquamous",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01151.",
+      "margin": 0.01150531741893085,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Nonsquamous",
+      "message": "Wald width bound (total) satisfiable; slack 0.06951 on log scale.",
+      "margin": 0.06950944461729791,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.88205,
+        "D": 88,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Nonsquamous",
+      "message": "LR one-sided width bound satisfiable; slack 0.01389.",
+      "margin": 0.013889112160667128,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.88205,
+        "D": 88,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Nonsquamous",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8820 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.88205,
+        "D": 88,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Squamous",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01225.",
+      "margin": 0.012247072286892924,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Squamous",
+      "message": "Wald width bound (total) satisfiable; slack 0.04611 on log scale.",
+      "margin": 0.04611384659517881,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12342,
+        "rho_printed": 0.88715,
+        "D": 296,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Squamous",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12342,
+        "rho_printed": 0.88715,
+        "D": 296,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology / Squamous",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8872 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12342,
+        "rho_printed": 0.88715,
+        "D": 296,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.01662917173928835,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "Censoring by t=24 must lie in [0, 0].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 146,
+        "C_bounds": [
+          0,
+          0
+        ],
+        "events_by_t_bounds": [
+          127,
+          127
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.1174472919934808,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Pembrolizumab",
+      "message": "Censoring by t=60 must lie in [82, 240].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 11,
+        "C_bounds": [
+          82,
+          240
+        ],
+        "events_by_t_bounds": [
+          22,
+          180
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.01453239812440521,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "Censoring by t=24 must lie in [1, 1].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 107,
+        "C_bounds": [
+          1,
+          1
+        ],
+        "events_by_t_bounds": [
+          167,
+          167
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.19808881258326183,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Placebo",
+      "message": "Censoring by t=60 must lie in [51, 254].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 4,
+        "C_bounds": [
+          51,
+          254
+        ],
+        "events_by_t_bounds": [
+          17,
+          220
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Age",
+      "message": "Q=0.28371 on 1 df (lower-tail p=0.4057 at printed values); max-p over rounding cells = 0.4458 (Q <= 0.3498)",
+      "p_value": 0.44579470768199053,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.2837057946398448,
+        "Q_sup": 0.34983721650373345,
+        "df": 1,
+        "p_printed": 0.40571746894871025
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Race",
+      "message": "Q=0.68504 on 1 df (lower-tail p=0.5921 at printed values); max-p over rounding cells = 0.6429 (Q <= 0.848)",
+      "p_value": 0.6428769023817835,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.685041665520909,
+        "Q_sup": 0.8479846455718587,
+        "df": 1,
+        "p_printed": 0.5921439680000731
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / ECOG",
+      "message": "Q=0.19561 on 1 df (lower-tail p=0.3417 at printed values); max-p over rounding cells = 0.4045 (Q <= 0.2819)",
+      "p_value": 0.4045471554556346,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.19560539138532135,
+        "Q_sup": 0.2819087965771627,
+        "df": 1,
+        "p_printed": 0.34170832109348087
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Bev",
+      "message": "Q=0.00000 on 1 df (lower-tail p=0 at printed values); max-p over rounding cells = 0.06227 (Q <= 0.006103)",
+      "p_value": 0.062267585597524086,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.0,
+        "Q_sup": 0.0061027704833562955,
+        "df": 1,
+        "p_printed": 0.0
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Metastatic",
+      "message": "Q=4.67419 on 1 df (lower-tail p=0.9694 at printed values); max-p over rounding cells = 0.9777 (Q <= 5.226)",
+      "p_value": 0.9777460013816016,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 4.674185284441826,
+        "Q_sup": 5.225816314699684,
+        "df": 1,
+        "p_printed": 0.9693807771223829
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 / Histology",
+      "message": "Q=0.81743 on 1 df (lower-tail p=0.6341 at printed values); max-p over rounding cells = 0.6761 (Q <= 0.9729)",
+      "p_value": 0.6760522655511189,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.8174281273604734,
+        "Q_sup": 0.9729412462328324,
+        "df": 1,
+        "p_printed": 0.6340668044154776
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Overall / Overall",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01112.",
+      "margin": 0.011119670823287076,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Overall / Overall",
+      "message": "Wald width bound (total) satisfiable; slack 0.02853 on log scale.",
+      "margin": 0.028534988085251123,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09858,
+        "rho_printed": 0.93552,
+        "D": 440,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Overall / Overall",
+      "message": "LR one-sided width bound satisfiable; slack 0.01563.",
+      "margin": 0.01562531790308086,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09858,
+        "rho_printed": 0.93552,
+        "D": 440,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Overall / Overall",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9355 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09858,
+        "rho_printed": 0.93552,
+        "D": 440,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / <65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01059.",
+      "margin": 0.010594863744430028,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / <65",
+      "message": "Wald width bound (total) satisfiable; slack 0.02774 on log scale.",
+      "margin": 0.027743368666801105,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.94752,
+        "D": 370,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / <65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01447.",
+      "margin": 0.014466214724495774,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.94752,
+        "D": 370,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / <65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9475 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10682,
+        "rho_printed": 0.94752,
+        "D": 370,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / >=65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01114.",
+      "margin": 0.011139971726490089,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / >=65",
+      "message": "Wald width bound (total) satisfiable; slack 0.16157 on log scale.",
+      "margin": 0.16157027763318732,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.27662,
+        "rho_printed": 0.74679,
+        "D": 70,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / >=65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01235.",
+      "margin": 0.012345835822299367,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.27662,
+        "rho_printed": 0.74679,
+        "D": 70,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Age / >=65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7468 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.27662,
+        "rho_printed": 0.74679,
+        "D": 70,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / White",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01587.",
+      "margin": 0.015873349156290184,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / White",
+      "message": "Wald width bound (total) satisfiable; slack 0.03469 on log scale.",
+      "margin": 0.03469130491283573,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12822,
+        "rho_printed": 0.92858,
+        "D": 262,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / White",
+      "message": "LR one-sided width bound satisfiable; slack 0.01587.",
+      "margin": 0.015873349156290184,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12822,
+        "rho_printed": 0.92858,
+        "D": 262,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / White",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9286 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12822,
+        "rho_printed": 0.92858,
+        "D": 262,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / Other",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00965.",
+      "margin": 0.00964906099161078,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / Other",
+      "message": "Wald width bound (total) satisfiable; slack 0.04307 on log scale.",
+      "margin": 0.04307187296933357,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16855,
+        "rho_printed": 0.92024,
+        "D": 153,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / Other",
+      "message": "LR one-sided width bound satisfiable; slack 0.01538.",
+      "margin": 0.015384918839479456,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16855,
+        "rho_printed": 0.92024,
+        "D": 153,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Race / Other",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9202 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16855,
+        "rho_printed": 0.92024,
+        "D": 153,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 0",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01121.",
+      "margin": 0.011211383472118475,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 0",
+      "message": "Wald width bound (total) satisfiable; slack 0.03834 on log scale.",
+      "margin": 0.038340759113660194,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14117,
+        "rho_printed": 0.92491,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 0",
+      "message": "LR one-sided width bound satisfiable; slack 0.01639.",
+      "margin": 0.01639380977567645,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14117,
+        "rho_printed": 0.92491,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 0",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9249 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14117,
+        "rho_printed": 0.92491,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01174.",
+      "margin": 0.011742325671347364,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 1",
+      "message": "Wald width bound (total) satisfiable; slack 0.04739 on log scale.",
+      "margin": 0.04739138476670379,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14276,
+        "rho_printed": 0.88806,
+        "D": 221,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01449.",
+      "margin": 0.014493007302566863,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14276,
+        "rho_printed": 0.88806,
+        "D": 221,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG / 1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8881 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14276,
+        "rho_printed": 0.88806,
+        "D": 221,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / <1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00943.",
+      "margin": 0.009432835127833328,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / <1",
+      "message": "Wald width bound (total) satisfiable; slack 0.06035 on log scale.",
+      "margin": 0.06035199987592632,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28207,
+        "rho_printed": 0.9141,
+        "D": 55,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / <1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01220.",
+      "margin": 0.012195273093818265,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28207,
+        "rho_printed": 0.9141,
+        "D": 55,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / <1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9141 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28207,
+        "rho_printed": 0.9141,
+        "D": 55,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / 1-<10",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00845.",
+      "margin": 0.008452840122326055,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / 1-<10",
+      "message": "Wald width bound (total) satisfiable; slack 0.03867 on log scale.",
+      "margin": 0.03867416122387479,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.91807,
+        "D": 168,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / 1-<10",
+      "message": "LR one-sided width bound satisfiable; slack 0.01449.",
+      "margin": 0.014493007302566863,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.91807,
+        "D": 168,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / 1-<10",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9181 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.91807,
+        "D": 168,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / >=10",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01421.",
+      "margin": 0.014206159022413511,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / >=10",
+      "message": "Wald width bound (total) satisfiable; slack 0.04242 on log scale.",
+      "margin": 0.0424244809706551,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14191,
+        "rho_printed": 0.91529,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / >=10",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14191,
+        "rho_printed": 0.91529,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS / >=10",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9153 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14191,
+        "rho_printed": 0.91529,
+        "D": 217,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01587.",
+      "margin": 0.015873316371505408,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.03070 on log scale.",
+      "margin": 0.03069679052087626,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.94596,
+        "D": 249,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.94596,
+        "D": 249,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9460 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.94596,
+        "D": 249,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00703.",
+      "margin": 0.007028556402910724,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.04115 on log scale.",
+      "margin": 0.041150682205610356,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15277,
+        "rho_printed": 0.89736,
+        "D": 191,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01471.",
+      "margin": 0.0147061473896955,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15277,
+        "rho_printed": 0.89736,
+        "D": 191,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8974 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15277,
+        "rho_printed": 0.89736,
+        "D": 191,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00623.",
+      "margin": 0.0062283338410523414,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.03522 on log scale.",
+      "margin": 0.03522357851330893,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17469,
+        "rho_printed": 0.92305,
+        "D": 142,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01176.",
+      "margin": 0.011764841579586405,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17469,
+        "rho_printed": 0.92305,
+        "D": 142,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9231 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17469,
+        "rho_printed": 0.92305,
+        "D": 142,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00884.",
+      "margin": 0.008843143663493924,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.03210 on log scale.",
+      "margin": 0.032101441132427966,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12064,
+        "rho_printed": 0.92225,
+        "D": 298,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01605.",
+      "margin": 0.01605072056621404,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12064,
+        "rho_printed": 0.92225,
+        "D": 298,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9223 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12064,
+        "rho_printed": 0.92225,
+        "D": 298,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.01296351386490846,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "Censoring by t=24 must lie in [2, 3].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 159,
+        "C_bounds": [
+          2,
+          3
+        ],
+        "events_by_t_bounds": [
+          146,
+          147
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: plain).",
+      "margin": 0.12309955789765192,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "plain"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Pembrolizumab",
+      "message": "Censoring by t=60 must lie in [89, 268].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 13,
+        "C_bounds": [
+          89,
+          268
+        ],
+        "events_by_t_bounds": [
+          27,
+          206
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.021212613118367418,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "Censoring by t=24 must lie in [1, 2].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 118,
+        "C_bounds": [
+          1,
+          2
+        ],
+        "events_by_t_bounds": [
+          189,
+          190
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.21672630680644445,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT / Placebo",
+      "message": "Censoring by t=60 must lie in [52, 286].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 4,
+        "C_bounds": [
+          52,
+          286
+        ],
+        "events_by_t_bounds": [
+          19,
+          253
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / Age",
+      "message": "Q=0.81268 on 1 df (lower-tail p=0.6327 at printed values); max-p over rounding cells = 0.6657 (Q <= 0.9321)",
+      "p_value": 0.6656823144685042,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.8126815408329893,
+        "Q_sup": 0.932100577561291,
+        "df": 1,
+        "p_printed": 0.6326713618760484
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / Race",
+      "message": "Q=0.02178 on 1 df (lower-tail p=0.1173 at printed values); max-p over rounding cells = 0.18 (Q <= 0.0518)",
+      "p_value": 0.18004289009138102,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.0217769358734577,
+        "Q_sup": 0.05180182442792513,
+        "df": 1,
+        "p_printed": 0.1173179504601142
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / ECOG",
+      "message": "Q=0.37673 on 1 df (lower-tail p=0.4606 at printed values); max-p over rounding cells = 0.5231 (Q <= 0.5059)",
+      "p_value": 0.5230916575966328,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.3767323702534221,
+        "Q_sup": 0.5059247495897305,
+        "df": 1,
+        "p_printed": 0.46064277454625335
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / CPS",
+      "message": "Q=1.65573 on 2 df (lower-tail p=0.563 at printed values); max-p over rounding cells = 0.6193 (Q <= 1.931)",
+      "p_value": 0.6192688274345403,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 1.6557252013902892,
+        "Q_sup": 1.931323473429084,
+        "df": 2,
+        "p_printed": 0.56301770548667
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / Bev",
+      "message": "Q=0.21163 on 1 df (lower-tail p=0.3545 at printed values); max-p over rounding cells = 0.4195 (Q <= 0.3055)",
+      "p_value": 0.4195144465346149,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.21162859081814955,
+        "Q_sup": 0.30545033622176004,
+        "df": 1,
+        "p_printed": 0.35450608503652786
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "OS ITT / Metastatic",
+      "message": "Q=4.20446 on 1 df (lower-tail p=0.9597 at printed values); max-p over rounding cells = 0.9704 (Q <= 4.735)",
+      "p_value": 0.9704375840319084,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 4.204462738182515,
+        "Q_sup": 4.734559595364815,
+        "df": 1,
+        "p_printed": 0.9596822559254855
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Overall / Overall",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01086.",
+      "margin": 0.01085554380840148,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Overall / Overall",
+      "message": "Wald width bound (total) satisfiable; slack 0.01940 on log scale.",
+      "margin": 0.019402165069774657,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09987,
+        "rho_printed": 0.99025,
+        "D": 405,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Overall / Overall",
+      "message": "LR one-sided width bound satisfiable; slack 0.01351.",
+      "margin": 0.013514256402419322,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09987,
+        "rho_printed": 0.99025,
+        "D": 405,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Overall / Overall",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9902 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09987,
+        "rho_printed": 0.99025,
+        "D": 405,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / <65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01329.",
+      "margin": 0.013291873053371539,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / <65",
+      "message": "Wald width bound (total) satisfiable; slack 0.01582 on log scale.",
+      "margin": 0.015816728676448066,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10711,
+        "rho_printed": 1.01065,
+        "D": 345,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / <65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01033.",
+      "margin": 0.01033024407339267,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10711,
+        "rho_printed": 1.01065,
+        "D": 345,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / <65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0107 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10711,
+        "rho_printed": 1.01065,
+        "D": 345,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / >=65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01298.",
+      "margin": 0.012976462668710942,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / >=65",
+      "message": "Wald width bound (total) satisfiable; slack 0.16953 on log scale.",
+      "margin": 0.16952646777277214,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29714,
+        "rho_printed": 0.75509,
+        "D": 60,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / >=65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01429.",
+      "margin": 0.014285957247476555,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29714,
+        "rho_printed": 0.75509,
+        "D": 60,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age / >=65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7551 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29714,
+        "rho_printed": 0.75509,
+        "D": 60,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / White",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00803.",
+      "margin": 0.008025974910282119,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / White",
+      "message": "Wald width bound (total) satisfiable; slack 0.04280 on log scale.",
+      "margin": 0.04280007018063814,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13605,
+        "rho_printed": 0.8857,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / White",
+      "message": "LR one-sided width bound satisfiable; slack 0.01724.",
+      "margin": 0.017241806434506013,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13605,
+        "rho_printed": 0.8857,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / White",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8857 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13605,
+        "rho_printed": 0.8857,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / Other",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01297.",
+      "margin": 0.012966691013252207,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / Other",
+      "message": "Wald width bound (total) satisfiable; slack 0.03298 on log scale.",
+      "margin": 0.03298121331093118,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17683,
+        "rho_printed": 0.95469,
+        "D": 134,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / Other",
+      "message": "LR one-sided width bound satisfiable; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17683,
+        "rho_printed": 0.95469,
+        "D": 134,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race / Other",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9547 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17683,
+        "rho_printed": 0.95469,
+        "D": 134,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 0",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01329.",
+      "margin": 0.013288715058523248,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 0",
+      "message": "Wald width bound (total) satisfiable; slack 0.04573 on log scale.",
+      "margin": 0.045733416691871254,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14717,
+        "rho_printed": 0.90978,
+        "D": 203,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 0",
+      "message": "LR one-sided width bound satisfiable; slack 0.01818.",
+      "margin": 0.018182319083190457,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14717,
+        "rho_printed": 0.90978,
+        "D": 203,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 0",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9098 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14717,
+        "rho_printed": 0.90978,
+        "D": 203,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00940.",
+      "margin": 0.009397156590568556,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 1",
+      "message": "Wald width bound (total) satisfiable; slack 0.06385 on log scale.",
+      "margin": 0.06384748633850423,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15414,
+        "rho_printed": 0.84183,
+        "D": 200,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01563.",
+      "margin": 0.01562531790308086,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15414,
+        "rho_printed": 0.84183,
+        "D": 200,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG / 1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8418 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15414,
+        "rho_printed": 0.84183,
+        "D": 200,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01676.",
+      "margin": 0.016761775646589983,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.03614 on log scale.",
+      "margin": 0.03614284056816486,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13262,
+        "rho_printed": 0.93203,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13262,
+        "rho_printed": 0.93203,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9320 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13262,
+        "rho_printed": 0.93203,
+        "D": 244,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01428.",
+      "margin": 0.014280938583588865,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.05789 on log scale.",
+      "margin": 0.05788823302012891,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16798,
+        "rho_printed": 0.8805,
+        "D": 161,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01639.",
+      "margin": 0.01639380977567645,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16798,
+        "rho_printed": 0.8805,
+        "D": 161,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8805 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16798,
+        "rho_printed": 0.8805,
+        "D": 161,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00493.",
+      "margin": 0.004934250570376858,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.03991 on log scale.",
+      "margin": 0.039907223730492714,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17902,
+        "rho_printed": 0.90447,
+        "D": 138,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01205.",
+      "margin": 0.012048338516174512,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17902,
+        "rho_printed": 0.90447,
+        "D": 138,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9045 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17902,
+        "rho_printed": 0.90447,
+        "D": 138,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00720.",
+      "margin": 0.007202070992827103,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.04036 on log scale.",
+      "margin": 0.040362221053311054,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.88218,
+        "D": 267,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01961.",
+      "margin": 0.019608471388376292,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.88218,
+        "D": 267,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8822 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13032,
+        "rho_printed": 0.88218,
+        "D": 267,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Nonsquamous",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01578.",
+      "margin": 0.01577834566114389,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Nonsquamous",
+      "message": "Wald width bound (total) satisfiable; slack 0.07640 on log scale.",
+      "margin": 0.07639845716542282,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.21894,
+        "rho_printed": 0.86924,
+        "D": 96,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Nonsquamous",
+      "message": "LR one-sided width bound satisfiable; slack 0.01667.",
+      "margin": 0.01666705248521172,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.21894,
+        "rho_printed": 0.86924,
+        "D": 96,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Nonsquamous",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8692 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.21894,
+        "rho_printed": 0.86924,
+        "D": 96,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Squamous",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00869.",
+      "margin": 0.008689688657186556,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Squamous",
+      "message": "Wald width bound (total) satisfiable; slack 0.02749 on log scale.",
+      "margin": 0.027491009491140417,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11633,
+        "rho_printed": 0.95963,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Squamous",
+      "message": "LR one-sided width bound satisfiable; slack 0.01539.",
+      "margin": 0.015392823461887306,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11633,
+        "rho_printed": 0.95963,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology / Squamous",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9596 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11633,
+        "rho_printed": 0.95963,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.057133354203747544,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "Censoring by t=24 must lie in [10, 28].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 88,
+        "C_bounds": [
+          10,
+          28
+        ],
+        "events_by_t_bounds": [
+          157,
+          175
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.07772156540616848,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Pembrolizumab",
+      "message": "Censoring by t=60 must lie in [66, 240].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 9,
+        "C_bounds": [
+          66,
+          240
+        ],
+        "events_by_t_bounds": [
+          24,
+          198
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.09546107900274037,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "Censoring by t=24 must lie in [9, 46].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 43,
+        "C_bounds": [
+          9,
+          46
+        ],
+        "events_by_t_bounds": [
+          186,
+          223
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.11725344550429129,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Placebo",
+      "message": "Censoring by t=60 must lie in [27, 264].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 1,
+        "C_bounds": [
+          27,
+          264
+        ],
+        "events_by_t_bounds": [
+          10,
+          247
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Age",
+      "message": "Q=0.42308 on 1 df (lower-tail p=0.4846 at printed values); max-p over rounding cells = 0.5244 (Q <= 0.509)",
+      "p_value": 0.5244243545424636,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.42307968349621566,
+        "Q_sup": 0.5089917508068785,
+        "df": 1,
+        "p_printed": 0.4845956713956183
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Race",
+      "message": "Q=0.08935 on 1 df (lower-tail p=0.235 at printed values); max-p over rounding cells = 0.2994 (Q <= 0.1478)",
+      "p_value": 0.29936992350820546,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.08935387688980016,
+        "Q_sup": 0.14781723329594787,
+        "df": 1,
+        "p_printed": 0.23499982018224266
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / ECOG",
+      "message": "Q=0.50571 on 1 df (lower-tail p=0.523 at printed values); max-p over rounding cells = 0.5849 (Q <= 0.664)",
+      "p_value": 0.5848556011799197,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.5057099037578007,
+        "Q_sup": 0.6640197449992651,
+        "df": 1,
+        "p_printed": 0.5229980732281376
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Bev",
+      "message": "Q=0.10042 on 1 df (lower-tail p=0.2487 at printed values); max-p over rounding cells = 0.3169 (Q <= 0.1666)",
+      "p_value": 0.31688758809480716,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.10042219100406641,
+        "Q_sup": 0.16664329508403897,
+        "df": 1,
+        "p_printed": 0.24867642457901504
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Metastatic",
+      "message": "Q=4.83763 on 1 df (lower-tail p=0.9722 at printed values); max-p over rounding cells = 0.9803 (Q <= 5.435)",
+      "p_value": 0.9802590566386249,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 4.837633870251907,
+        "Q_sup": 5.434659118145337,
+        "df": 1,
+        "p_printed": 0.972154924323003
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 / Histology",
+      "message": "Q=0.07744 on 1 df (lower-tail p=0.2192 at printed values); max-p over rounding cells = 0.2789 (Q <= 0.1274)",
+      "p_value": 0.27886076474172544,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.07743908363118902,
+        "Q_sup": 0.12740376874267337,
+        "df": 1,
+        "p_printed": 0.21920164169424783
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Overall / Overall",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00941.",
+      "margin": 0.009407803562419603,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Overall / Overall",
+      "message": "Wald width bound (total) satisfiable; slack 0.02289 on log scale.",
+      "margin": 0.022892651375717,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09496,
+        "rho_printed": 0.9664,
+        "D": 459,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Overall / Overall",
+      "message": "LR one-sided width bound satisfiable; slack 0.01410.",
+      "margin": 0.014097269666916656,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09496,
+        "rho_printed": 0.9664,
+        "D": 459,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Overall / Overall",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9664 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.09496,
+        "rho_printed": 0.9664,
+        "D": 459,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / <65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01445.",
+      "margin": 0.01445187309117446,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / <65",
+      "message": "Wald width bound (total) satisfiable; slack 0.04613 on log scale.",
+      "margin": 0.04612586616676817,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10881,
+        "rho_printed": 0.87078,
+        "D": 388,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / <65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01724.",
+      "margin": 0.017241806434506013,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10881,
+        "rho_printed": 0.87078,
+        "D": 388,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / <65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8708 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.10881,
+        "rho_printed": 0.87078,
+        "D": 388,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / >=65",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00768.",
+      "margin": 0.007678561023961111,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / >=65",
+      "message": "Wald width bound (total) satisfiable; slack 0.21067 on log scale.",
+      "margin": 0.21066999390615504,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28897,
+        "rho_printed": 0.67467,
+        "D": 71,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / >=65",
+      "message": "LR one-sided width bound satisfiable; slack 0.01176.",
+      "margin": 0.011764841579586405,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28897,
+        "rho_printed": 0.67467,
+        "D": 71,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age / >=65",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.6747 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.28897,
+        "rho_printed": 0.67467,
+        "D": 71,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / White",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00928.",
+      "margin": 0.009279742344086905,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / White",
+      "message": "Wald width bound (total) satisfiable; slack 0.04664 on log scale.",
+      "margin": 0.04663662985877243,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12929,
+        "rho_printed": 0.88297,
+        "D": 271,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / White",
+      "message": "LR one-sided width bound satisfiable; slack 0.01563.",
+      "margin": 0.01562531790308086,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12929,
+        "rho_printed": 0.88297,
+        "D": 271,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / White",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8830 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12929,
+        "rho_printed": 0.88297,
+        "D": 271,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / Other",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00603.",
+      "margin": 0.0060267938507834184,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / Other",
+      "message": "Wald width bound (total) satisfiable; slack 0.04336 on log scale.",
+      "margin": 0.043357499713451375,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16755,
+        "rho_printed": 0.89055,
+        "D": 160,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / Other",
+      "message": "LR one-sided width bound satisfiable; slack 0.01695.",
+      "margin": 0.016949558313773316,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16755,
+        "rho_printed": 0.89055,
+        "D": 160,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race / Other",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8905 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16755,
+        "rho_printed": 0.89055,
+        "D": 160,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 0",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00754.",
+      "margin": 0.007539393587680854,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 0",
+      "message": "Wald width bound (total) satisfiable; slack 0.04170 on log scale.",
+      "margin": 0.04170116275057323,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.88749,
+        "D": 235,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 0",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.88749,
+        "D": 235,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 0",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8875 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13849,
+        "rho_printed": 0.88749,
+        "D": 235,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01237.",
+      "margin": 0.012366362595163327,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 1",
+      "message": "Wald width bound (total) satisfiable; slack 0.05945 on log scale.",
+      "margin": 0.05945015835850376,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14555,
+        "rho_printed": 0.85052,
+        "D": 222,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01449.",
+      "margin": 0.014493007302566863,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14555,
+        "rho_printed": 0.85052,
+        "D": 222,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG / 1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8505 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.14555,
+        "rho_printed": 0.85052,
+        "D": 222,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / <1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01078.",
+      "margin": 0.010780054013860868,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / <1",
+      "message": "Wald width bound (total) satisfiable; slack 0.10184 on log scale.",
+      "margin": 0.10183540407618707,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29484,
+        "rho_printed": 0.85208,
+        "D": 54,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / <1",
+      "message": "LR one-sided width bound satisfiable; slack 0.01099.",
+      "margin": 0.010989121575595201,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29484,
+        "rho_printed": 0.85208,
+        "D": 54,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / <1",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8521 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.29484,
+        "rho_printed": 0.85208,
+        "D": 54,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / 1-<10",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01224.",
+      "margin": 0.012243088221667586,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / 1-<10",
+      "message": "Wald width bound (total) satisfiable; slack 0.04165 on log scale.",
+      "margin": 0.04165082185402602,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15831,
+        "rho_printed": 0.91723,
+        "D": 174,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / 1-<10",
+      "message": "LR one-sided width bound satisfiable; slack 0.01471.",
+      "margin": 0.0147061473896955,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15831,
+        "rho_printed": 0.91723,
+        "D": 174,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / 1-<10",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9172 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.15831,
+        "rho_printed": 0.91723,
+        "D": 174,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / >=10",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01660.",
+      "margin": 0.016599034704797955,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / >=10",
+      "message": "Wald width bound (total) satisfiable; slack 0.03471 on log scale.",
+      "margin": 0.034708423085811124,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13537,
+        "rho_printed": 0.94498,
+        "D": 231,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / >=10",
+      "message": "LR one-sided width bound satisfiable; slack 0.01923.",
+      "margin": 0.019231361927887658,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13537,
+        "rho_printed": 0.94498,
+        "D": 231,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS / >=10",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9450 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.13537,
+        "rho_printed": 0.94498,
+        "D": 231,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01247.",
+      "margin": 0.012470777867904626,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.04511 on log scale.",
+      "margin": 0.045106623647506616,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12689,
+        "rho_printed": 0.89362,
+        "D": 278,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01724.",
+      "margin": 0.017241806434506013,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12689,
+        "rho_printed": 0.89362,
+        "D": 278,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8936 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.12689,
+        "rho_printed": 0.89362,
+        "D": 278,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00687.",
+      "margin": 0.006866692333536761,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.06390 on log scale.",
+      "margin": 0.06389526229949483,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.85213,
+        "D": 181,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01471.",
+      "margin": 0.0147061473896955,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.85213,
+        "D": 181,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8521 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.16104,
+        "rho_printed": 0.85213,
+        "D": 181,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / Yes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00914.",
+      "margin": 0.009135499438034322,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / Yes",
+      "message": "Wald width bound (total) satisfiable; slack 0.05087 on log scale.",
+      "margin": 0.05086609067761205,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17247,
+        "rho_printed": 0.89059,
+        "D": 151,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / Yes",
+      "message": "LR one-sided width bound satisfiable; slack 0.01205.",
+      "margin": 0.012048338516174512,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17247,
+        "rho_printed": 0.89059,
+        "D": 151,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / Yes",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8906 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.17247,
+        "rho_printed": 0.89059,
+        "D": 151,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / No",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00934.",
+      "margin": 0.009339175419696533,
+      "source": "Fig b",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / No",
+      "message": "Wald width bound (total) satisfiable; slack 0.03613 on log scale.",
+      "margin": 0.036134520686957605,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11845,
+        "rho_printed": 0.92567,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / No",
+      "message": "LR one-sided width bound satisfiable; slack 0.01818.",
+      "margin": 0.018182319083190457,
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11845,
+        "rho_printed": 0.92567,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic / No",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9257 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig b",
+      "details": {
+        "s_printed": 0.11845,
+        "rho_printed": 0.92567,
+        "D": 308,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.06321213234924294,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "Censoring by t=24 must lie in [12, 33].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 95,
+        "C_bounds": [
+          12,
+          33
+        ],
+        "events_by_t_bounds": [
+          180,
+          201
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.09155594507120801,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Pembrolizumab",
+      "message": "Censoring by t=60 must lie in [71, 269].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 10,
+        "C_bounds": [
+          71,
+          269
+        ],
+        "events_by_t_bounds": [
+          29,
+          227
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "S(24) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.10051163839064592,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "Censoring by t=24 must lie in [10, 58].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 24,
+        "R": 44,
+        "C_bounds": [
+          10,
+          58
+        ],
+        "events_by_t_bounds": [
+          207,
+          255
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.12752632769826344,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT / Placebo",
+      "message": "Censoring by t=60 must lie in [27, 297].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 1,
+        "C_bounds": [
+          27,
+          297
+        ],
+        "events_by_t_bounds": [
+          11,
+          281
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / Age",
+      "message": "Q=1.53218 on 1 df (lower-tail p=0.7842 at printed values); max-p over rounding cells = 0.8082 (Q <= 1.704)",
+      "p_value": 0.8082116601996552,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 1.5321799520329897,
+        "Q_sup": 1.7038263000713145,
+        "df": 1,
+        "p_printed": 0.7842144325577913
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / Race",
+      "message": "Q=0.14774 on 1 df (lower-tail p=0.2993 at printed values); max-p over rounding cells = 0.3653 (Q <= 0.2257)",
+      "p_value": 0.3653000694808783,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.14773903818106446,
+        "Q_sup": 0.22574103218840236,
+        "df": 1,
+        "p_printed": 0.2992945541207174
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / ECOG",
+      "message": "Q=0.90433 on 1 df (lower-tail p=0.6584 at printed values); max-p over rounding cells = 0.712 (Q <= 1.129)",
+      "p_value": 0.7119827187927467,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.9043272642693223,
+        "Q_sup": 1.1288663335026135,
+        "df": 1,
+        "p_printed": 0.658375943627783
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / CPS",
+      "message": "Q=3.70136 on 2 df (lower-tail p=0.8429 at printed values); max-p over rounding cells = 0.8766 (Q <= 4.185)",
+      "p_value": 0.8765966134309443,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 3.70135553525357,
+        "Q_sup": 4.184593448107821,
+        "df": 2,
+        "p_printed": 0.8428693678406485
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / Bev",
+      "message": "Q=0.60191 on 1 df (lower-tail p=0.5621 at printed values); max-p over rounding cells = 0.6206 (Q <= 0.7726)",
+      "p_value": 0.6205831745614896,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.6019071009732979,
+        "Q_sup": 0.7725905846973437,
+        "df": 1,
+        "p_printed": 0.5621486955770312
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "PFS ITT / Metastatic",
+      "message": "Q=3.86845 on 1 df (lower-tail p=0.9508 at printed values); max-p over rounding cells = 0.9636 (Q <= 4.379)",
+      "p_value": 0.9636154230368069,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 3.8684520124038944,
+        "Q_sup": 4.378988795233208,
+        "df": 1,
+        "p_printed": 0.9507981184753398
+      }
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 vs OS CPS>=1 / Pembrolizumab",
+      "message": "Risk tables nested at 12 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 vs OS CPS>=1 / Placebo",
+      "message": "Risk tables nested at 12 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT vs OS ITT / Pembrolizumab",
+      "message": "Risk tables nested at 12 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT vs OS ITT / Placebo",
+      "message": "Risk tables nested at 12 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Age",
+      "message": "Subgroup events sum to overall (385).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Age",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest Race",
+      "message": "Subgroup events sum to 361 < overall 385 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest Race",
+      "message": "Subgroup n sum to 514 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest ECOG",
+      "message": "Subgroup events sum to 383 < overall 385 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest ECOG",
+      "message": "Subgroup n sum to 546 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Bev",
+      "message": "Subgroup events sum to overall (385).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Bev",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Metastatic",
+      "message": "Subgroup events sum to overall (385).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS CPS>=1 forest Metastatic",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest Histology",
+      "message": "Subgroup events sum to 384 < overall 385 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS CPS>=1 forest Histology",
+      "message": "Subgroup n sum to 547 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Age",
+      "message": "Subgroup events sum to overall (440).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Age",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS ITT forest Race",
+      "message": "Subgroup events sum to 415 < overall 440 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS ITT forest Race",
+      "message": "Subgroup n sum to 581 < overall 617 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS ITT forest ECOG",
+      "message": "Subgroup events sum to 438 < overall 440 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "OS ITT forest ECOG",
+      "message": "Subgroup n sum to 615 < overall 617 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest CPS",
+      "message": "Subgroup events sum to overall (440).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest CPS",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Bev",
+      "message": "Subgroup events sum to overall (440).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Bev",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Metastatic",
+      "message": "Subgroup events sum to overall (440).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS ITT forest Metastatic",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Age",
+      "message": "Subgroup events sum to overall (405).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Age",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest Race",
+      "message": "Subgroup events sum to 378 < overall 405 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest Race",
+      "message": "Subgroup n sum to 514 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest ECOG",
+      "message": "Subgroup events sum to 403 < overall 405 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest ECOG",
+      "message": "Subgroup n sum to 546 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Bev",
+      "message": "Subgroup events sum to overall (405).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Bev",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Metastatic",
+      "message": "Subgroup events sum to overall (405).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS CPS>=1 forest Metastatic",
+      "message": "Subgroup n sum to overall (548).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest Histology",
+      "message": "Subgroup events sum to 404 < overall 405 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS CPS>=1 forest Histology",
+      "message": "Subgroup n sum to 547 < overall 548 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Age",
+      "message": "Subgroup events sum to overall (459).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Age",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS ITT forest Race",
+      "message": "Subgroup events sum to 431 < overall 459 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS ITT forest Race",
+      "message": "Subgroup n sum to 581 < overall 617 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS ITT forest ECOG",
+      "message": "Subgroup events sum to 457 < overall 459 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "PFS ITT forest ECOG",
+      "message": "Subgroup n sum to 615 < overall 617 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest CPS",
+      "message": "Subgroup events sum to overall (459).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest CPS",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Bev",
+      "message": "Subgroup events sum to overall (459).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Bev",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Metastatic",
+      "message": "Subgroup events sum to overall (459).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PFS ITT forest Metastatic",
+      "message": "Subgroup n sum to overall (617).",
+      "premise": "none"
+    }
+  ]
+}

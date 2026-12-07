@@ -1,0 +1,1514 @@
+{
+ "paper": {
+  "id": "retracted_cooperate_lancet2003",
+  "citation": "Nakao N et al. COOPERATE. Lancet 2003;361:117 (retracted 2009)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Combination vs losartan",
+   "arms": [
+    {
+     "arm": "Combination",
+     "n_randomized": 88,
+     "events": 10,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36
+      ],
+      "at_risk": [
+       88,
+       87,
+       86,
+       83,
+       76,
+       73,
+       67
+      ]
+     },
+     "role": "arm1"
+    },
+    {
+     "arm": "Losartan",
+     "n_randomized": 89,
+     "events": 20,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36
+      ],
+      "at_risk": [
+       89,
+       88,
+       84,
+       79,
+       65,
+       59,
+       47
+      ]
+     },
+     "role": "arm0"
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "Primary, combination vs losartan",
+     "hr": "0.40",
+     "lo": "0.17",
+     "hi": "0.69",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Abstract/Results",
+     "p_value": "0.016",
+     "events_arm1": 10,
+     "events_arm0": 20,
+     "events_total": 30,
+     "n_arm1": 85,
+     "n_arm0": 86
+    }
+   ]
+  },
+  {
+   "name": "Combination vs trandolapril",
+   "arms": [
+    {
+     "arm": "Combination",
+     "n_randomized": 88,
+     "events": 10,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36
+      ],
+      "at_risk": [
+       88,
+       87,
+       86,
+       83,
+       76,
+       73,
+       67
+      ]
+     },
+     "role": "arm1"
+    },
+    {
+     "arm": "Trandolapril",
+     "n_randomized": 86,
+     "events": 20,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36
+      ],
+      "at_risk": [
+       86,
+       85,
+       83,
+       75,
+       72,
+       63,
+       58
+      ]
+     },
+     "role": "arm0"
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "Primary, combination vs trandolapril",
+     "hr": "0.38",
+     "lo": "0.18",
+     "hi": "0.63",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Abstract/Results",
+     "p_value": "0.018",
+     "events_arm1": 10,
+     "events_arm0": 20,
+     "events_total": 30,
+     "n_arm1": 85,
+     "n_arm0": 85
+    }
+   ]
+  },
+  {
+   "name": "Table 2/3 (no event counts)",
+   "hr_rows": [
+    {
+     "label": "Combination (multivariable, Table 2)",
+     "hr": "0.38",
+     "lo": "0.18",
+     "hi": "0.63",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.011"
+    },
+    {
+     "label": "Age per 10 y",
+     "hr": "1.30",
+     "lo": "1.03",
+     "hi": "2.29",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.009"
+    },
+    {
+     "label": "Baseline GFR >=45 vs <45",
+     "hr": "1.80",
+     "lo": "1.02",
+     "hi": "2.99",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.021"
+    },
+    {
+     "label": "Change in proteinuria per 10%",
+     "hr": "0.58",
+     "lo": "0.24",
+     "hi": "0.88",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.022"
+    },
+    {
+     "label": "Antiproteinuric response",
+     "hr": "0.81",
+     "lo": "0.21",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.039"
+    },
+    {
+     "label": "Diuretics",
+     "hr": "0.80",
+     "lo": "0.30",
+     "hi": "0.94",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 2",
+     "p_value": "0.043"
+    },
+    {
+     "label": "Overall (Table 3)",
+     "hr": "0.34",
+     "lo": "0.19",
+     "hi": "2.68",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3",
+     "p_value": "0.031"
+    },
+    {
+     "label": "Proteinuria <1 g",
+     "hr": "0.69",
+     "lo": "0.22",
+     "hi": "2.28",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3",
+     "p_value": "0.049"
+    },
+    {
+     "label": "Proteinuria 1-3 g",
+     "hr": "0.33",
+     "lo": "0.19",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3",
+     "p_value": "0.029"
+    },
+    {
+     "label": "Proteinuria >=3 g",
+     "hr": "0.40",
+     "lo": "0.21",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3",
+     "p_value": "0.033"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Primary combination",
+    "num": 10,
+    "den": 85,
+    "pct": "11",
+    "source": "Results"
+   },
+   {
+    "label": "Primary losartan",
+    "num": 20,
+    "den": 86,
+    "pct": "23",
+    "source": "Results"
+   },
+   {
+    "label": "Primary trandolapril",
+    "num": 20,
+    "den": 85,
+    "pct": "23",
+    "source": "Results"
+   },
+   {
+    "label": "ESRD combination",
+    "num": 1,
+    "den": 85,
+    "pct": "1",
+    "source": null
+   },
+   {
+    "label": "ESRD losartan",
+    "num": 3,
+    "den": 86,
+    "pct": "3",
+    "source": null
+   },
+   {
+    "label": "ESRD trandolapril",
+    "num": 7,
+    "den": 85,
+    "pct": "8",
+    "source": null
+   },
+   {
+    "label": "GN combination",
+    "num": 6,
+    "den": 58,
+    "pct": "10",
+    "source": null
+   },
+   {
+    "label": "GN trandolapril",
+    "num": 15,
+    "den": 56,
+    "pct": "27",
+    "source": null
+   },
+   {
+    "label": "GN losartan",
+    "num": 13,
+    "den": 57,
+    "pct": "23",
+    "source": null
+   },
+   {
+    "label": "Nephrosclerosis a",
+    "num": 1,
+    "den": 15,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "Nephrosclerosis b",
+    "num": 2,
+    "den": 16,
+    "pct": "13",
+    "source": null
+   },
+   {
+    "label": "Nephrosclerosis c",
+    "num": 1,
+    "den": 15,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "Biopsy",
+    "num": 214,
+    "den": 263,
+    "pct": "81",
+    "source": null
+   },
+   {
+    "label": "IgA",
+    "num": 131,
+    "den": 263,
+    "pct": "50",
+    "source": null
+   },
+   {
+    "label": "FSGS",
+    "num": 36,
+    "den": 263,
+    "pct": "14",
+    "source": null
+   },
+   {
+    "label": "Membranous",
+    "num": 28,
+    "den": 263,
+    "pct": "11",
+    "source": null
+   },
+   {
+    "label": "MPGN",
+    "num": 21,
+    "den": 263,
+    "pct": "8",
+    "source": null
+   },
+   {
+    "label": "Run-in low responders",
+    "num": 39,
+    "den": 301,
+    "pct": "13",
+    "source": null
+   },
+   {
+    "label": "Run-in adverse effects",
+    "num": 26,
+    "den": 301,
+    "pct": "9",
+    "source": null
+   },
+   {
+    "label": "Run-in poor adherence",
+    "num": 12,
+    "den": 301,
+    "pct": "4",
+    "source": null
+   },
+   {
+    "label": "CCB use",
+    "num": 242,
+    "den": 263,
+    "pct": "92",
+    "source": null
+   },
+   {
+    "label": "Diuretic use",
+    "num": 163,
+    "den": 263,
+    "pct": "62",
+    "source": null
+   },
+   {
+    "label": "Alpha-blocker use",
+    "num": 139,
+    "den": 263,
+    "pct": "58",
+    "source": null
+   },
+   {
+    "label": "Glomerular losartan",
+    "num": 58,
+    "den": 89,
+    "pct": "65",
+    "source": "Table 1"
+   },
+   {
+    "label": "Glomerular trandolapril",
+    "num": 56,
+    "den": 86,
+    "pct": "65",
+    "source": "Table 1"
+   },
+   {
+    "label": "Glomerular combination",
+    "num": 57,
+    "den": 88,
+    "pct": "65",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertensive losartan",
+    "num": 15,
+    "den": 89,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertensive trandolapril",
+    "num": 16,
+    "den": 86,
+    "pct": "19",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertensive combination",
+    "num": 15,
+    "den": 88,
+    "pct": "17",
+    "source": "Table 1"
+   },
+   {
+    "label": "PKD/interstitial losartan",
+    "num": 3,
+    "den": 89,
+    "pct": "3",
+    "source": "Table 1"
+   },
+   {
+    "label": "PKD/interstitial trandolapril",
+    "num": 5,
+    "den": 86,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "PKD/interstitial combination",
+    "num": 4,
+    "den": 88,
+    "pct": "5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Unknown losartan",
+    "num": 13,
+    "den": 89,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Unknown trandolapril",
+    "num": 9,
+    "den": 86,
+    "pct": "10",
+    "source": "Table 1"
+   },
+   {
+    "label": "Unknown combination",
+    "num": 12,
+    "den": 88,
+    "pct": "14",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria >=3 losartan",
+    "num": 20,
+    "den": 89,
+    "pct": "22",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria >=3 trandolapril",
+    "num": 18,
+    "den": 86,
+    "pct": "21",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria >=3 combination",
+    "num": 20,
+    "den": 88,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria 1-3 losartan",
+    "num": 35,
+    "den": 89,
+    "pct": "39",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria 1-3 trandolapril",
+    "num": 36,
+    "den": 86,
+    "pct": "42",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria 1-3 combination",
+    "num": 35,
+    "den": 88,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria <1 losartan",
+    "num": 34,
+    "den": 89,
+    "pct": "38",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria <1 trandolapril",
+    "num": 32,
+    "den": 86,
+    "pct": "37",
+    "source": "Table 1"
+   },
+   {
+    "label": "Proteinuria <1 combination",
+    "num": 33,
+    "den": 88,
+    "pct": "38",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertension losartan",
+    "num": 80,
+    "den": 89,
+    "pct": "90",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertension trandolapril",
+    "num": 79,
+    "den": 86,
+    "pct": "93",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hypertension combination",
+    "num": 81,
+    "den": 88,
+    "pct": "92",
+    "source": "Table 1"
+   },
+   {
+    "label": "Low responders losartan",
+    "num": 11,
+    "den": 89,
+    "pct": "13",
+    "source": "Table 1"
+   },
+   {
+    "label": "Low responders trandolapril",
+    "num": 10,
+    "den": 86,
+    "pct": "12",
+    "source": "Table 1"
+   },
+   {
+    "label": "Low responders combination",
+    "num": 11,
+    "den": 88,
+    "pct": "13",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE DD losartan",
+    "num": 9,
+    "den": 89,
+    "pct": "11",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE DD trandolapril",
+    "num": 11,
+    "den": 86,
+    "pct": "13",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE DD combination",
+    "num": 10,
+    "den": 88,
+    "pct": "11",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE ID losartan",
+    "num": 44,
+    "den": 89,
+    "pct": "49",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE ID trandolapril",
+    "num": 41,
+    "den": 86,
+    "pct": "48",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE ID combination",
+    "num": 42,
+    "den": 88,
+    "pct": "48",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE II losartan",
+    "num": 36,
+    "den": 89,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE II trandolapril",
+    "num": 34,
+    "den": 86,
+    "pct": "39",
+    "source": "Table 1"
+   },
+   {
+    "label": "ACE II combination",
+    "num": 36,
+    "den": 88,
+    "pct": "41",
+    "source": "Table 1"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Renal disease categories losartan",
+    "overall": {
+     "n": 89
+    },
+    "rows": [
+     {
+      "sub": "Glomerular",
+      "n": 58
+     },
+     {
+      "sub": "Hypertensive",
+      "n": 15
+     },
+     {
+      "sub": "PKD/interstitial",
+      "n": 3
+     },
+     {
+      "sub": "Unknown",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "label": "Renal disease categories trandolapril",
+    "overall": {
+     "n": 86
+    },
+    "rows": [
+     {
+      "sub": "Glomerular",
+      "n": 56
+     },
+     {
+      "sub": "Hypertensive",
+      "n": 16
+     },
+     {
+      "sub": "PKD/interstitial",
+      "n": 5
+     },
+     {
+      "sub": "Unknown",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "label": "Renal disease categories combination",
+    "overall": {
+     "n": 88
+    },
+    "rows": [
+     {
+      "sub": "Glomerular",
+      "n": 57
+     },
+     {
+      "sub": "Hypertensive",
+      "n": 15
+     },
+     {
+      "sub": "PKD/interstitial",
+      "n": 4
+     },
+     {
+      "sub": "Unknown",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "label": "Sex losartan",
+    "overall": {
+     "n": 89
+    },
+    "rows": [
+     {
+      "sub": "M",
+      "n": 48
+     },
+     {
+      "sub": "F",
+      "n": 41
+     }
+    ]
+   },
+   {
+    "label": "Sex trandolapril",
+    "overall": {
+     "n": 86
+    },
+    "rows": [
+     {
+      "sub": "M",
+      "n": 46
+     },
+     {
+      "sub": "F",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "label": "Sex combination",
+    "overall": {
+     "n": 88
+    },
+    "rows": [
+     {
+      "sub": "M",
+      "n": 47
+     },
+     {
+      "sub": "F",
+      "n": 41
+     }
+    ]
+   },
+   {
+    "label": "Run-in exclusions",
+    "overall": {
+     "n": 38
+    },
+    "rows": [
+     {
+      "sub": "AE",
+      "n": 26
+     },
+     {
+      "sub": "adherence",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 263
+    },
+    "rows": [
+     {
+      "sub": "L",
+      "n": 89
+     },
+     {
+      "sub": "T",
+      "n": 86
+     },
+     {
+      "sub": "C",
+      "n": 88
+     }
+    ]
+   },
+   {
+    "label": "ESRD (text 'these 11 patients')",
+    "overall": {
+     "n": 11
+    },
+    "rows": [
+     {
+      "sub": "C",
+      "n": 1
+     },
+     {
+      "sub": "L",
+      "n": 3
+     },
+     {
+      "sub": "T",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "label": "AE total losartan",
+    "overall": {
+     "n": 11
+    },
+    "rows": [
+     {
+      "sub": "a",
+      "n": 1
+     },
+     {
+      "sub": "b",
+      "n": 0
+     },
+     {
+      "sub": "c",
+      "n": 1
+     },
+     {
+      "sub": "d",
+      "n": 1
+     },
+     {
+      "sub": "e",
+      "n": 0
+     },
+     {
+      "sub": "f",
+      "n": 4
+     },
+     {
+      "sub": "g",
+      "n": 1
+     },
+     {
+      "sub": "h",
+      "n": 2
+     },
+     {
+      "sub": "i",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "AE total trandolapril",
+    "overall": {
+     "n": 19
+    },
+    "rows": [
+     {
+      "sub": "a",
+      "n": 0
+     },
+     {
+      "sub": "b",
+      "n": 1
+     },
+     {
+      "sub": "c",
+      "n": 1
+     },
+     {
+      "sub": "d",
+      "n": 0
+     },
+     {
+      "sub": "e",
+      "n": 1
+     },
+     {
+      "sub": "f",
+      "n": 8
+     },
+     {
+      "sub": "g",
+      "n": 5
+     },
+     {
+      "sub": "h",
+      "n": 2
+     },
+     {
+      "sub": "i",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "AE total combination",
+    "overall": {
+     "n": 18
+    },
+    "rows": [
+     {
+      "sub": "a",
+      "n": 0
+     },
+     {
+      "sub": "b",
+      "n": 1
+     },
+     {
+      "sub": "c",
+      "n": 1
+     },
+     {
+      "sub": "d",
+      "n": 0
+     },
+     {
+      "sub": "e",
+      "n": 1
+     },
+     {
+      "sub": "f",
+      "n": 7
+     },
+     {
+      "sub": "g",
+      "n": 5
+     },
+     {
+      "sub": "h",
+      "n": 2
+     },
+     {
+      "sub": "i",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "cross_refs": [
+   {
+    "label": "Glomerular denominator, combination (text 6/58 vs Table 1 57)",
+    "values": {
+     "text": "58",
+     "Table 1": "57"
+    }
+   },
+   {
+    "label": "Glomerular denominator, losartan (text 13/57 vs Table 1 58)",
+    "values": {
+     "text": "57",
+     "Table 1": "58"
+    }
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Losartan",
+   "Trandolapril",
+   "Combination"
+  ],
+  "n": [
+   89,
+   86,
+   88
+  ],
+  "variables": [
+   {
+    "name": "Glomerular",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Glomerular",
+      "counts": [
+       58,
+       56,
+       57
+      ],
+      "pcts": [
+       "65",
+       "65",
+       "65"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hypertensive",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hypertensive",
+      "counts": [
+       15,
+       16,
+       15
+      ],
+      "pcts": [
+       "17",
+       "19",
+       "17"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "PKD/interstitial",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "PKD/interstitial",
+      "counts": [
+       3,
+       5,
+       4
+      ],
+      "pcts": [
+       "3",
+       "6",
+       "5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Unknown",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Unknown",
+      "counts": [
+       13,
+       9,
+       12
+      ],
+      "pcts": [
+       "15",
+       "10",
+       "14"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Proteinuria >=3",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Proteinuria >=3",
+      "counts": [
+       20,
+       18,
+       20
+      ],
+      "pcts": [
+       "22",
+       "21",
+       "23"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Proteinuria 1-3",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Proteinuria 1-3",
+      "counts": [
+       35,
+       36,
+       35
+      ],
+      "pcts": [
+       "39",
+       "42",
+       "40"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Proteinuria <1",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Proteinuria <1",
+      "counts": [
+       34,
+       32,
+       33
+      ],
+      "pcts": [
+       "38",
+       "37",
+       "38"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hypertension",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hypertension",
+      "counts": [
+       80,
+       79,
+       81
+      ],
+      "pcts": [
+       "90",
+       "93",
+       "92"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Low responders",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Low responders",
+      "counts": [
+       11,
+       10,
+       11
+      ],
+      "pcts": [
+       "13",
+       "12",
+       "13"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ACE DD",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ACE DD",
+      "counts": [
+       9,
+       11,
+       10
+      ],
+      "pcts": [
+       "11",
+       "13",
+       "11"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ACE ID",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ACE ID",
+      "counts": [
+       44,
+       41,
+       42
+      ],
+      "pcts": [
+       "49",
+       "48",
+       "48"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ACE II",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ACE II",
+      "counts": [
+       36,
+       34,
+       36
+      ],
+      "pcts": [
+       "40",
+       "39",
+       "41"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Male",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       48,
+       46,
+       47
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "44.8",
+      "sd": "4.8"
+     },
+     {
+      "mean": "45.9",
+      "sd": "5.8"
+     },
+     {
+      "mean": "45.2",
+      "sd": "4.9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Creatinine",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "265",
+      "sd": "10.3"
+     },
+     {
+      "mean": "267",
+      "sd": "9.5"
+     },
+     {
+      "mean": "271",
+      "sd": "9.9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "GFR",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "38.4",
+      "sd": "4.0"
+     },
+     {
+      "mean": "37.9",
+      "sd": "3.7"
+     },
+     {
+      "mean": "37.5",
+      "sd": "3.9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Proteinuria",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.4",
+      "sd": "1.1"
+     },
+     {
+      "mean": "2.5",
+      "sd": "1.2"
+     },
+     {
+      "mean": "2.5",
+      "sd": "1.1"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Urea excretion",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "5.1",
+      "sd": "1.4"
+     },
+     {
+      "mean": "5.2",
+      "sd": "1.5"
+     },
+     {
+      "mean": "5.4",
+      "sd": "1.8"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Na excretion",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "140.5",
+      "sd": "13.2"
+     },
+     {
+      "mean": "145.5",
+      "sd": "14.2"
+     },
+     {
+      "mean": "143.6",
+      "sd": "13.6"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "SBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "130.0",
+      "sd": "9.3"
+     },
+     {
+      "mean": "129.9",
+      "sd": "10.2"
+     },
+     {
+      "mean": "130.3",
+      "sd": "10.5"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "DBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "74.3",
+      "sd": "5.6"
+     },
+     {
+      "mean": "75.9",
+      "sd": "4.9"
+     },
+     {
+      "mean": "75.1",
+      "sd": "5.1"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Cholesterol",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "5.01",
+      "sd": "0.15"
+     },
+     {
+      "mean": "4.99",
+      "sd": "1.8"
+     },
+     {
+      "mean": "5.11",
+      "sd": "1.7"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "TG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "1.34",
+      "sd": "0.78"
+     },
+     {
+      "mean": "1.24",
+      "sd": "0.69"
+     },
+     {
+      "mean": "1.32",
+      "sd": "0.76"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Potassium",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.7",
+      "sd": "0.9"
+     },
+     {
+      "mean": "4.5",
+      "sd": "0.8"
+     },
+     {
+      "mean": "4.6",
+      "sd": "0.8"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "FBG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "89",
+      "sd": "7"
+     },
+     {
+      "mean": "88",
+      "sd": "6"
+     },
+     {
+      "mean": "87",
+      "sd": "7"
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ }
+}

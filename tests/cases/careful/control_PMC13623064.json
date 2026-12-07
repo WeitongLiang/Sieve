@@ -1,0 +1,505 @@
+{
+ "paper": {
+  "id": "PMC13623064",
+  "citation": "PIVOTAL update, J Clin Oncol 2026;44:2662",
+  "status": "published (control)",
+  "extraction": "careful (AI, PDF text incl. risk tables with censored counts)"
+ },
+ "endpoints": [
+  {
+   "name": "RFS",
+   "hr_rows": [
+    {
+     "label": "RFS / ITT",
+     "partition": "Overall",
+     "hr": "0.55",
+     "lo": "0.38",
+     "hi": "0.78",
+     "level": 95,
+     "events_arm1": 52,
+     "events_arm0": 72,
+     "n_total": 256,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "<0.001",
+     "p_test": "log-rank",
+     "source": "JCO 2026 Fig 2"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Daromun + surgery",
+     "role": "experimental",
+     "n_randomized": 127,
+     "events": 52,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       127,
+       82,
+       62,
+       58,
+       52,
+       47,
+       43,
+       41,
+       36,
+       33,
+       30,
+       27,
+       14
+      ],
+      "censored": [
+       35,
+       40,
+       43,
+       43,
+       44,
+       46,
+       47,
+       48,
+       49,
+       49,
+       49,
+       51,
+       62
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "63.5"
+      },
+      {
+       "t": 24,
+       "S": "49.2"
+      },
+      {
+       "t": 36,
+       "S": "35.7"
+      }
+     ],
+     "median": {
+      "value": "23.8"
+     }
+    },
+    {
+     "arm": "Surgery",
+     "role": "control",
+     "n_randomized": 129,
+     "events": 72,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       129,
+       85,
+       49,
+       39,
+       34,
+       27,
+       25,
+       22,
+       20,
+       19,
+       18,
+       13,
+       5
+      ],
+      "censored": [
+       24,
+       35,
+       38,
+       39,
+       39,
+       41,
+       41,
+       41,
+       42,
+       42,
+       43,
+       45,
+       52
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "38.6"
+      },
+      {
+       "t": 24,
+       "S": "25.5"
+      },
+      {
+       "t": 36,
+       "S": "16.6"
+      }
+     ],
+     "median": {
+      "value": "6.5"
+     }
+    }
+   ]
+  },
+  {
+   "name": "DMFS",
+   "hr_rows": [
+    {
+     "label": "DMFS / ITT",
+     "partition": "Overall",
+     "hr": "0.53",
+     "lo": "0.33",
+     "hi": "0.83",
+     "level": 95,
+     "events_arm1": 32,
+     "events_arm0": 44,
+     "n_total": 256,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.005",
+     "p_test": "log-rank",
+     "source": "JCO 2026 Fig 2"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Daromun + surgery",
+     "role": "experimental",
+     "n_randomized": 127,
+     "events": 32,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       127,
+       82,
+       62,
+       58,
+       52,
+       47,
+       43,
+       41,
+       36,
+       33,
+       30,
+       27,
+       14
+      ],
+      "censored": [
+       35,
+       44,
+       53,
+       54,
+       57,
+       60,
+       62,
+       64,
+       68,
+       68,
+       68,
+       71,
+       82
+      ]
+     }
+    },
+    {
+     "arm": "Surgery",
+     "role": "control",
+     "n_randomized": 129,
+     "events": 44,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       129,
+       85,
+       49,
+       39,
+       34,
+       27,
+       25,
+       22,
+       20,
+       19,
+       18,
+       13,
+       5
+      ],
+      "censored": [
+       24,
+       42,
+       58,
+       64,
+       64,
+       66,
+       66,
+       67,
+       68,
+       69,
+       70,
+       73,
+       80
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "EFS",
+   "hr_rows": [
+    {
+     "label": "EFS / ITT",
+     "partition": "Overall",
+     "hr": "0.71",
+     "lo": "0.51",
+     "hi": "0.98",
+     "level": 95,
+     "events_arm1": 70,
+     "events_arm0": 79,
+     "n_total": 256,
+     "ci_method": "unknown",
+     "stratified": false,
+     "covariates": false,
+     "p_value": "0.034",
+     "p_test": "log-rank",
+     "source": "JCO 2026 Fig 2"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Daromun + surgery",
+     "role": "experimental",
+     "n_randomized": 127,
+     "events": 70,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       127,
+       83,
+       62,
+       58,
+       52,
+       47,
+       43,
+       41,
+       36,
+       33,
+       30,
+       27,
+       14
+      ],
+      "censored": [
+       12,
+       22,
+       25,
+       25,
+       26,
+       28,
+       29,
+       30,
+       31,
+       31,
+       31,
+       33,
+       44
+      ]
+     }
+    },
+    {
+     "arm": "Surgery",
+     "role": "control",
+     "n_randomized": 129,
+     "events": 79,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       129,
+       86,
+       49,
+       39,
+       34,
+       27,
+       25,
+       22,
+       20,
+       19,
+       18,
+       13,
+       5
+      ],
+      "censored": [
+       14,
+       27,
+       31,
+       32,
+       32,
+       34,
+       34,
+       34,
+       35,
+       35,
+       36,
+       38,
+       45
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "partitions": [
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 256
+    },
+    "rows": [
+     {
+      "sub": "arm1",
+      "n": 127
+     },
+     {
+      "sub": "arm2",
+      "n": 129
+     }
+    ]
+   },
+   {
+    "label": "Surgery-arm RFS events (CONSORT)",
+    "overall": {
+     "events": 72
+    },
+    "rows": [
+     {
+      "sub": "recurrence",
+      "events": 68
+     },
+     {
+      "sub": "death",
+      "events": 4
+     }
+    ]
+   },
+   {
+    "label": "Newly diagnosed + recurrent",
+    "overall": {
+     "n": 256
+    },
+    "rows": [
+     {
+      "sub": "new",
+      "n": 34
+     },
+     {
+      "sub": "recurrent",
+      "n": 222
+     }
+    ]
+   }
+  ],
+  "counts": [
+   {
+    "label": "Injection-site reaction",
+    "num": 15,
+    "den": 122,
+    "pct": "12.3"
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "PIVOTAL",
+   "timeline": {
+    "enrol_start": "2016-06",
+    "enrol_end": "2023-05",
+    "cutoff": "2025-11",
+    "median_followup_months": 36.8
+   }
+  }
+ ]
+}

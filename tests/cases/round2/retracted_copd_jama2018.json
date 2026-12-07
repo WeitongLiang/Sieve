@@ -1,0 +1,872 @@
+{
+ "paper": {
+  "id": "retracted_copd_jama2018",
+  "citation": "Aboumatar H et al. JAMA 2018;320:2335 (retracted and replaced 2019; original version)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "First COPD acute care event or death",
+   "arms": [
+    {
+     "arm": "Intervention",
+     "role": "arm1",
+     "n_randomized": 120,
+     "risk_table": {
+      "times": [
+       0,
+       30,
+       60,
+       90,
+       120,
+       150,
+       180
+      ],
+      "at_risk": [
+       120,
+       107,
+       90,
+       85,
+       76,
+       74,
+       70
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 180,
+       "S": "0.58"
+      }
+     ],
+     "scale": "proportion",
+     "censored_known_min": 15
+    },
+    {
+     "arm": "Usual care",
+     "role": "arm0",
+     "n_randomized": 120,
+     "risk_table": {
+      "times": [
+       0,
+       30,
+       60,
+       90,
+       120,
+       150,
+       180
+      ],
+      "at_risk": [
+       119,
+       93,
+       80,
+       66,
+       61,
+       56,
+       54
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 180,
+       "S": "0.43"
+      }
+     ],
+     "scale": "proportion",
+     "median": {
+      "value": "126",
+      "lo": "81",
+      "hi": "180"
+     }
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "Adjusted HR intervention vs usual care",
+     "hr": "0.67",
+     "lo": "0.46",
+     "hi": "0.96",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 2",
+     "p_value": "0.03"
+    }
+   ]
+  },
+  {
+   "name": "Event rates",
+   "hr_rows": [
+    {
+     "label": "IRR unadjusted",
+     "hr": "0.51",
+     "lo": "0.41",
+     "hi": "0.64",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "<0.001"
+    },
+    {
+     "label": "IRR adjusted",
+     "hr": "0.63",
+     "lo": "0.53",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text",
+     "p_value": "<0.001"
+    },
+    {
+     "label": "OR >=1 event",
+     "hr": "0.57",
+     "lo": "0.34",
+     "hi": "0.97",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "text",
+     "p_value": "0.04"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "White intervention",
+    "num": 100,
+    "den": 120,
+    "pct": "83.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "White usual care",
+    "num": 98,
+    "den": 120,
+    "pct": "81.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "African American intervention",
+    "num": 18,
+    "den": 120,
+    "pct": "15.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "African American usual care",
+    "num": 20,
+    "den": 120,
+    "pct": "16.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "AI/AN intervention",
+    "num": 2,
+    "den": 120,
+    "pct": "1.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "AI/AN usual care",
+    "num": 2,
+    "den": 120,
+    "pct": "1.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Male intervention",
+    "num": 44,
+    "den": 120,
+    "pct": "36.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Male usual care",
+    "num": 48,
+    "den": 120,
+    "pct": "40.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Female intervention",
+    "num": 76,
+    "den": 120,
+    "pct": "63.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Female usual care",
+    "num": 72,
+    "den": 120,
+    "pct": "60.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Education <12 intervention",
+    "num": 53,
+    "den": 120,
+    "pct": "44.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Education <12 usual care",
+    "num": 44,
+    "den": 120,
+    "pct": "36.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Income <=20k intervention",
+    "num": 76,
+    "den": 120,
+    "pct": "63.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Income <=20k usual care",
+    "num": 75,
+    "den": 120,
+    "pct": "62.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Living alone intervention",
+    "num": 23,
+    "den": 120,
+    "pct": "19.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Living alone usual care",
+    "num": 21,
+    "den": 120,
+    "pct": "17.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Has helper intervention",
+    "num": 77,
+    "den": 120,
+    "pct": "64.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Has helper usual care",
+    "num": 75,
+    "den": 120,
+    "pct": "62.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hospitalised past year intervention",
+    "num": 100,
+    "den": 120,
+    "pct": "83.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hospitalised past year usual care",
+    "num": 95,
+    "den": 120,
+    "pct": "79.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Home oxygen intervention",
+    "num": 41,
+    "den": 120,
+    "pct": "34.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Home oxygen usual care",
+    "num": 58,
+    "den": 120,
+    "pct": "48.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Smoking intervention",
+    "num": 43,
+    "den": 120,
+    "pct": "35.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Smoking usual care",
+    "num": 49,
+    "den": 120,
+    "pct": "40.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Inhaled steroids intervention (den 109)",
+    "num": 57,
+    "den": 109,
+    "pct": "52.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Inhaled steroids usual care (den 110)",
+    "num": 56,
+    "den": 110,
+    "pct": "50.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Combined BA+AC intervention (den 109)",
+    "num": 20,
+    "den": 109,
+    "pct": "18.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Combined BA+AC usual care (den 110)",
+    "num": 29,
+    "den": 110,
+    "pct": "26.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Anticholinergic intervention (den 109)",
+    "num": 13,
+    "den": 109,
+    "pct": "11.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Anticholinergic usual care (den 110)",
+    "num": 3,
+    "den": 110,
+    "pct": "2.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "SABA intervention (den 109)",
+    "num": 10,
+    "den": 109,
+    "pct": "9.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "SABA usual care (den 110)",
+    "num": 14,
+    "den": 110,
+    "pct": "12.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Theophylline intervention (den 109)",
+    "num": 7,
+    "den": 109,
+    "pct": "6.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Theophylline usual care (den 110)",
+    "num": 7,
+    "den": 110,
+    "pct": "6.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "LABA intervention (den 109)",
+    "num": 2,
+    "den": 109,
+    "pct": "1.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "LABA usual care (den 110)",
+    "num": 1,
+    "den": 110,
+    "pct": "0.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "LTFU usual care",
+    "num": 16,
+    "den": 120,
+    "pct": "14",
+    "source": "text"
+   },
+   {
+    "label": "LTFU intervention",
+    "num": 15,
+    "den": 120,
+    "pct": "13",
+    "source": "text"
+   },
+   {
+    "label": "Deaths intervention",
+    "num": 7,
+    "den": 120,
+    "pct": "5.8",
+    "source": "text"
+   },
+   {
+    "label": "Deaths usual care",
+    "num": 8,
+    "den": 120,
+    "pct": "6.7",
+    "source": "text"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Race intervention",
+    "overall": {
+     "n": 120
+    },
+    "rows": [
+     {
+      "sub": "W",
+      "n": 100
+     },
+     {
+      "sub": "AA",
+      "n": 18
+     },
+     {
+      "sub": "AI",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Race usual care",
+    "overall": {
+     "n": 120
+    },
+    "rows": [
+     {
+      "sub": "W",
+      "n": 98
+     },
+     {
+      "sub": "AA",
+      "n": 20
+     },
+     {
+      "sub": "AI",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Sex intervention",
+    "overall": {
+     "n": 120
+    },
+    "rows": [
+     {
+      "sub": "M",
+      "n": 44
+     },
+     {
+      "sub": "F",
+      "n": 76
+     }
+    ]
+   },
+   {
+    "label": "Sex usual",
+    "overall": {
+     "n": 120
+    },
+    "rows": [
+     {
+      "sub": "M",
+      "n": 48
+     },
+     {
+      "sub": "F",
+      "n": 72
+     }
+    ]
+   },
+   {
+    "label": "Medicine class intervention (den 109 from pct)",
+    "overall": {
+     "n": 109
+    },
+    "rows": [
+     {
+      "sub": "Inhaled steroids",
+      "n": 57
+     },
+     {
+      "sub": "Combined BA+AC",
+      "n": 20
+     },
+     {
+      "sub": "Anticholinergic",
+      "n": 13
+     },
+     {
+      "sub": "SABA",
+      "n": 10
+     },
+     {
+      "sub": "Theophylline",
+      "n": 7
+     },
+     {
+      "sub": "LABA",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "label": "Medicine class usual (den 110 from pct)",
+    "overall": {
+     "n": 110
+    },
+    "rows": [
+     {
+      "sub": "Inhaled steroids",
+      "n": 56
+     },
+     {
+      "sub": "Combined BA+AC",
+      "n": 29
+     },
+     {
+      "sub": "Anticholinergic",
+      "n": 3
+     },
+     {
+      "sub": "SABA",
+      "n": 14
+     },
+     {
+      "sub": "Theophylline",
+      "n": 7
+     },
+     {
+      "sub": "LABA",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Acute care events",
+    "overall": {
+     "n": 237
+    },
+    "rows": [
+     {
+      "sub": "hosp",
+      "n": 195
+     },
+     {
+      "sub": "ED",
+      "n": 42
+     }
+    ]
+   },
+   {
+    "label": "Study total 237 events >= events among 6-month survivors (81 and 157 forced by means 0.72x113 and 1.40x112)",
+    "overall": {
+     "n": 237
+    },
+    "rows": [
+     {
+      "sub": "intervention",
+      "n": 81
+     },
+     {
+      "sub": "usual care",
+      "n": 157
+     }
+    ],
+    "exhaustive": false
+   }
+  ]
+ },
+ "count_outcomes": [
+  {
+   "name": "COPD acute care events per participant",
+   "kind": "count",
+   "count_type": "event_count",
+   "arms": [
+    {
+     "arm": "Intervention",
+     "n": 113,
+     "mean": "0.72",
+     "mean_ci": [
+      "0.45",
+      "0.97"
+     ]
+    },
+    {
+     "arm": "Usual care",
+     "n": 112,
+     "mean": "1.40",
+     "mean_ci": [
+      "1.01",
+      "1.79"
+     ]
+    }
+   ]
+  }
+ ],
+ "baseline": {
+  "arms": [
+   "Intervention",
+   "Usual care"
+  ],
+  "n": [
+   120,
+   120
+  ],
+  "variables": [
+   {
+    "name": "White",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "White",
+      "counts": [
+       100,
+       98
+      ],
+      "pcts": [
+       "83.3",
+       "81.6"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "African American",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "African American",
+      "counts": [
+       18,
+       20
+      ],
+      "pcts": [
+       "15.0",
+       "16.7"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "AI/AN",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "AI/AN",
+      "counts": [
+       2,
+       2
+      ],
+      "pcts": [
+       "1.7",
+       "1.7"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Male",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       44,
+       48
+      ],
+      "pcts": [
+       "36.7",
+       "40.0"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Education <12",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Education <12",
+      "counts": [
+       53,
+       44
+      ],
+      "pcts": [
+       "44.2",
+       "36.6"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Income <=20k",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Income <=20k",
+      "counts": [
+       76,
+       75
+      ],
+      "pcts": [
+       "63.3",
+       "62.5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Living alone",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Living alone",
+      "counts": [
+       23,
+       21
+      ],
+      "pcts": [
+       "19.2",
+       "17.5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Has helper",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Has helper",
+      "counts": [
+       77,
+       75
+      ],
+      "pcts": [
+       "64.7",
+       "62.5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hospitalised past year",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hospitalised past year",
+      "counts": [
+       100,
+       95
+      ],
+      "pcts": [
+       "83.3",
+       "79.2"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Home oxygen",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Home oxygen",
+      "counts": [
+       41,
+       58
+      ],
+      "pcts": [
+       "34.2",
+       "48.3"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Smoking",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Smoking",
+      "counts": [
+       43,
+       49
+      ],
+      "pcts": [
+       "35.8",
+       "40.8"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "66.0",
+      "sd": "10.0"
+     },
+     {
+      "mean": "63.9",
+      "sd": "9.6"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "FEV1 %pred",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "35.8",
+      "sd": "14.2"
+     },
+     {
+      "mean": "33.3",
+      "sd": "16.0"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "FEV1/FVC",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "57.4",
+      "sd": "15.7"
+     },
+     {
+      "mean": "56.1",
+      "sd": "17.4"
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ }
+}

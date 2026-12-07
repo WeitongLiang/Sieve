@@ -1,0 +1,181 @@
+{
+  "paper": {
+    "id": "PMC13777004",
+    "citation": "FRAGILE trial, Circulation 2026;154:1988",
+    "status": "published (control)",
+    "extraction": "careful (AI, JATS text)"
+  },
+  "grade": {
+    "level": 1,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 3,
+      "reporting_error_rate": 0.188,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "3 arithmetic failure(s), soft flags on 0 item(s)"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 3,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.cons": {
+        "run": 16,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary ITT overall",
+      "message": "68/508 = 13.386% matches 13.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary ITT OPCAB",
+      "message": "28/258 = 10.853% matches 10.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary ITT ONCAB",
+      "message": "40/250 = 16.000% matches 16%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Per-protocol OPCAB",
+      "message": "24/217 = 11.060% matches 11.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Per-protocol ONCAB",
+      "message": "37/223 = 16.592% matches 16.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "As-treated OPCAB (printed 11.1%)",
+      "message": "24/244 = 9.836% but printed 11.1%.",
+      "alternative_explanations": [
+        "numerator(s) [27] fit the printed % with den 244",
+        "typographical error"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "As-treated ONCAB",
+      "message": "41/264 = 15.530% but printed 15.6%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Crossover ONCAB->OPCAB",
+      "message": "27/508 = 5.315% matches 5.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Crossover OPCAB->ONCAB",
+      "message": "41/508 = 8.071% matches 8.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "As randomised",
+      "message": "440/508 = 86.614% matches 86.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Randomised",
+      "message": "Subgroup n sum to overall (508).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Crossover total",
+      "message": "Subgroup n sum to overall (68).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "As-treated",
+      "message": "Subgroup n sum to overall (508).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.ratio",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary 30-day composite ITT (RR, ONCAB exposed)",
+      "message": "RR and CI reproduced from counts.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.ratio",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Per-protocol RR",
+      "message": "RR and CI reproduced from counts.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.ratio",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "As-treated RR",
+      "message": "est printed 1.40 vs 1.5789; lo printed 0.89 vs 0.9841; hi printed 2.21 vs 2.5331",
+      "alternative_explanations": [
+        "adjusted or stratified estimate",
+        "exact / score CI",
+        "different denominators"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    }
+  ]
+}

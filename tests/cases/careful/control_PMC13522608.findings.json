@@ -1,0 +1,1079 @@
+{
+  "paper": {
+    "id": "control_PMC13522608",
+    "citation": "ICWIP: 3-year adjuvant icotinib vs placebo, stage II-IIIA EGFR-mutant NSCLC, Signal Transduct Target Ther 2026, PMC13522608",
+    "set": "control"
+  },
+  "grade": {
+    "level": 0,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "nothing found infeasible or implausible by the applicable checks"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 22,
+        "not_applicable": 12
+      },
+      "info.hr_ci": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "C.hr_ci": {
+        "run": 14,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "info.km": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 39,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01236.",
+      "margin": 0.012355775284771275,
+      "source": "Results / Fig 2a",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "Wald width bound (total) satisfiable; slack 0.15574 on log scale.",
+      "margin": 0.1557411069306852,
+      "source": "Results / Fig 2a",
+      "details": {
+        "s_printed": 0.23968,
+        "rho_printed": 0.73292,
+        "D": 95,
+        "D1": 46,
+        "D0": 49,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.01015)",
+        "rho_arm_printed": 0.7336
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "Wald width bound (arm) satisfiable; slack 0.15534 on log scale.",
+      "margin": 0.15533974465535894,
+      "source": "Results / Fig 2a",
+      "details": {
+        "s_printed": 0.23968,
+        "rho_printed": 0.73292,
+        "D": 95,
+        "D1": 46,
+        "D0": 49,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.01015)",
+        "rho_arm_printed": 0.7336
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "LR one-sided width bound satisfiable; slack 0.01852.",
+      "margin": 0.018519047767237562,
+      "source": "Results / Fig 2a",
+      "details": {
+        "s_printed": 0.23968,
+        "rho_printed": 0.73292,
+        "D": 95,
+        "D1": 46,
+        "D0": 49,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.01015)",
+        "rho_arm_printed": 0.7336
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "With D1=46, D0=49 and HR 0.54, a Wald p cannot be below 0.00231 (LR/score: 0.0023); printed 0.011.",
+      "margin": 0.696442379749308,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Results / Fig 2a",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7329 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Results / Fig 2a",
+      "details": {
+        "s_printed": 0.23968,
+        "rho_printed": 0.73292,
+        "D": 95,
+        "D1": 46,
+        "D0": 49,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.01015)",
+        "rho_arm_printed": 0.7336
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS FAS",
+      "message": "Reported p 0.011 vs Wald p from HR/CI 0.0101",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results / Fig 2a",
+      "details": {
+        "p_wald": 0.010145881334167495,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01190.",
+      "margin": 0.011904902506318371,
+      "source": "Results / Fig 2c",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "Wald width bound (total) satisfiable; slack 0.16469 on log scale.",
+      "margin": 0.16469358806148904,
+      "source": "Results / Fig 2c",
+      "details": {
+        "s_printed": 0.39157,
+        "rho_printed": 0.81524,
+        "D": 32,
+        "D1": 16,
+        "D0": 16,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6561)",
+        "rho_arm_printed": 0.8152
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "Wald width bound (arm) satisfiable; slack 0.16469 on log scale.",
+      "margin": 0.16469358806148904,
+      "source": "Results / Fig 2c",
+      "details": {
+        "s_printed": 0.39157,
+        "rho_printed": 0.81524,
+        "D": 32,
+        "D1": 16,
+        "D0": 16,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6561)",
+        "rho_arm_printed": 0.8152
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "LR one-sided width bound satisfiable; slack 0.01190.",
+      "margin": 0.011904902506318371,
+      "source": "Results / Fig 2c",
+      "details": {
+        "s_printed": 0.39157,
+        "rho_printed": 0.81524,
+        "D": 32,
+        "D1": 16,
+        "D0": 16,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6561)",
+        "rho_arm_printed": 0.8152
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "With D1=16, D0=16 and HR 0.84, a Wald p cannot be below 0.61 (LR/score: 0.61); printed 0.65.",
+      "margin": 0.030890803688470164,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Results / Fig 2c",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8152 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Results / Fig 2c",
+      "details": {
+        "s_printed": 0.39157,
+        "rho_printed": 0.81524,
+        "D": 32,
+        "D1": 16,
+        "D0": 16,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6561)",
+        "rho_arm_printed": 0.8152
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "OS FAS",
+      "message": "Reported p 0.65 vs Wald p from HR/CI 0.656",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results / Fig 2c",
+      "details": {
+        "p_wald": 0.6561283925068744,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS (FAS) / icotinib",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 1.1123610336888938,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "info.km.landmark_vs_events",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS (FAS) / icotinib",
+      "message": ">= 9 events must occur after t=60.",
+      "details": {
+        "t": 60,
+        "max_events_by_t": 7,
+        "events_total": 16,
+        "min_events_after_t": 9
+      }
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS (FAS) / placebo",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: log-log).",
+      "margin": 0.9168246582139947,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator km, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "log-log"
+      },
+      "premise": "inferred"
+    },
+    {
+      "check": "info.km.landmark_vs_events",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "OS (FAS) / placebo",
+      "message": ">= 5 events must occur after t=60.",
+      "details": {
+        "t": 60,
+        "max_events_by_t": 11,
+        "events_total": 16,
+        "min_events_after_t": 5
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS stage II",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS stage II",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01497.",
+      "margin": 0.01496678897057857,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS stage II",
+      "message": "Reported p 0.10 vs Wald p from HR/CI 0.101",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.10066462732131631,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS N2",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS N2",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01580.",
+      "margin": 0.01579857161013898,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS N2",
+      "message": "Reported p 0.066 vs Wald p from HR/CI 0.0653",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.06529764719236164,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS N1",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS N1",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00525.",
+      "margin": 0.005251554223251631,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS N1",
+      "message": "Reported p 0.30 vs Wald p from HR/CI 0.306",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.30557366881855463,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS N0",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS N0",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.05557.",
+      "margin": 0.055569851154810834,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS N0",
+      "message": "Reported p 0.15 vs Wald p from HR/CI 0.14",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.1399224339117804,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS Ex19del",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS Ex19del",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01302.",
+      "margin": 0.01302026500751241,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS Ex19del",
+      "message": "Reported p 0.097 vs Wald p from HR/CI 0.0939",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.09392066737165194,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS L858R",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS L858R",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS L858R",
+      "message": "Reported p 0.088 vs Wald p from HR/CI 0.0854",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.08539025086295671,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS from resection FAS",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS from resection FAS",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01334.",
+      "margin": 0.013335316999496305,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS from resection FAS",
+      "message": "Reported p 0.0073 vs Wald p from HR/CI 0.00773",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.007729688439554128,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "DFS from resection PPS",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS from resection PPS",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01873.",
+      "margin": 0.018733243475991923,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "DFS from resection PPS",
+      "message": "Reported p 0.0044 vs Wald p from HR/CI 0.00458",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.004577701514509869,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "Inv-DFS brain recurrence",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Inv-DFS brain recurrence",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.02771.",
+      "margin": 0.027705022042593397,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Inv-DFS brain recurrence",
+      "message": "Reported p 0.02 vs Wald p from HR/CI 0.0248",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.024753200158597277,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "OS stage II",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS stage II",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00685.",
+      "margin": 0.006849341845574619,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "OS stage II",
+      "message": "Reported p 0.52 vs Wald p from HR/CI 0.521",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.5209784062138154,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "OS stage IIIA",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS stage IIIA",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01224.",
+      "margin": 0.01224308822166753,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "OS stage IIIA",
+      "message": "Reported p 0.40 vs Wald p from HR/CI 0.397",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.39724311713795757,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "OS censored at subsequent therapy",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Results"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS censored at subsequent therapy",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00884.",
+      "margin": 0.008838557768374423,
+      "source": "Results",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "OS censored at subsequent therapy",
+      "message": "Reported p 0.93 vs Wald p from HR/CI 0.931",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Results",
+      "details": {
+        "p_wald": 0.9313581997064555,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stage IIIA",
+      "message": "75/135 = 55.556% matches 55.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lobectomy alone",
+      "message": "115/135 = 85.185% matches 85.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lung recurrence icotinib",
+      "message": "11/66 = 16.667% matches 16.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lung recurrence placebo",
+      "message": "16/69 = 23.188% matches 23.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Brain recurrence icotinib",
+      "message": "14/66 = 21.212% matches 21.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Brain recurrence placebo",
+      "message": "8/69 = 11.594% matches 11.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Deaths icotinib",
+      "message": "16/66 = 24.242% matches 24.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Deaths placebo",
+      "message": "16/69 = 23.188% matches 23.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Subsequent therapy icotinib",
+      "message": "35/66 = 53.030% matches 53.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Subsequent therapy placebo",
+      "message": "35/69 = 50.725% matches 50.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Osimertinib icotinib",
+      "message": "26/66 = 39.394% matches 39.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Icotinib placebo",
+      "message": "31/69 = 44.928% matches 44.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "3+ lines icotinib",
+      "message": "35/66 = 53.030% matches 53.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "3+ lines placebo",
+      "message": "22/69 = 31.884% matches 31.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS events icotinib",
+      "message": "46/66 = 69.697% matches 69.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "HRQoL icotinib",
+      "message": "52/66 = 78.788% matches 78.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "HRQoL placebo",
+      "message": "52/69 = 75.362% matches 75.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "TP53 icotinib",
+      "message": "27/46 = 58.696% matches 58.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "ATM icotinib",
+      "message": "5/46 = 10.870% matches 10.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "TP53 placebo",
+      "message": "28/56 = 50.000% matches 50.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "ATR placebo",
+      "message": "7/56 = 12.500% matches 12.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "BRCA1 placebo",
+      "message": "6/56 = 10.714% matches 10.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male icotinib",
+      "message": "24/66 = 36.364% matches 36.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male placebo",
+      "message": "32/69 = 46.377% matches 46.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "ECOG 0 icotinib",
+      "message": "46/66 = 69.697% matches 69.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "ECOG 0 placebo",
+      "message": "48/69 = 69.565% matches 69.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIA icotinib",
+      "message": "22/66 = 33.333% matches 33.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIA placebo",
+      "message": "24/69 = 34.783% matches 34.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIB icotinib",
+      "message": "5/66 = 7.576% matches 7.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIB placebo",
+      "message": "8/69 = 11.594% matches 11.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIIA icotinib",
+      "message": "39/66 = 59.091% matches 59.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IIIA placebo",
+      "message": "36/69 = 52.174% matches 52.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Randomised",
+      "message": "Subgroup n sum to overall (141).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stage icotinib",
+      "message": "Subgroup n sum to overall (66).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stage placebo",
+      "message": "Subgroup n sum to overall (69).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stage IIIA total",
+      "message": "Subgroup n sum to overall (75).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "DFS events",
+      "message": "Subgroup n sum to overall (95).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Enrolment by protocol version",
+      "message": "Subgroup n sum to overall (141).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Sex",
+      "message": "Printed p 0.24 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.23784,
+          0.23784
+        ],
+        "Yates": [
+          0.31458,
+          0.31458
+        ],
+        "Fisher exact": [
+          0.2949,
+          0.2949
+        ]
+      },
+      "premise": "none"
+    }
+  ]
+}

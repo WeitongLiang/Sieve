@@ -1,0 +1,912 @@
+{
+ "paper": {
+  "id": "retracted_kyoto_main_ehj2009",
+  "citation": "Sawada T et al. KYOTO HEART Study. Eur Heart J 2009;30:2461 (retracted 2013)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Primary endpoint",
+   "hr_rows": [
+    {
+     "label": "Primary endpoint",
+     "hr": "0.55",
+     "lo": "0.42",
+     "hi": "0.72",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Results/abstract",
+     "p_value": "0.00001",
+     "events_arm1": 83,
+     "events_arm0": 155,
+     "events_total": 238
+    },
+    {
+     "label": "Acute MI",
+     "hr": "0.65",
+     "lo": "0.2",
+     "hi": "1.8",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.39466",
+     "events_arm1": 7,
+     "events_arm0": 11,
+     "events_total": 18
+    },
+    {
+     "label": "Angina pectoris",
+     "hr": "0.51",
+     "lo": "0.31",
+     "hi": "0.86",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Results",
+     "p_value": "0.01058",
+     "events_arm1": 22,
+     "events_arm0": 44,
+     "events_total": 66
+    },
+    {
+     "label": "Heart failure",
+     "hr": "0.65",
+     "lo": "0.3",
+     "hi": "1.3",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.20857",
+     "events_arm1": 12,
+     "events_arm0": 26,
+     "events_total": 38
+    },
+    {
+     "label": "Stroke/TIA",
+     "hr": "0.55",
+     "lo": "0.34",
+     "hi": "0.89",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Results",
+     "p_value": "0.01488",
+     "events_arm1": 25,
+     "events_arm0": 46,
+     "events_total": 71
+    },
+    {
+     "label": "Dissecting aneurysm",
+     "hr": "0.60",
+     "lo": "0.1",
+     "hi": "2.5",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.69987",
+     "events_arm1": 3,
+     "events_arm0": 5,
+     "events_total": 8
+    },
+    {
+     "label": "Lower limb obstruction",
+     "hr": "0.99",
+     "lo": "0.4",
+     "hi": "2.4",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.98106",
+     "events_arm1": 11,
+     "events_arm0": 12,
+     "events_total": 23
+    },
+    {
+     "label": "Dialysis/doubling creatinine",
+     "hr": "0.43",
+     "lo": "0.2",
+     "hi": "1.1",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.34666",
+     "events_arm1": 6,
+     "events_arm0": 14,
+     "events_total": 20
+    },
+    {
+     "label": "All-cause mortality",
+     "hr": "0.76",
+     "lo": "0.4",
+     "hi": "1.3",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.32851",
+     "events_arm1": 22,
+     "events_arm0": 32,
+     "events_total": 54
+    },
+    {
+     "label": "Cardiovascular death",
+     "hr": "0.66",
+     "lo": "0.3",
+     "hi": "1.6",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.37121",
+     "events_arm1": 8,
+     "events_arm0": 13,
+     "events_total": 21
+    },
+    {
+     "label": "New-onset diabetes",
+     "hr": "0.67",
+     "lo": "0.5",
+     "hi": "0.9",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 5 (adjusted HR)",
+     "p_value": "0.02817",
+     "events_arm1": 58,
+     "events_arm0": 86,
+     "events_total": 144
+    },
+    {
+     "label": "Primary endpoint, men",
+     "hr": "0.57",
+     "lo": "0.41",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Results",
+     "p_value": "0.0001"
+    },
+    {
+     "label": "Primary endpoint, women",
+     "hr": "0.51",
+     "lo": "0.34",
+     "hi": "0.79",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Results",
+     "p_value": "0.002"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Valsartan",
+     "role": "arm1",
+     "n_randomized": 1517,
+     "events": 83,
+     "max_followup": 60,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54
+      ],
+      "at_risk": [
+       1517,
+       1355,
+       1289,
+       1217,
+       1084,
+       901,
+       768,
+       647,
+       380,
+       220
+      ]
+     },
+     "rate": {
+      "value": "18.7",
+      "per": 1000,
+      "events": 83,
+      "time_units_per_year": 12
+     }
+    },
+    {
+     "arm": "Non-ARB",
+     "role": "arm0",
+     "n_randomized": 1514,
+     "events": 155,
+     "max_followup": 60,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54
+      ],
+      "at_risk": [
+       1514,
+       1377,
+       1262,
+       1167,
+       1048,
+       868,
+       749,
+       631,
+       351,
+       179
+      ]
+     },
+     "rate": {
+      "value": "35.1",
+      "per": 1000,
+      "events": 155,
+      "time_units_per_year": 12
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Primary valsartan",
+    "num": 83,
+    "den": 1517,
+    "pct": "5.5",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Primary non-ARB",
+    "num": 155,
+    "den": 1514,
+    "pct": "10.2",
+    "source": "Fig 5"
+   },
+   {
+    "label": "AMI valsartan",
+    "num": 7,
+    "den": 1517,
+    "pct": "0.5",
+    "source": "Fig 5"
+   },
+   {
+    "label": "AMI non-ARB",
+    "num": 11,
+    "den": 1514,
+    "pct": "0.7",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Angina valsartan",
+    "num": 22,
+    "den": 1517,
+    "pct": "1.5",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Angina non-ARB",
+    "num": 44,
+    "den": 1514,
+    "pct": "2.9",
+    "source": "Fig 5"
+   },
+   {
+    "label": "HF valsartan",
+    "num": 12,
+    "den": 1517,
+    "pct": "0.8",
+    "source": "Fig 5"
+   },
+   {
+    "label": "HF non-ARB",
+    "num": 26,
+    "den": 1514,
+    "pct": "1.7",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Stroke valsartan",
+    "num": 25,
+    "den": 1517,
+    "pct": "1.6",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Stroke non-ARB",
+    "num": 46,
+    "den": 1514,
+    "pct": "3.0",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Aorta valsartan",
+    "num": 3,
+    "den": 1517,
+    "pct": "0.2",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Aorta non-ARB",
+    "num": 5,
+    "den": 1514,
+    "pct": "0.3",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Limb valsartan",
+    "num": 11,
+    "den": 1517,
+    "pct": "0.7",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Limb non-ARB",
+    "num": 12,
+    "den": 1514,
+    "pct": "0.8",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Renal valsartan",
+    "num": 6,
+    "den": 1517,
+    "pct": "0.4",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Renal non-ARB",
+    "num": 14,
+    "den": 1514,
+    "pct": "0.9",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Death valsartan",
+    "num": 22,
+    "den": 1517,
+    "pct": "1.5",
+    "source": "Fig 5"
+   },
+   {
+    "label": "Death non-ARB",
+    "num": 32,
+    "den": 1514,
+    "pct": "2.1",
+    "source": "Fig 5"
+   },
+   {
+    "label": "CV death valsartan",
+    "num": 8,
+    "den": 1517,
+    "pct": "0.5",
+    "source": "Fig 5"
+   },
+   {
+    "label": "CV death non-ARB",
+    "num": 13,
+    "den": 1514,
+    "pct": "0.9",
+    "source": "Fig 5"
+   },
+   {
+    "label": "New diabetes valsartan (non-diabetic at baseline)",
+    "num": 58,
+    "den": 1116,
+    "pct": "5.2",
+    "source": "Fig 5"
+   },
+   {
+    "label": "New diabetes non-ARB (non-diabetic at baseline)",
+    "num": 86,
+    "den": 1108,
+    "pct": "7.7",
+    "source": "Fig 5"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Stroke/TIA valsartan",
+    "overall": {
+     "n": 25
+    },
+    "rows": [
+     {
+      "sub": "stroke",
+      "n": 19
+     },
+     {
+      "sub": "TIA",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "Stroke/TIA non-ARB",
+    "overall": {
+     "n": 46
+    },
+    "rows": [
+     {
+      "sub": "stroke",
+      "n": 42
+     },
+     {
+      "sub": "TIA",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "label": "Valsartan early/late primary events",
+    "overall": {
+     "n": 83
+    },
+    "rows": [
+     {
+      "sub": "0-6 mo",
+      "n": 24
+     },
+     {
+      "sub": "later",
+      "n": 59
+     }
+    ]
+   },
+   {
+    "label": "Non-ARB early/late primary events",
+    "overall": {
+     "n": 155
+    },
+    "rows": [
+     {
+      "sub": "0-6 mo",
+      "n": 39
+     },
+     {
+      "sub": "later",
+      "n": 116
+     }
+    ]
+   },
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 3031
+    },
+    "rows": [
+     {
+      "sub": "valsartan",
+      "n": 1517
+     },
+     {
+      "sub": "non-ARB",
+      "n": 1514
+     }
+    ]
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Valsartan",
+   "Non-ARB"
+  ],
+  "n": [
+   1517,
+   1514
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "66",
+      "sd": "11"
+     },
+     {
+      "mean": "66",
+      "sd": "11"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "SBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "157",
+      "sd": "14"
+     },
+     {
+      "mean": "157",
+      "sd": "14"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "DBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "88",
+      "sd": "11"
+     },
+     {
+      "mean": "88",
+      "sd": "11"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Heart rate",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "70",
+      "sd": "18"
+     },
+     {
+      "mean": "70",
+      "sd": "16"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "EF",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "63",
+      "sd": "10"
+     },
+     {
+      "mean": "63",
+      "sd": "9"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     100
+    ]
+   },
+   {
+    "name": "HDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "55",
+      "sd": "15"
+     },
+     {
+      "mean": "55",
+      "sd": "15"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "LDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "121",
+      "sd": "31"
+     },
+     {
+      "mean": "123",
+      "sd": "31"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Triglyceride",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "147",
+      "sd": "83"
+     },
+     {
+      "mean": "150",
+      "sd": "84"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "FPG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "121",
+      "sd": "43"
+     },
+     {
+      "mean": "121",
+      "sd": "43"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "HbA1c",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "6.1",
+      "sd": "2.3"
+     },
+     {
+      "mean": "6.0",
+      "sd": "1.3"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Creatinine",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "0.87",
+      "sd": "0.35"
+     },
+     {
+      "mean": "0.84",
+      "sd": "0.38"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Sodium",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "142",
+      "sd": "2.7"
+     },
+     {
+      "mean": "142",
+      "sd": "2.5"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Potassium",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.5",
+      "sd": "2.2"
+     },
+     {
+      "mean": "4.3",
+      "sd": "2.2"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "Men",
+      "counts": [
+       861,
+       867
+      ],
+      "pcts": [
+       "57",
+       "57"
+      ]
+     },
+     {
+      "level": "Women",
+      "counts": [
+       656,
+       647
+      ],
+      "pcts": [
+       "43",
+       "43"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Current smoker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Current smoker",
+      "counts": [
+       341,
+       332
+      ],
+      "pcts": [
+       "22",
+       "22"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Obesity",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Obesity",
+      "counts": [
+       593,
+       584
+      ],
+      "pcts": [
+       "39",
+       "39"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "CAD",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "CAD",
+      "counts": [
+       355,
+       352
+      ],
+      "pcts": [
+       "23",
+       "23"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Cerebrovascular",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Cerebrovascular",
+      "counts": [
+       58,
+       65
+      ],
+      "pcts": [
+       "4",
+       "4"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Heart failure",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Heart failure",
+      "counts": [
+       84,
+       109
+      ],
+      "pcts": [
+       "6",
+       "7"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Diabetes",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Diabetes",
+      "counts": [
+       401,
+       406
+      ],
+      "pcts": [
+       "26",
+       "27"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dyslipidaemia",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dyslipidaemia",
+      "counts": [
+       1065,
+       1079
+      ],
+      "pcts": [
+       "70",
+       "71"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "LVH",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "LVH",
+      "counts": [
+       122,
+       129
+      ],
+      "pcts": [
+       "8",
+       "9"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   }
+  ]
+ },
+ "manual_review": [
+  {
+   "check": "manual.rate_denominator",
+   "status": "flag",
+   "item": "New-onset diabetes rate",
+   "message": "58 events at 51.6 per 1000 PY implies ~1124 PY for 1116 non-diabetic patients, i.e. about one year each, while median follow-up is 3.27 years and the other endpoints use ~4400 PY.",
+   "source": "Fig 5"
+  }
+ ],
+ "design": [
+  {
+   "name": "timeline",
+   "timeline": {
+    "enrol_start": "2004-01",
+    "cutoff": "2009-01"
+   }
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+  "paper": {
+    "id": "PMC9586802",
+    "citation": "Disease Markers 2022:2483816 (anlotinib + docetaxel)",
+    "status": "retracted",
+    "extraction": "careful (AI, JATS text/tables)"
+  },
+  "grade": {
+    "level": 3,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 4,
+      "reporting_error_rate": 0.133,
+      "outcome_incompatible_items": 1,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 0.7960536392873245,
+      "soft_flag_items": 3
+    },
+    "reasons": [
+      "1 T1 item plus soft / inferred-premise signals on >=2 other items"
+    ],
+    "outcome_tierA_items": [
+      "anlotinib / timeline"
+    ],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 4,
+    "tierB_bonferroni_p": 0.7960536392873245,
+    "n_tierC_flags": 3,
+    "coverage": {
+      "A.cons": {
+        "run": 31,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.design": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "C.manual": {
+        "run": 2,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CR control",
+      "message": "0/42 = 0.000% matches 0.00%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PR control",
+      "message": "7/42 = 16.667% matches 16.67%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SD control",
+      "message": "22/42 = 52.381% matches 52.38%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PD control",
+      "message": "13/42 = 30.952% matches 30.95%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CR exp",
+      "message": "4/42 = 9.524% matches 9.52%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PR exp",
+      "message": "20/42 = 47.619% matches 47.62%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SD exp",
+      "message": "11/42 = 26.190% matches 26.19%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "PD exp",
+      "message": "7/42 = 16.667% matches 16.67%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Overall effectiveness exp",
+      "message": "24/42 = 57.143% but printed 57.18%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "source": "Table 2",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Anemia control",
+      "message": "3/42 = 7.143% matches 7.14%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Pyrexia control",
+      "message": "5/42 = 11.905% matches 11.90%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Proteinuria control",
+      "message": "6/42 = 14.286% but printed 9.52%.",
+      "alternative_explanations": [
+        "numerator(s) [4] fit the printed % with den 42",
+        "typographical error"
+      ],
+      "source": "Table 3 and text",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Nausea control",
+      "message": "9/42 = 21.429% matches 21.43%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Liver/kidney control",
+      "message": "4/42 = 9.524% matches 9.52%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Overall AE control",
+      "message": "27/42 = 64.286% matches 64.29%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Overall AE exp",
+      "message": "12/42 = 28.571% matches 28.57%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y survival control",
+      "message": "8/42 = 19.048% matches 19.05%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y survival exp",
+      "message": "23/42 = 54.762% matches 54.76%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Response control",
+      "message": "Subgroup n sum to overall (42).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Response exp",
+      "message": "Subgroup n sum to overall (42).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE control (if one AE per patient)",
+      "message": "Subgroup n sum to overall (27).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_stat",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y survival chi2",
+      "message": "Reported 11.503 reproduced (Pearson).",
+      "details": {
+        "Pearson": 11.5033,
+        "Yates": 10.0207
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "2-y survival chi2",
+      "message": "p from statistic = 0.0006948; printed 0.001.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_stat",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Overall AE chi2",
+      "message": "Reported statistic 10769 not reproduced; recomputed {'Pearson': 10.7692, 'Yates': 9.3812}.",
+      "alternative_explanations": [
+        "Pearson 10.769 = printed value / 1000 (decimal point dropped?)",
+        "different test or continuity correction",
+        "different denominators"
+      ],
+      "source": "Table 3",
+      "details": {
+        "Pearson": 10.7692,
+        "Yates": 9.3812
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Overall AE chi2",
+      "message": "p from statistic = 0.001032; printed 0.001.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_stat",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Response chi2 (4 categories)",
+      "message": "Reported statistic 14.775 not reproduced; recomputed {'Pearson': 15.7259}.",
+      "alternative_explanations": [
+        "different test or continuity correction",
+        "different denominators"
+      ],
+      "source": "Table 2",
+      "details": {
+        "Pearson": 15.7259
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "C",
+      "status": "flag",
+      "item": "Response chi2 (4 categories)",
+      "message": "p from statistic = 0.001291; printed <0.001.",
+      "evidence": "soft"
+    },
+    {
+      "check": "A.cons.test_stat",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Age t",
+      "message": "Reported 0.643 reproduced (pooled, Welch).",
+      "details": {
+        "pooled": 0.6427,
+        "Welch": 0.6427
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Age t",
+      "message": "p from statistic = 0.522; printed 0.522.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_stat",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Disease duration t",
+      "message": "Reported 0.134 reproduced (pooled, Welch).",
+      "details": {
+        "pooled": 0.1344,
+        "Welch": 0.1344
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Disease duration t",
+      "message": "p from statistic = 0.8937; printed 0.894.",
+      "premise": "none"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 2 variables: p(too similar)=0.199, p(too different)=0.842",
+      "p_value": 0.39802681964366227,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.51693,
+              0.5275
+            ]
+          ],
+          [
+            "Disease duration",
+            "anova",
+            [
+              0.8755,
+              0.91132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_different",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Bonferroni over 2 categorical variables: p(any too different) = 1",
+      "p_value": 1.0,
+      "assumptions": [
+        "Pearson chi-square approximation",
+        "similarity tail not tested for categorical (TODO: exact/mid-p)"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Sex",
+            0.82112
+          ],
+          [
+            "TNM",
+            0.84214
+          ]
+        ]
+      }
+    },
+    {
+      "check": "A.design.timeline",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "anlotinib / timeline",
+      "message": "All patients followed 24 months requires data to ~2023-12, but enrolment ended 2021-12 and the published date is 2022-10.",
+      "margin": -13,
+      "alternative_explanations": [
+        "follow-up described loosely (not all patients)",
+        "wrong enrolment dates printed"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "C.manual.other",
+      "tier": "C",
+      "status": "flag",
+      "item": "Abstract",
+      "message": "Abstract lists '20 cases of CR' for the experimental arm where Results give 20 PR (typo).",
+      "evidence": "soft"
+    },
+    {
+      "check": "C.manual.km_shape",
+      "tier": "C",
+      "status": "flag",
+      "item": "Survival analysis",
+      "message": "'Long-term survival' reported only as 2-year proportions with no censoring (8+34=42, 23+19=42) and no time-to-event analysis.",
+      "evidence": "soft"
+    }
+  ]
+}

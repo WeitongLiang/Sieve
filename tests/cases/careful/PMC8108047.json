@@ -1,0 +1,199 @@
+{
+ "paper": {
+  "id": "PMC8108047",
+  "citation": "Frass M et al. Oncologist 2020;25:e1930 (homeopathy in NSCLC)",
+  "status": "retracted",
+  "extraction": "careful (AI, JATS text; Table 4 and KM figure are images, not available)"
+ },
+ "endpoints": [
+  {
+   "name": "OS (730 days)",
+   "hr_rows": [],
+   "arms": [
+    {
+     "arm": "Homeopathy",
+     "n_randomized": 51,
+     "events": 28,
+     "max_followup": 730,
+     "landmarks": [
+      {
+       "t": 730,
+       "S": "45.1"
+      }
+     ],
+     "median": {
+      "value": "435"
+     }
+    },
+    {
+     "arm": "Placebo",
+     "n_randomized": 47,
+     "events": 36,
+     "max_followup": 730,
+     "landmarks": [
+      {
+       "t": 730,
+       "S": "23.4"
+      }
+     ],
+     "median": {
+      "value": "257"
+     }
+    },
+    {
+     "arm": "Control (non-randomised)",
+     "n_randomized": 52,
+     "events": 45,
+     "max_followup": 730,
+     "landmarks": [
+      {
+       "t": 730,
+       "S": "13.5"
+      }
+     ],
+     "median": {
+      "value": "228"
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Survival homeopathy",
+    "num": 23,
+    "den": 51,
+    "pct": "45.1"
+   },
+   {
+    "label": "Survival placebo",
+    "num": 11,
+    "den": 47,
+    "pct": "23.4"
+   },
+   {
+    "label": "Survival control",
+    "num": 7,
+    "den": 52,
+    "pct": "13.5"
+   },
+   {
+    "label": "2-y mortality homeopathy",
+    "num": 28,
+    "den": 51,
+    "pct": "54.9"
+   },
+   {
+    "label": "2-y mortality placebo",
+    "num": 36,
+    "den": 47,
+    "pct": "76.6"
+   },
+   {
+    "label": "2-y mortality control",
+    "num": 45,
+    "den": 52,
+    "pct": "86.5"
+   },
+   {
+    "label": "Q-potency change homeopathy",
+    "num": 11,
+    "den": 51,
+    "pct": "21.6"
+   },
+   {
+    "label": "Q-potency change placebo",
+    "num": 14,
+    "den": 47,
+    "pct": "29.8"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Enrolled",
+    "overall": {
+     "n": 158
+    },
+    "rows": [
+     {
+      "sub": "control",
+      "n": 52
+     },
+     {
+      "sub": "randomised",
+      "n": 106
+     }
+    ]
+   },
+   {
+    "label": "Randomised after exclusions",
+    "overall": {
+     "n": 98
+    },
+    "rows": [
+     {
+      "sub": "homeopathy",
+      "n": 51
+     },
+     {
+      "sub": "placebo",
+      "n": 47
+     }
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "label": "Q-potency change (Fisher stated)",
+    "type": "chi2",
+    "table": [
+     [
+      11,
+      40
+     ],
+     [
+      14,
+      33
+     ]
+    ],
+    "p": "0.242"
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "Homeopathy NSCLC",
+   "interim": {
+    "planned_events": 140,
+    "reported_events": 64
+   },
+   "timeline": {
+    "enrol_start": "2012-02",
+    "enrol_end": "2017-07",
+    "published": "2020-12",
+    "all_followed_months": 24
+   }
+  }
+ ],
+ "manual_review": [
+  {
+   "module": "protocol",
+   "item": "Interim analysis",
+   "finding": "Enrolment said to stop because 'the proposed number for an interim analysis was reached' (140 events planned), but the randomised arms report 28+36 = 64 deaths (109 including the non-randomised controls).",
+   "status": "flag"
+  },
+  {
+   "module": "protocol",
+   "item": "ITT",
+   "finding": "8 randomised patients excluded after randomisation (EGFR/ALK), yet efficacy described as ITT including all randomised patients.",
+   "status": "flag"
+  },
+  {
+   "module": "derivation",
+   "item": "Estimand wording",
+   "finding": "'Estimated survival time (hazard ratio for mean)' conflates restricted mean survival with a hazard ratio.",
+   "status": "flag"
+  }
+ ]
+}

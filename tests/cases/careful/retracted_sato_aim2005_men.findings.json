@@ -1,0 +1,305 @@
+{
+  "paper": {
+    "id": "retracted_sato_aim2005_men",
+    "citation": "Sato Y et al. Risedronate for prevention of hip fracture in men >=65 after stroke. Arch Intern Med 2005;165:1743 (retracted 2016)",
+    "set": "retracted"
+  },
+  "grade": {
+    "level": 1,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 3,
+      "reporting_error_rate": 0.188,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 1.0,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "3 arithmetic failure(s), soft flags on 0 item(s)"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 3,
+    "tierB_bonferroni_p": 1.0,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.cons": {
+        "run": 10,
+        "not_applicable": 0
+      },
+      "A.t1": {
+        "run": 6,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 2,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Fell >=1 during study, risedronate",
+      "message": "28/140 = 20.000% matches 20%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Fell twice or more among fallers, risedronate",
+      "message": "15/28 = 53.571% but printed 80%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Fell >=1, placebo",
+      "message": "29/140 = 20.714% matches 21%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Fell twice or more among fallers, placebo",
+      "message": "15/29 = 51.724% but printed 79%.",
+      "alternative_explanations": [
+        "numerator(s) [23] fit the printed % with den 29",
+        "typographical error"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Risedronate arm",
+      "message": "Subgroup n sum to overall (140).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Placebo arm",
+      "message": "Subgroup n sum to overall (140).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Risedronate exclusions",
+      "message": "Subgroup n sum to overall (6).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Placebo exclusions",
+      "message": "Subgroup n sum to overall (7).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Assessed",
+      "message": "Subgroup n sum to overall (312).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.ratio",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Hip fracture RR (crude reading, ITT n=140)",
+      "message": "est printed 0.19 vs 0.2000; hi printed 0.89 vs 0.8963",
+      "alternative_explanations": [
+        "adjusted or stratified estimate",
+        "exact / score CI",
+        "different denominators"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / Barthel index / Placebo",
+      "message": "SD 21.1 <= max 47.79 for range [0, 100] (ratio 0.44).",
+      "details": {
+        "sd_ratio_to_max": 0.44152792380395567
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / Barthel index / Risedronate",
+      "message": "SD 20.2 <= max 47.79 for range [0, 100] (ratio 0.42).",
+      "details": {
+        "sd_ratio_to_max": 0.4226949791867253
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / SSS arm / Placebo",
+      "message": "SD 1.5 <= max 2.98 for range [0, 6] (ratio 0.50).",
+      "details": {
+        "sd_ratio_to_max": 0.5039123515252724
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / SSS arm / Risedronate",
+      "message": "SD 1.2 <= max 2.98 for range [0, 6] (ratio 0.40).",
+      "details": {
+        "sd_ratio_to_max": 0.40312988122021787
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / SSS leg / Placebo",
+      "message": "SD 1.1 <= max 2.94 for range [0, 6] (ratio 0.37).",
+      "details": {
+        "sd_ratio_to_max": 0.3742447391568912
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.t1.bounded_sd",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 / SSS leg / Risedronate",
+      "message": "SD 1.3 <= max 2.94 for range [0, 6] (ratio 0.44).",
+      "details": {
+        "sd_ratio_to_max": 0.44228923718541685
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 7 variables: p(too similar)=0.951, p(too different)=1",
+      "p_value": 1.0,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.86235,
+              1.0
+            ]
+          ],
+          [
+            "Duration of illness, d",
+            "anova",
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          [
+            "Barthel index",
+            "anova",
+            [
+              0.96764,
+              1.0
+            ]
+          ],
+          [
+            "SSS arm",
+            "anova",
+            [
+              0.52313,
+              1.0
+            ]
+          ],
+          [
+            "SSS leg",
+            "anova",
+            [
+              0.46919,
+              1.0
+            ]
+          ],
+          [
+            "BMD hemiplegic",
+            "anova",
+            [
+              0.62315,
+              1.0
+            ]
+          ],
+          [
+            "BMD nonhemiplegic",
+            "anova",
+            [
+              0.63296,
+              1.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_different",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Bonferroni over 1 categorical variables: p(any too different) = 0.796",
+      "p_value": 0.795561993780227,
+      "assumptions": [
+        "Pearson chi-square approximation",
+        "similarity tail not tested for categorical (TODO: exact/mid-p)"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Stroke type",
+            0.79556
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1554 @@
+{
+ "paper": {
+  "id": "retracted_sbrt_lancetoncol2021",
+  "citation": "Zhu X et al. Lancet Oncol 2021;22:1093 (retracted and replaced; this is the replacement)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS / Overall",
+     "hr": "0.69",
+     "lo": "0.51",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2/text",
+     "p_value": "0.021",
+     "events_arm1": 83,
+     "events_arm0": 85,
+     "events_total": 168,
+     "n_arm1": 85,
+     "n_arm0": 85,
+     "p_sided": 1
+    },
+    {
+     "label": "OS / PD-L1 / IC1/TC1",
+     "hr": "0.74",
+     "lo": "0.51",
+     "hi": "1.07",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 59,
+     "events_arm0": 56,
+     "events_total": 115,
+     "n_arm1": 60,
+     "n_arm0": 56,
+     "partition": "PD-L1",
+     "subgroup": "IC1/TC1"
+    },
+    {
+     "label": "OS / PD-L1 / IC2/TC2",
+     "hr": "0.56",
+     "lo": "0.30",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 19,
+     "events_arm0": 23,
+     "events_total": 42,
+     "n_arm1": 20,
+     "n_arm0": 23,
+     "partition": "PD-L1",
+     "subgroup": "IC2/TC2"
+    },
+    {
+     "label": "OS / PD-L1 / IC3/TC3",
+     "hr": "0.62",
+     "lo": "0.19",
+     "hi": "2.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 5,
+     "events_arm0": 6,
+     "events_total": 11,
+     "n_arm1": 5,
+     "n_arm0": 6,
+     "partition": "PD-L1",
+     "subgroup": "IC3/TC3"
+    },
+    {
+     "label": "OS / Sex / Female",
+     "hr": "0.86",
+     "lo": "0.52",
+     "hi": "1.40",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 32,
+     "events_arm0": 33,
+     "events_total": 65,
+     "n_arm1": 32,
+     "n_arm0": 33,
+     "partition": "Sex",
+     "subgroup": "Female"
+    },
+    {
+     "label": "OS / Sex / Male",
+     "hr": "0.62",
+     "lo": "0.42",
+     "hi": "0.92",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 51,
+     "events_arm0": 52,
+     "events_total": 103,
+     "n_arm1": 53,
+     "n_arm0": 52,
+     "partition": "Sex",
+     "subgroup": "Male"
+    },
+    {
+     "label": "OS / Age / <65",
+     "hr": "0.53",
+     "lo": "0.34",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 40,
+     "events_arm0": 39,
+     "events_total": 79,
+     "n_arm1": 41,
+     "n_arm0": 39,
+     "partition": "Age",
+     "subgroup": "<65"
+    },
+    {
+     "label": "OS / Age / >=65",
+     "hr": "0.89",
+     "lo": "0.58",
+     "hi": "1.35",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 43,
+     "events_arm0": 46,
+     "events_total": 89,
+     "n_arm1": 44,
+     "n_arm0": 46,
+     "partition": "Age",
+     "subgroup": ">=65"
+    },
+    {
+     "label": "OS / ECOG / 0",
+     "hr": "0.50",
+     "lo": "0.33",
+     "hi": "0.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 49,
+     "events_arm0": 53,
+     "events_total": 102,
+     "n_arm1": 51,
+     "n_arm0": 53,
+     "partition": "ECOG",
+     "subgroup": "0"
+    },
+    {
+     "label": "OS / ECOG / 1",
+     "hr": "1.19",
+     "lo": "0.73",
+     "hi": "1.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 34,
+     "events_arm0": 32,
+     "events_total": 66,
+     "n_arm1": 34,
+     "n_arm0": 32,
+     "partition": "ECOG",
+     "subgroup": "1"
+    },
+    {
+     "label": "OS / CA19-9 / <200",
+     "hr": "0.78",
+     "lo": "0.49",
+     "hi": "1.24",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 37,
+     "events_arm0": 36,
+     "events_total": 73,
+     "n_arm1": 38,
+     "n_arm0": 36,
+     "partition": "CA19-9",
+     "subgroup": "<200"
+    },
+    {
+     "label": "OS / CA19-9 / >=200",
+     "hr": "0.63",
+     "lo": "0.42",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 46,
+     "events_arm0": 49,
+     "events_total": 95,
+     "n_arm1": 47,
+     "n_arm0": 49,
+     "partition": "CA19-9",
+     "subgroup": ">=200"
+    },
+    {
+     "label": "OS / CA19-9 response / Responder",
+     "hr": "0.71",
+     "lo": "0.42",
+     "hi": "1.21",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 32,
+     "events_arm0": 24,
+     "events_total": 56,
+     "n_arm1": 33,
+     "n_arm0": 24,
+     "partition": "CA19-9 response",
+     "subgroup": "Responder"
+    },
+    {
+     "label": "OS / CA19-9 response / <74 throughout",
+     "hr": "0.84",
+     "lo": "0.50",
+     "hi": "1.40",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 33,
+     "events_arm0": 27,
+     "events_total": 60,
+     "n_arm1": 34,
+     "n_arm0": 27,
+     "partition": "CA19-9 response",
+     "subgroup": "<74 throughout"
+    },
+    {
+     "label": "OS / CA19-9 response / Non-responder",
+     "hr": "0.74",
+     "lo": "0.42",
+     "hi": "1.32",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 18,
+     "events_arm0": 34,
+     "events_total": 52,
+     "n_arm1": 18,
+     "n_arm0": 34,
+     "partition": "CA19-9 response",
+     "subgroup": "Non-responder"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "SBRT+pembro+trametinib",
+     "role": "arm1",
+     "n_randomized": 85,
+     "events": 83,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       5,
+       10,
+       15,
+       20,
+       25
+      ],
+      "at_risk": [
+       85,
+       82,
+       60,
+       41,
+       7,
+       2
+      ],
+      "censored": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       2
+      ]
+     },
+     "median": {
+      "value": "14.9",
+      "lo": "12.7",
+      "hi": "17.1"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "62.4",
+       "lo": "57.1",
+       "hi": "67.7"
+      },
+      {
+       "t": 24,
+       "S": "1.5",
+       "lo": "0.1",
+       "hi": "2.9"
+      }
+     ]
+    },
+    {
+     "arm": "SBRT+gemcitabine",
+     "role": "arm0",
+     "n_randomized": 85,
+     "events": 85,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       5,
+       10,
+       15,
+       20,
+       25
+      ],
+      "at_risk": [
+       85,
+       83,
+       57,
+       29,
+       1,
+       0
+      ],
+      "censored": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "12.8",
+      "lo": "11.2",
+      "hi": "14.4"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "56.5",
+       "lo": "51.1",
+       "hi": "61.9"
+      },
+      {
+       "t": 24,
+       "S": "0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PFS",
+   "hr_rows": [
+    {
+     "label": "PFS / Overall",
+     "hr": "0.60",
+     "lo": "0.44",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2/text",
+     "p_value": "0.0009",
+     "events_arm1": 85,
+     "events_arm0": 85,
+     "events_total": 170,
+     "n_arm1": 85,
+     "n_arm0": 85,
+     "p_sided": 1
+    },
+    {
+     "label": "PFS / PD-L1 / IC1/TC1",
+     "hr": "0.61",
+     "lo": "0.42",
+     "hi": "0.88",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 60,
+     "events_arm0": 56,
+     "events_total": 116,
+     "n_arm1": 60,
+     "n_arm0": 56,
+     "partition": "PD-L1",
+     "subgroup": "IC1/TC1"
+    },
+    {
+     "label": "PFS / PD-L1 / IC2/TC2",
+     "hr": "0.51",
+     "lo": "0.27",
+     "hi": "0.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 20,
+     "events_arm0": 23,
+     "events_total": 43,
+     "n_arm1": 20,
+     "n_arm0": 23,
+     "partition": "PD-L1",
+     "subgroup": "IC2/TC2"
+    },
+    {
+     "label": "PFS / PD-L1 / IC3/TC3",
+     "hr": "0.56",
+     "lo": "0.17",
+     "hi": "1.85",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 5,
+     "events_arm0": 6,
+     "events_total": 11,
+     "n_arm1": 5,
+     "n_arm0": 6,
+     "partition": "PD-L1",
+     "subgroup": "IC3/TC3"
+    },
+    {
+     "label": "PFS / Sex / Female",
+     "hr": "0.76",
+     "lo": "0.47",
+     "hi": "1.24",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 32,
+     "events_arm0": 33,
+     "events_total": 65,
+     "n_arm1": 32,
+     "n_arm0": 33,
+     "partition": "Sex",
+     "subgroup": "Female"
+    },
+    {
+     "label": "PFS / Sex / Male",
+     "hr": "0.52",
+     "lo": "0.35",
+     "hi": "0.77",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 53,
+     "events_arm0": 52,
+     "events_total": 105,
+     "n_arm1": 53,
+     "n_arm0": 52,
+     "partition": "Sex",
+     "subgroup": "Male"
+    },
+    {
+     "label": "PFS / Age / <65",
+     "hr": "0.48",
+     "lo": "0.31",
+     "hi": "0.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 41,
+     "events_arm0": 39,
+     "events_total": 80,
+     "n_arm1": 41,
+     "n_arm0": 39,
+     "partition": "Age",
+     "subgroup": "<65"
+    },
+    {
+     "label": "PFS / Age / >=65",
+     "hr": "0.73",
+     "lo": "0.48",
+     "hi": "1.11",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 44,
+     "events_arm0": 46,
+     "events_total": 90,
+     "n_arm1": 44,
+     "n_arm0": 46,
+     "partition": "Age",
+     "subgroup": ">=65"
+    },
+    {
+     "label": "PFS / ECOG / 0",
+     "hr": "0.47",
+     "lo": "0.31",
+     "hi": "0.70",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 51,
+     "events_arm0": 53,
+     "events_total": 104,
+     "n_arm1": 51,
+     "n_arm0": 53,
+     "partition": "ECOG",
+     "subgroup": "0"
+    },
+    {
+     "label": "PFS / ECOG / 1",
+     "hr": "0.87",
+     "lo": "0.54",
+     "hi": "1.42",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 34,
+     "events_arm0": 32,
+     "events_total": 66,
+     "n_arm1": 34,
+     "n_arm0": 32,
+     "partition": "ECOG",
+     "subgroup": "1"
+    },
+    {
+     "label": "PFS / CA19-9 / <200",
+     "hr": "0.69",
+     "lo": "0.44",
+     "hi": "1.10",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 38,
+     "events_arm0": 36,
+     "events_total": 74,
+     "n_arm1": 38,
+     "n_arm0": 36,
+     "partition": "CA19-9",
+     "subgroup": "<200"
+    },
+    {
+     "label": "PFS / CA19-9 / >=200",
+     "hr": "0.52",
+     "lo": "0.35",
+     "hi": "0.79",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 47,
+     "events_arm0": 49,
+     "events_total": 96,
+     "n_arm1": 47,
+     "n_arm0": 49,
+     "partition": "CA19-9",
+     "subgroup": ">=200"
+    },
+    {
+     "label": "PFS / CA19-9 response / Responder",
+     "hr": "0.56",
+     "lo": "0.33",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 33,
+     "events_arm0": 24,
+     "events_total": 57,
+     "n_arm1": 33,
+     "n_arm0": 24,
+     "partition": "CA19-9 response",
+     "subgroup": "Responder"
+    },
+    {
+     "label": "PFS / CA19-9 response / <74 throughout",
+     "hr": "0.73",
+     "lo": "0.43",
+     "hi": "1.22",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 34,
+     "events_arm0": 27,
+     "events_total": 61,
+     "n_arm1": 34,
+     "n_arm0": 27,
+     "partition": "CA19-9 response",
+     "subgroup": "<74 throughout"
+    },
+    {
+     "label": "PFS / CA19-9 response / Non-responder",
+     "hr": "0.71",
+     "lo": "0.40",
+     "hi": "1.27",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3",
+     "events_arm1": 18,
+     "events_arm0": 34,
+     "events_total": 52,
+     "n_arm1": 18,
+     "n_arm0": 34,
+     "partition": "CA19-9 response",
+     "subgroup": "Non-responder"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "SBRT+pembro+trametinib",
+     "role": "arm1",
+     "n_randomized": 85,
+     "events": 85,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       5,
+       10,
+       15,
+       20
+      ],
+      "at_risk": [
+       85,
+       56,
+       34,
+       4,
+       0
+      ],
+      "censored": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "8.2",
+      "lo": "6.9",
+      "hi": "9.5"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "21.2",
+       "lo": "17.8",
+       "hi": "25.6"
+      }
+     ]
+    },
+    {
+     "arm": "SBRT+gemcitabine",
+     "role": "arm0",
+     "n_randomized": 85,
+     "events": 85,
+     "estimator": "km",
+     "scale": "percent",
+     "risk_table": {
+      "times": [
+       0,
+       5,
+       10,
+       15
+      ],
+      "at_risk": [
+       85,
+       44,
+       15,
+       0
+      ],
+      "censored": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "5.4",
+      "lo": "3.2",
+      "hi": "7.6"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "8.2",
+       "lo": "5.2",
+       "hi": "11.2"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "AE any pembro",
+    "num": 70,
+    "den": 85,
+    "pct": "82",
+    "source": null
+   },
+   {
+    "label": "AE any gem",
+    "num": 61,
+    "den": 85,
+    "pct": "72",
+    "source": null
+   },
+   {
+    "label": "Haem AE pembro",
+    "num": 15,
+    "den": 85,
+    "pct": "18",
+    "source": null
+   },
+   {
+    "label": "Haem AE gem",
+    "num": 27,
+    "den": 85,
+    "pct": "32",
+    "source": null
+   },
+   {
+    "label": "G3-4 pembro",
+    "num": 26,
+    "den": 85,
+    "pct": "31",
+    "source": null
+   },
+   {
+    "label": "G3-4 gem",
+    "num": 17,
+    "den": 85,
+    "pct": "20",
+    "source": null
+   },
+   {
+    "label": "ALT/AST G3-4 pembro",
+    "num": 10,
+    "den": 85,
+    "pct": "12",
+    "source": null
+   },
+   {
+    "label": "ALT/AST G3-4 gem",
+    "num": 6,
+    "den": 85,
+    "pct": "7",
+    "source": null
+   },
+   {
+    "label": "Bilirubin pembro",
+    "num": 4,
+    "den": 85,
+    "pct": "5",
+    "source": null
+   },
+   {
+    "label": "Neutropenia pembro",
+    "num": 1,
+    "den": 85,
+    "pct": "1",
+    "source": null
+   },
+   {
+    "label": "Neutropenia gem",
+    "num": 9,
+    "den": 85,
+    "pct": "11",
+    "source": null
+   },
+   {
+    "label": "Thrombocytopenia gem",
+    "num": 4,
+    "den": 85,
+    "pct": "5",
+    "source": null
+   },
+   {
+    "label": "SAE pembro",
+    "num": 19,
+    "den": 85,
+    "pct": "22",
+    "source": null
+   },
+   {
+    "label": "Disc PD pembro",
+    "num": 83,
+    "den": 85,
+    "pct": "98",
+    "source": null
+   },
+   {
+    "label": "Disc AE pembro",
+    "num": 2,
+    "den": 85,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "Disc AE gem",
+    "num": 1,
+    "den": 85,
+    "pct": "1",
+    "source": null
+   },
+   {
+    "label": "Disc PD gem",
+    "num": 41,
+    "den": 85,
+    "pct": "48",
+    "source": null
+   },
+   {
+    "label": "Completed 8 cycles gem",
+    "num": 43,
+    "den": 85,
+    "pct": "51",
+    "source": null
+   },
+   {
+    "label": "Dose mod pembro",
+    "num": 11,
+    "den": 85,
+    "pct": "13",
+    "source": null
+   },
+   {
+    "label": "Dose mod gem",
+    "num": 9,
+    "den": 85,
+    "pct": "11",
+    "source": null
+   },
+   {
+    "label": "Alive pembro",
+    "num": 2,
+    "den": 85,
+    "pct": "2",
+    "source": null
+   },
+   {
+    "label": "OS forest IC1/TC1 pembro",
+    "num": 59,
+    "den": 60,
+    "pct": "98",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest IC1/TC1 gem",
+    "num": 56,
+    "den": 56,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest IC2/TC2 pembro",
+    "num": 19,
+    "den": 20,
+    "pct": "95",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest IC2/TC2 gem",
+    "num": 23,
+    "den": 23,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest Male pembro",
+    "num": 51,
+    "den": 53,
+    "pct": "96",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest Male gem",
+    "num": 52,
+    "den": 52,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <65 pembro",
+    "num": 40,
+    "den": 41,
+    "pct": "98",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <65 gem",
+    "num": 39,
+    "den": 39,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest >=65 pembro",
+    "num": 43,
+    "den": 44,
+    "pct": "98",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest >=65 gem",
+    "num": 46,
+    "den": 46,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest 0 pembro",
+    "num": 49,
+    "den": 51,
+    "pct": "96",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest 0 gem",
+    "num": 53,
+    "den": 53,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <200 pembro",
+    "num": 37,
+    "den": 38,
+    "pct": "97",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <200 gem",
+    "num": 36,
+    "den": 36,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest >=200 pembro",
+    "num": 46,
+    "den": 47,
+    "pct": "98",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest >=200 gem",
+    "num": 49,
+    "den": 49,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest Responder pembro",
+    "num": 32,
+    "den": 33,
+    "pct": "97",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest Responder gem",
+    "num": 24,
+    "den": 24,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <74 throughout pembro",
+    "num": 33,
+    "den": 34,
+    "pct": "97",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS forest <74 throughout gem",
+    "num": 27,
+    "den": 27,
+    "pct": "100",
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS overall pembro",
+    "num": 83,
+    "den": 85,
+    "pct": "98",
+    "source": "Fig 3A"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "OS forest PD-L1, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "IC1/TC1",
+      "events": 59,
+      "n": 60
+     },
+     {
+      "sub": "IC2/TC2",
+      "events": 19,
+      "n": 20
+     },
+     {
+      "sub": "IC3/TC3",
+      "events": 5,
+      "n": 5
+     }
+    ]
+   },
+   {
+    "label": "OS forest PD-L1, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "IC1/TC1",
+      "events": 56,
+      "n": 56
+     },
+     {
+      "sub": "IC2/TC2",
+      "events": 23,
+      "n": 23
+     },
+     {
+      "sub": "IC3/TC3",
+      "events": 6,
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "OS forest Sex, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "events": 32,
+      "n": 32
+     },
+     {
+      "sub": "Male",
+      "events": 51,
+      "n": 53
+     }
+    ]
+   },
+   {
+    "label": "OS forest Sex, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "events": 33,
+      "n": 33
+     },
+     {
+      "sub": "Male",
+      "events": 52,
+      "n": 52
+     }
+    ]
+   },
+   {
+    "label": "OS forest Age, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 40,
+      "n": 41
+     },
+     {
+      "sub": ">=65",
+      "events": 43,
+      "n": 44
+     }
+    ]
+   },
+   {
+    "label": "OS forest Age, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 39,
+      "n": 39
+     },
+     {
+      "sub": ">=65",
+      "events": 46,
+      "n": 46
+     }
+    ]
+   },
+   {
+    "label": "OS forest ECOG, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 49,
+      "n": 51
+     },
+     {
+      "sub": "1",
+      "events": 34,
+      "n": 34
+     }
+    ]
+   },
+   {
+    "label": "OS forest ECOG, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 53,
+      "n": 53
+     },
+     {
+      "sub": "1",
+      "events": 32,
+      "n": 32
+     }
+    ]
+   },
+   {
+    "label": "OS forest CA19-9, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<200",
+      "events": 37,
+      "n": 38
+     },
+     {
+      "sub": ">=200",
+      "events": 46,
+      "n": 47
+     }
+    ]
+   },
+   {
+    "label": "OS forest CA19-9, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<200",
+      "events": 36,
+      "n": 36
+     },
+     {
+      "sub": ">=200",
+      "events": 49,
+      "n": 49
+     }
+    ]
+   },
+   {
+    "label": "OS forest CA19-9 response, pembro arm",
+    "overall": {
+     "events": 83,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Responder",
+      "events": 32,
+      "n": 33
+     },
+     {
+      "sub": "<74 throughout",
+      "events": 33,
+      "n": 34
+     },
+     {
+      "sub": "Non-responder",
+      "events": 18,
+      "n": 18
+     }
+    ]
+   },
+   {
+    "label": "OS forest CA19-9 response, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Responder",
+      "events": 24,
+      "n": 24
+     },
+     {
+      "sub": "<74 throughout",
+      "events": 27,
+      "n": 27
+     },
+     {
+      "sub": "Non-responder",
+      "events": 34,
+      "n": 34
+     }
+    ]
+   },
+   {
+    "label": "PFS forest PD-L1, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "IC1/TC1",
+      "events": 60,
+      "n": 60
+     },
+     {
+      "sub": "IC2/TC2",
+      "events": 20,
+      "n": 20
+     },
+     {
+      "sub": "IC3/TC3",
+      "events": 5,
+      "n": 5
+     }
+    ]
+   },
+   {
+    "label": "PFS forest PD-L1, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "IC1/TC1",
+      "events": 56,
+      "n": 56
+     },
+     {
+      "sub": "IC2/TC2",
+      "events": 23,
+      "n": 23
+     },
+     {
+      "sub": "IC3/TC3",
+      "events": 6,
+      "n": 6
+     }
+    ]
+   },
+   {
+    "label": "PFS forest Sex, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "events": 32,
+      "n": 32
+     },
+     {
+      "sub": "Male",
+      "events": 53,
+      "n": 53
+     }
+    ]
+   },
+   {
+    "label": "PFS forest Sex, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "events": 33,
+      "n": 33
+     },
+     {
+      "sub": "Male",
+      "events": 52,
+      "n": 52
+     }
+    ]
+   },
+   {
+    "label": "PFS forest Age, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 41,
+      "n": 41
+     },
+     {
+      "sub": ">=65",
+      "events": 44,
+      "n": 44
+     }
+    ]
+   },
+   {
+    "label": "PFS forest Age, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<65",
+      "events": 39,
+      "n": 39
+     },
+     {
+      "sub": ">=65",
+      "events": 46,
+      "n": 46
+     }
+    ]
+   },
+   {
+    "label": "PFS forest ECOG, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 51,
+      "n": 51
+     },
+     {
+      "sub": "1",
+      "events": 34,
+      "n": 34
+     }
+    ]
+   },
+   {
+    "label": "PFS forest ECOG, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 53,
+      "n": 53
+     },
+     {
+      "sub": "1",
+      "events": 32,
+      "n": 32
+     }
+    ]
+   },
+   {
+    "label": "PFS forest CA19-9, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<200",
+      "events": 38,
+      "n": 38
+     },
+     {
+      "sub": ">=200",
+      "events": 47,
+      "n": 47
+     }
+    ]
+   },
+   {
+    "label": "PFS forest CA19-9, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "<200",
+      "events": 36,
+      "n": 36
+     },
+     {
+      "sub": ">=200",
+      "events": 49,
+      "n": 49
+     }
+    ]
+   },
+   {
+    "label": "PFS forest CA19-9 response, pembro arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Responder",
+      "events": 33,
+      "n": 33
+     },
+     {
+      "sub": "<74 throughout",
+      "events": 34,
+      "n": 34
+     },
+     {
+      "sub": "Non-responder",
+      "events": 18,
+      "n": 18
+     }
+    ]
+   },
+   {
+    "label": "PFS forest CA19-9 response, gemcitabine arm",
+    "overall": {
+     "events": 85,
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "Responder",
+      "events": 24,
+      "n": 24
+     },
+     {
+      "sub": "<74 throughout",
+      "events": 27,
+      "n": 27
+     },
+     {
+      "sub": "Non-responder",
+      "events": 34,
+      "n": 34
+     }
+    ]
+   },
+   {
+    "label": "Discontinuation gem",
+    "overall": {
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "AE",
+      "n": 1
+     },
+     {
+      "sub": "PD",
+      "n": 41
+     },
+     {
+      "sub": "completed",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "label": "Discontinuation pembro",
+    "overall": {
+     "n": 85
+    },
+    "rows": [
+     {
+      "sub": "PD",
+      "n": 83
+     },
+     {
+      "sub": "AE",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,883 @@
+{
+  "paper": {
+    "id": "retracted_copd_jama2018",
+    "citation": "Aboumatar H et al. JAMA 2018;320:2335 (retracted and replaced 2019; original version)",
+    "set": "retracted"
+  },
+  "grade": {
+    "level": 2,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 8,
+      "reporting_error_rate": 0.157,
+      "outcome_incompatible_items": 1,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 0.6178800775401401,
+      "soft_flag_items": 1
+    },
+    "reasons": [
+      "1 item is infeasible at outcome level (T1/T1c)"
+    ],
+    "outcome_tierA_items": [
+      "First COPD acute care event or death / Usual care"
+    ],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 8,
+    "tierB_bonferroni_p": 0.6178800775401401,
+    "n_tierC_flags": 1,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 4,
+        "not_applicable": 4
+      },
+      "C.hr_ci": {
+        "run": 4,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 6,
+        "not_applicable": 0
+      },
+      "A.count_outcome": {
+        "run": 4,
+        "not_applicable": 0
+      },
+      "B.count_outcome": {
+        "run": 0,
+        "not_applicable": 2
+      },
+      "A.cons": {
+        "run": 48,
+        "not_applicable": 0
+      },
+      "A.t1": {
+        "run": 3,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 2,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "Adjusted HR intervention vs usual care",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Fig 2"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Adjusted HR intervention vs usual care",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00730.",
+      "margin": 0.007295712807316945,
+      "source": "Fig 2",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Adjusted HR intervention vs usual care",
+      "message": "Reported p 0.03 vs Wald p from HR/CI 0.0329",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Fig 2",
+      "details": {
+        "p_wald": 0.032860040275342506,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First COPD acute care event or death / Intervention",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First COPD acute care event or death / Intervention",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First COPD acute care event or death / Intervention",
+      "message": "Censoring by t=180 must lie in [0, 0].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 180,
+        "R": 70,
+        "C_bounds": [
+          0,
+          0
+        ],
+        "events_by_t_bounds": [
+          50,
+          50
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "C",
+      "status": "flag",
+      "item": "First COPD acute care event or death / Usual care",
+      "message": "At risk at t=0 (119) < randomised n (120); check whether the curve is ITT.",
+      "margin": 1,
+      "evidence": "soft"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "First COPD acute care event or death / Usual care",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "First COPD acute care event or death / Usual care",
+      "message": "No integer censoring count by t=180 is compatible with n=120, R=54, S=0.43 (bounds 0 > -5).",
+      "margin": -5,
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "IRR unadjusted",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "text"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IRR unadjusted",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01541.",
+      "margin": 0.015410867664120809,
+      "source": "text",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "IRR unadjusted",
+      "message": "Reported p <0.001 vs Wald p from HR/CI 3.08e-09",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "text",
+      "details": {
+        "p_wald": 3.0808173789864668e-09,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "IRR adjusted",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "text"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "IRR adjusted",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00857.",
+      "margin": 0.008566992972367404,
+      "source": "text",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "IRR adjusted",
+      "message": "Reported p <0.001 vs Wald p from HR/CI 5.04e-07",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "text",
+      "details": {
+        "p_wald": 5.039600710077252e-07,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "OR >=1 event",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "text"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OR >=1 event",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01124.",
+      "margin": 0.011240724215324183,
+      "source": "text",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "OR >=1 event",
+      "message": "Reported p 0.04 vs Wald p from HR/CI 0.0356",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "text",
+      "details": {
+        "p_wald": 0.03556723110215687,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.count_outcome.mean_vs_any",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "COPD acute care events per participant / Intervention",
+      "message": "Mean compatible with the affected proportion(s).",
+      "premise": "none"
+    },
+    {
+      "check": "A.count_outcome.joint",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "COPD acute care events per participant / Intervention",
+      "message": "Jointly not excluded (81 feasible (E, K, M) combinations).",
+      "premise": "none"
+    },
+    {
+      "check": "B.count_outcome.underdispersion",
+      "tier": "B",
+      "status": "not_applicable",
+      "item": "COPD acute care events per participant / Intervention",
+      "message": "Needs n >= 5, a mean/total and an SD."
+    },
+    {
+      "check": "A.count_outcome.mean_vs_any",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "COPD acute care events per participant / Usual care",
+      "message": "Mean compatible with the affected proportion(s).",
+      "premise": "none"
+    },
+    {
+      "check": "A.count_outcome.joint",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "COPD acute care events per participant / Usual care",
+      "message": "Jointly not excluded (112 feasible (E, K, M) combinations).",
+      "premise": "none"
+    },
+    {
+      "check": "B.count_outcome.underdispersion",
+      "tier": "B",
+      "status": "not_applicable",
+      "item": "COPD acute care events per participant / Usual care",
+      "message": "Needs n >= 5, a mean/total and an SD."
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "White intervention",
+      "message": "100/120 = 83.333% matches 83.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "White usual care",
+      "message": "98/120 = 81.667% but printed 81.6%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "African American intervention",
+      "message": "18/120 = 15.000% matches 15.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "African American usual care",
+      "message": "20/120 = 16.667% matches 16.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AI/AN intervention",
+      "message": "2/120 = 1.667% matches 1.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AI/AN usual care",
+      "message": "2/120 = 1.667% matches 1.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male intervention",
+      "message": "44/120 = 36.667% matches 36.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male usual care",
+      "message": "48/120 = 40.000% matches 40.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Female intervention",
+      "message": "76/120 = 63.333% matches 63.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Female usual care",
+      "message": "72/120 = 60.000% matches 60.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Education <12 intervention",
+      "message": "53/120 = 44.167% matches 44.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Education <12 usual care",
+      "message": "44/120 = 36.667% but printed 36.6%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Income <=20k intervention",
+      "message": "76/120 = 63.333% matches 63.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Income <=20k usual care",
+      "message": "75/120 = 62.500% matches 62.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Living alone intervention",
+      "message": "23/120 = 19.167% matches 19.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Living alone usual care",
+      "message": "21/120 = 17.500% matches 17.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Has helper intervention",
+      "message": "77/120 = 64.167% but printed 64.7%.",
+      "alternative_explanations": [
+        "typographical error"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Has helper usual care",
+      "message": "75/120 = 62.500% matches 62.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Hospitalised past year intervention",
+      "message": "100/120 = 83.333% matches 83.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Hospitalised past year usual care",
+      "message": "95/120 = 79.167% matches 79.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Home oxygen intervention",
+      "message": "41/120 = 34.167% matches 34.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Home oxygen usual care",
+      "message": "58/120 = 48.333% matches 48.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Smoking intervention",
+      "message": "43/120 = 35.833% matches 35.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Smoking usual care",
+      "message": "49/120 = 40.833% matches 40.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Inhaled steroids intervention (den 109)",
+      "message": "57/109 = 52.294% matches 52.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Inhaled steroids usual care (den 110)",
+      "message": "56/110 = 50.909% matches 50.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined BA+AC intervention (den 109)",
+      "message": "20/109 = 18.349% matches 18.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined BA+AC usual care (den 110)",
+      "message": "29/110 = 26.364% matches 26.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Anticholinergic intervention (den 109)",
+      "message": "13/109 = 11.927% matches 11.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Anticholinergic usual care (den 110)",
+      "message": "3/110 = 2.727% matches 2.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SABA intervention (den 109)",
+      "message": "10/109 = 9.174% matches 9.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SABA usual care (den 110)",
+      "message": "14/110 = 12.727% matches 12.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Theophylline intervention (den 109)",
+      "message": "7/109 = 6.422% matches 6.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Theophylline usual care (den 110)",
+      "message": "7/110 = 6.364% matches 6.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "LABA intervention (den 109)",
+      "message": "2/109 = 1.835% matches 1.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "LABA usual care (den 110)",
+      "message": "1/110 = 0.909% matches 0.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "LTFU usual care",
+      "message": "16/120 = 13.333% but printed 14%.",
+      "alternative_explanations": [
+        "numerator(s) [17] fit the printed % with den 120",
+        "typographical error"
+      ],
+      "source": "text",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "LTFU intervention",
+      "message": "15/120 = 12.500% matches 13%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Deaths intervention",
+      "message": "7/120 = 5.833% matches 5.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Deaths usual care",
+      "message": "8/120 = 6.667% matches 6.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Race intervention",
+      "message": "Subgroup n sum to overall (120).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Race usual care",
+      "message": "Subgroup n sum to overall (120).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Sex intervention",
+      "message": "Subgroup n sum to overall (120).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Sex usual",
+      "message": "Subgroup n sum to overall (120).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Medicine class intervention (den 109 from pct)",
+      "message": "Subgroup n sum to overall (109).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Medicine class usual (den 110 from pct)",
+      "message": "Subgroup n sum to overall (110).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute care events",
+      "message": "Subgroup n sum to overall (237).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Study total 237 events >= events among 6-month survivors (81 and 157 forced by means 0.72x113 and 1.40x112)",
+      "message": "Subgroup n sum to 238, overall is 237.",
+      "margin": -1,
+      "alternative_explanations": [
+        "missing-category row omitted",
+        "different analysis population"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.t1.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1 / White / White / Usual care",
+      "message": "98/120 = 81.67% but printed 81.6%.",
+      "alternative_explanations": [
+        "% of non-missing",
+        "typo"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.t1.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1 / Education <12 / Education <12 / Usual care",
+      "message": "44/120 = 36.67% but printed 36.6%.",
+      "alternative_explanations": [
+        "% of non-missing",
+        "typo"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.t1.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1 / Has helper / Has helper / Intervention",
+      "message": "77/120 = 64.17% but printed 64.7%.",
+      "alternative_explanations": [
+        "% of non-missing",
+        "typo"
+      ],
+      "source": "Table 1",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 3 variables: p(too similar)=0.905, p(too different)=0.154",
+      "p_value": 0.30894003877007004,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.08185,
+              0.11717
+            ]
+          ],
+          [
+            "FEV1 %pred",
+            "anova",
+            [
+              0.18289,
+              0.22181
+            ]
+          ],
+          [
+            "FEV1/FVC",
+            "anova",
+            [
+              0.51222,
+              0.57654
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_similar",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Exact conditional similarity over 11 binary variables: Fisher p(too similar) = 0.789; 0 variable(s) with p < 0.1",
+      "p_value": 0.7891757610755847,
+      "assumptions": [
+        "simple randomisation (not stratified on these variables)",
+        "independent variables",
+        "exact hypergeometric p, conditional on margins (super-uniform)"
+      ],
+      "alternative_explanations": [
+        "stratified / minimised allocation on these variables",
+        "correlated variables"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "White",
+            0.3893
+          ],
+          [
+            "African American",
+            0.4038
+          ],
+          [
+            "AI/AN",
+            0.3782
+          ],
+          [
+            "Male",
+            0.4931
+          ],
+          [
+            "Education <12",
+            0.8117
+          ],
+          [
+            "Income <=20k",
+            0.2107
+          ],
+          [
+            "Living alone",
+            0.3829
+          ],
+          [
+            "Has helper",
+            0.3121
+          ],
+          [
+            "Hospitalised past year",
+            0.6789
+          ],
+          [
+            "Home oxygen",
+            0.9819
+          ],
+          [
+            "Smoking",
+            0.6473
+          ]
+        ]
+      }
+    }
+  ]
+}

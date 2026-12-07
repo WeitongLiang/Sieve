@@ -1,0 +1,1558 @@
+{
+ "paper": {
+  "id": "retracted_vart_hypertensres2011",
+  "citation": "Narumi H et al. VART. Hypertens Res 2011;34:62 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Primary composite",
+   "hr_rows": [
+    {
+     "label": "Primary (Fig 3)",
+     "hr": "1.0",
+     "lo": "0.57",
+     "hi": "1.97",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 3 / text",
+     "p_value": "0.843",
+     "events_arm1": 21,
+     "events_arm0": 21,
+     "events_total": 42,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Primary (Table 5)",
+     "hr": "1.0",
+     "lo": "0.6",
+     "hi": "2.0",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.8432",
+     "events_arm1": 21,
+     "events_arm0": 21,
+     "events_total": 42,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Stroke (Table 5)",
+     "hr": "1.0",
+     "lo": "0.4",
+     "hi": "2.4",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.8445",
+     "events_arm1": 10,
+     "events_arm0": 10,
+     "events_total": 20,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "AMI (Table 5)",
+     "hr": "2.0",
+     "lo": "0.2",
+     "hi": "22.0",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.6673",
+     "events_arm1": 2,
+     "events_arm0": 1,
+     "events_total": 3,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Angina (Table 5)",
+     "hr": "1.0",
+     "lo": "0.1",
+     "hi": "0.7",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.9313",
+     "events_arm1": 2,
+     "events_arm0": 2,
+     "events_total": 4,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Heart failure (Table 5)",
+     "hr": "3.0",
+     "lo": "0.3",
+     "hi": "28.8",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.7331",
+     "events_arm1": 3,
+     "events_arm0": 1,
+     "events_total": 4,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Dialysis or creatinine doubling (Table 5)",
+     "hr": "0.5",
+     "lo": "0.1",
+     "hi": "2.72",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.5448",
+     "events_arm1": 2,
+     "events_arm0": 4,
+     "events_total": 6,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "Creatinine doubling (Table 5)",
+     "hr": "0.7",
+     "lo": "0.1",
+     "hi": "3.9",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.8976",
+     "events_arm1": 2,
+     "events_arm0": 3,
+     "events_total": 5,
+     "n_arm1": 510,
+     "n_arm0": 511
+    },
+    {
+     "label": "All-cause mortality (Table 5)",
+     "hr": "0.7",
+     "lo": "0.1",
+     "hi": "4.0",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Table 5",
+     "p_value": "0.8865",
+     "events_arm1": 2,
+     "events_arm0": 3,
+     "events_total": 5,
+     "n_arm1": 510,
+     "n_arm0": 511
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Valsartan",
+     "role": "arm1",
+     "n_randomized": 510,
+     "events": 21,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48
+      ],
+      "at_risk": [
+       510,
+       452,
+       432,
+       386,
+       328
+      ]
+     },
+     "person_time": "1742",
+     "time_units_per_year": 12
+    },
+    {
+     "arm": "Amlodipine",
+     "role": "arm0",
+     "n_randomized": 511,
+     "events": 21,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48
+      ],
+      "at_risk": [
+       511,
+       460,
+       444,
+       397,
+       338
+      ]
+     },
+     "person_time": "1648",
+     "time_units_per_year": 12
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Primary valsartan",
+    "num": 21,
+    "den": 510,
+    "pct": "4.1",
+    "source": "Table 5"
+   },
+   {
+    "label": "Primary amlodipine",
+    "num": 21,
+    "den": 511,
+    "pct": "4.1",
+    "source": "Table 5"
+   },
+   {
+    "label": "Sudden death valsartan",
+    "num": 0,
+    "den": 510,
+    "pct": "0.0",
+    "source": "Table 5"
+   },
+   {
+    "label": "Sudden death amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 5"
+   },
+   {
+    "label": "Stroke valsartan",
+    "num": 10,
+    "den": 510,
+    "pct": "2.0",
+    "source": "Table 5"
+   },
+   {
+    "label": "Stroke amlodipine",
+    "num": 10,
+    "den": 511,
+    "pct": "2.0",
+    "source": "Table 5"
+   },
+   {
+    "label": "AMI valsartan",
+    "num": 2,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "AMI amlodipine",
+    "num": 1,
+    "den": 511,
+    "pct": "0.2",
+    "source": "Table 5"
+   },
+   {
+    "label": "Angina valsartan",
+    "num": 2,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Angina amlodipine",
+    "num": 2,
+    "den": 511,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Heart failure valsartan",
+    "num": 3,
+    "den": 510,
+    "pct": "0.6",
+    "source": "Table 5"
+   },
+   {
+    "label": "Heart failure amlodipine",
+    "num": 1,
+    "den": 511,
+    "pct": "0.2",
+    "source": "Table 5"
+   },
+   {
+    "label": "Dialysis or creatinine doubling valsartan",
+    "num": 2,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Dialysis or creatinine doubling amlodipine",
+    "num": 4,
+    "den": 511,
+    "pct": "0.8",
+    "source": "Table 5"
+   },
+   {
+    "label": "Transition to dialysis valsartan",
+    "num": 0,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Transition to dialysis amlodipine",
+    "num": 1,
+    "den": 511,
+    "pct": "0.2",
+    "source": "Table 5"
+   },
+   {
+    "label": "Creatinine doubling valsartan",
+    "num": 2,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "Creatinine doubling amlodipine",
+    "num": 3,
+    "den": 511,
+    "pct": "0.6",
+    "source": "Table 5"
+   },
+   {
+    "label": "All-cause mortality valsartan",
+    "num": 2,
+    "den": 510,
+    "pct": "0.4",
+    "source": "Table 5"
+   },
+   {
+    "label": "All-cause mortality amlodipine",
+    "num": 3,
+    "den": 511,
+    "pct": "0.6",
+    "source": "Table 5"
+   },
+   {
+    "label": "AE Dizziness valsartan",
+    "num": 4,
+    "den": 510,
+    "pct": "0.8",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Dizziness amlodipine",
+    "num": 2,
+    "den": 511,
+    "pct": "0.4",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache valsartan",
+    "num": 4,
+    "den": 510,
+    "pct": "0.8",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Drowsiness valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Drowsiness amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hot flash valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hot flash amlodipine",
+    "num": 2,
+    "den": 511,
+    "pct": "0.4",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Palpitations valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Palpitations amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hypotemperature valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hypotemperature amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Sweat valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Sweat amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Edema valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Edema amlodipine",
+    "num": 3,
+    "den": 511,
+    "pct": "0.6",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Abdominal fullness valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Abdominal fullness amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE GI bleeding valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE GI bleeding amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Heart burn valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Heart burn amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Malaise valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Malaise amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash valsartan",
+    "num": 4,
+    "den": 510,
+    "pct": "0.8",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Alopecia valsartan",
+    "num": 1,
+    "den": 510,
+    "pct": "0.2",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Alopecia amlodipine",
+    "num": 0,
+    "den": 511,
+    "pct": "0.0",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE total valsartan",
+    "num": 25,
+    "den": 510,
+    "pct": "4.9",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE total amlodipine",
+    "num": 7,
+    "den": 511,
+    "pct": "1.4",
+    "source": "Table 4"
+   },
+   {
+    "label": "BP target valsartan",
+    "num": 261,
+    "den": 510,
+    "pct": "51",
+    "source": "Results"
+   },
+   {
+    "label": "BP target amlodipine",
+    "num": 280,
+    "den": 511,
+    "pct": "55",
+    "source": "Results"
+   },
+   {
+    "label": "New diabetes valsartan",
+    "num": 8,
+    "den": 473,
+    "pct": "1.7",
+    "source": "Table 6"
+   },
+   {
+    "label": "New diabetes amlodipine",
+    "num": 16,
+    "den": 465,
+    "pct": "3.4",
+    "source": "Table 6"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "AE total (patients) vs listed AE rows, valsartan",
+    "overall": {
+     "n": 25
+    },
+    "rows": [
+     {
+      "sub": "Dizziness",
+      "n": 4
+     },
+     {
+      "sub": "Headache",
+      "n": 4
+     },
+     {
+      "sub": "Drowsiness",
+      "n": 1
+     },
+     {
+      "sub": "Hot flash",
+      "n": 1
+     },
+     {
+      "sub": "Palpitations",
+      "n": 1
+     },
+     {
+      "sub": "Hypotemperature",
+      "n": 1
+     },
+     {
+      "sub": "Sweat",
+      "n": 1
+     },
+     {
+      "sub": "Edema",
+      "n": 1
+     },
+     {
+      "sub": "Abdominal fullness",
+      "n": 1
+     },
+     {
+      "sub": "GI bleeding",
+      "n": 1
+     },
+     {
+      "sub": "Heart burn",
+      "n": 1
+     },
+     {
+      "sub": "Malaise",
+      "n": 1
+     },
+     {
+      "sub": "Rash",
+      "n": 4
+     },
+     {
+      "sub": "Alopecia",
+      "n": 1
+     }
+    ],
+    "exhaustive": false,
+    "source": "Table 4"
+   },
+   {
+    "label": "AE total (patients) vs listed AE rows, amlodipine",
+    "overall": {
+     "n": 7
+    },
+    "rows": [
+     {
+      "sub": "Dizziness",
+      "n": 2
+     },
+     {
+      "sub": "Headache",
+      "n": 0
+     },
+     {
+      "sub": "Drowsiness",
+      "n": 0
+     },
+     {
+      "sub": "Hot flash",
+      "n": 2
+     },
+     {
+      "sub": "Palpitations",
+      "n": 0
+     },
+     {
+      "sub": "Hypotemperature",
+      "n": 0
+     },
+     {
+      "sub": "Sweat",
+      "n": 0
+     },
+     {
+      "sub": "Edema",
+      "n": 3
+     },
+     {
+      "sub": "Abdominal fullness",
+      "n": 0
+     },
+     {
+      "sub": "GI bleeding",
+      "n": 0
+     },
+     {
+      "sub": "Heart burn",
+      "n": 0
+     },
+     {
+      "sub": "Malaise",
+      "n": 0
+     },
+     {
+      "sub": "Rash",
+      "n": 0
+     },
+     {
+      "sub": "Alopecia",
+      "n": 0
+     }
+    ],
+    "exhaustive": false,
+    "source": "Table 4"
+   },
+   {
+    "label": "Renal composite valsartan",
+    "overall": {
+     "n": 2
+    },
+    "rows": [
+     {
+      "sub": "dialysis",
+      "n": 0
+     },
+     {
+      "sub": "creatinine",
+      "n": 2
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "Renal composite amlodipine",
+    "overall": {
+     "n": 4
+    },
+    "rows": [
+     {
+      "sub": "dialysis",
+      "n": 1
+     },
+     {
+      "sub": "creatinine",
+      "n": 3
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "Person-years",
+    "overall": {
+     "n": 3390
+    },
+    "rows": [
+     {
+      "sub": "valsartan",
+      "n": 1742
+     },
+     {
+      "sub": "amlodipine",
+      "n": 1648
+     }
+    ],
+    "source": "Results"
+   },
+   {
+    "label": "Diabetes baseline split, valsartan",
+    "overall": {
+     "n": 510
+    },
+    "rows": [
+     {
+      "sub": "+",
+      "n": 37
+     },
+     {
+      "sub": "-",
+      "n": 473
+     }
+    ]
+   },
+   {
+    "label": "Diabetes baseline split, amlodipine",
+    "overall": {
+     "n": 511
+    },
+    "rows": [
+     {
+      "sub": "+",
+      "n": 46
+     },
+     {
+      "sub": "-",
+      "n": 465
+     }
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "label": "AE Dizziness",
+    "type": "chi2",
+    "table": [
+     [
+      4,
+      506
+     ],
+     [
+      2,
+      509
+     ]
+    ],
+    "p": "0.41",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Headache",
+    "type": "chi2",
+    "table": [
+     [
+      4,
+      506
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.05",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Drowsiness",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hot flash",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      2,
+      509
+     ]
+    ],
+    "p": "0.56",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Palpitations",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.16",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Hypotemperature",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Sweat",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Edema",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      3,
+      508
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Abdominal fullness",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE GI bleeding",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Heart burn",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Malaise",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Rash",
+    "type": "chi2",
+    "table": [
+     [
+      4,
+      506
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.05",
+    "source": "Table 4"
+   },
+   {
+    "label": "AE Alopecia",
+    "type": "chi2",
+    "table": [
+     [
+      1,
+      509
+     ],
+     [
+      0,
+      511
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 4"
+   }
+  ],
+  "rates": [],
+  "ratios": [
+   {
+    "label": "New-onset diabetes OR",
+    "type": "or",
+    "a": 8,
+    "n1": 473,
+    "b": 16,
+    "n0": 465,
+    "est": "0.47",
+    "lo": "0.20",
+    "hi": "1.11",
+    "source": "Table 6"
+   }
+  ],
+  "cross_refs": [
+   {
+    "label": "Monotherapy at end, valsartan (text vs Table 3 36 mo 55.9+13.3)",
+    "values": {
+     "text": "69.2",
+     "table": "69.2"
+    }
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Valsartan",
+   "Amlodipine"
+  ],
+  "n": [
+   510,
+   511
+  ],
+  "variables": [
+   {
+    "name": "Men",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Men",
+      "counts": [
+       290,
+       294
+      ],
+      "pcts": [
+       "56.9",
+       "57.5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "60",
+      "sd": "12"
+     },
+     {
+      "mean": "60",
+      "sd": "11"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "25",
+      "sd": "4"
+     },
+     {
+      "mean": "24",
+      "sd": "3"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Current smoker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Current smoker",
+      "counts": [
+       108,
+       107
+      ],
+      "pcts": [
+       "21.2",
+       "20.9"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "CAD",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "CAD",
+      "counts": [
+       18,
+       17
+      ],
+      "pcts": [
+       "3.5",
+       "3.3"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Heart failure",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Heart failure",
+      "counts": [
+       1,
+       7
+      ],
+      "pcts": [
+       "0.2",
+       "1.4"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Diabetes",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Diabetes",
+      "counts": [
+       37,
+       46
+      ],
+      "pcts": [
+       "7.3",
+       "9.0"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Hyperlipidaemia",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Hyperlipidaemia",
+      "counts": [
+       136,
+       145
+      ],
+      "pcts": [
+       "26.7",
+       "28.4"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "LVH",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "LVH",
+      "counts": [
+       117,
+       119
+      ],
+      "pcts": [
+       "22.9",
+       "23.3"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Prior antihypertensive",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Prior antihypertensive",
+      "counts": [
+       235,
+       233
+      ],
+      "pcts": [
+       "46.1",
+       "45.6"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "SBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "158",
+      "sd": "19"
+     },
+     {
+      "mean": "158",
+      "sd": "18"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "DBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "93",
+      "sd": "13"
+     },
+     {
+      "mean": "94",
+      "sd": "13"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "EF",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "63",
+      "sd": "9"
+     },
+     {
+      "mean": "63",
+      "sd": "9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "HDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "58",
+      "sd": "27"
+     },
+     {
+      "mean": "58",
+      "sd": "16"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "LDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "127",
+      "sd": "34"
+     },
+     {
+      "mean": "124",
+      "sd": "33"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "TG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "139",
+      "sd": "103"
+     },
+     {
+      "mean": "147",
+      "sd": "90"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "FPG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "106",
+      "sd": "24"
+     },
+     {
+      "mean": "107",
+      "sd": "25"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "HbA1c",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "5.4",
+      "sd": "0.9"
+     },
+     {
+      "mean": "5.4",
+      "sd": "1.2"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Creatinine",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "0.76",
+      "sd": "0.18"
+     },
+     {
+      "mean": "0.76",
+      "sd": "0.21"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ACEI",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ACEI",
+      "counts": [
+       29,
+       22
+      ],
+      "pcts": [
+       "6",
+       "4"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "CCB",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "CCB",
+      "counts": [
+       138,
+       135
+      ],
+      "pcts": [
+       "27",
+       "26"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Alpha-blocker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Alpha-blocker",
+      "counts": [
+       4,
+       7
+      ],
+      "pcts": [
+       "1",
+       "1"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Beta-blocker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Beta-blocker",
+      "counts": [
+       16,
+       22
+      ],
+      "pcts": [
+       "3",
+       "4"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Diuretic",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Diuretic",
+      "counts": [
+       12,
+       13
+      ],
+      "pcts": [
+       "2",
+       "3"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "ARB",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ARB",
+      "counts": [
+       47,
+       51
+      ],
+      "pcts": [
+       "9",
+       "10"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Statin",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Statin",
+      "counts": [
+       56,
+       50
+      ],
+      "pcts": [
+       "11",
+       "10"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Fibrate",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Fibrate",
+      "counts": [
+       8,
+       4
+      ],
+      "pcts": [
+       "2",
+       "1"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "OHA",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "OHA",
+      "counts": [
+       16,
+       16
+      ],
+      "pcts": [
+       "3",
+       "3"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "name": "Anticoagulant",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Anticoagulant",
+      "counts": [
+       9,
+       16
+      ],
+      "pcts": [
+       "2",
+       "3"
+      ]
+     }
+    ],
+    "source": "Table 2"
+   }
+  ]
+ }
+}

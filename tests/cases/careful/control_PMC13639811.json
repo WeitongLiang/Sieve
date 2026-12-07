@@ -1,0 +1,1622 @@
+{
+ "paper": {
+  "id": "control_PMC13639811",
+  "citation": "Hauser SL et al. Ten Years of Ocrelizumab in Relapsing MS (OPERA I/II pooled), JAMA Neurol 2026, PMC13639811",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "Disability (OCR-OCR vs IFN-OCR)",
+   "hr_rows": [
+    {
+     "label": "48-wk CDP, 10 y",
+     "hr": "0.76",
+     "lo": "0.61",
+     "hi": "0.95",
+     "level": 95,
+     "p_value": ".02",
+     "ci_method": "unknown",
+     "covariates": true,
+     "stratified": false,
+     "source": "Results / Fig 1A"
+    },
+    {
+     "label": "48-wk CDP, rebaselined OLE",
+     "hr": "1.02",
+     "lo": "0.81",
+     "hi": "1.28",
+     "level": 95,
+     "p_value": ".86",
+     "ci_method": "unknown",
+     "covariates": true,
+     "stratified": false,
+     "source": "Results / eFig 3"
+    },
+    {
+     "label": "48-wk PIRA",
+     "hr": "0.86",
+     "lo": "0.67",
+     "hi": "1.10",
+     "level": 95,
+     "p_value": ".24",
+     "ci_method": "unknown",
+     "covariates": true,
+     "stratified": false,
+     "source": "Results / Fig 1B"
+    },
+    {
+     "label": "EDSS>=4 (baseline <=3)",
+     "hr": "0.66",
+     "lo": "0.43",
+     "hi": "1.03",
+     "level": 95,
+     "p_value": ".06",
+     "ci_method": "unknown",
+     "covariates": true,
+     "stratified": false,
+     "source": "Results / Fig 1C"
+    },
+    {
+     "label": "Walking aid (EDSS>=6)",
+     "hr": "0.57",
+     "lo": "0.40",
+     "hi": "0.82",
+     "level": 95,
+     "p_value": ".002",
+     "ci_method": "unknown",
+     "covariates": true,
+     "stratified": false,
+     "source": "Results / Fig 1D"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Age group <40 / OCR-OCR all",
+    "num": 247,
+    "den": 827,
+    "pct": "29.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group 40-59 / OCR-OCR all",
+    "num": 517,
+    "den": 827,
+    "pct": "62.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group >=60 / OCR-OCR all",
+    "num": 63,
+    "den": 827,
+    "pct": "7.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group <40 / IFN-OCR all",
+    "num": 280,
+    "den": 829,
+    "pct": "33.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group 40-59 / IFN-OCR all",
+    "num": 488,
+    "den": 829,
+    "pct": "58.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group >=60 / IFN-OCR all",
+    "num": 61,
+    "den": 829,
+    "pct": "7.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group <40 / OCR-OCR OLE completers",
+    "num": 90,
+    "den": 438,
+    "pct": "20.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group 40-59 / OCR-OCR OLE completers",
+    "num": 309,
+    "den": 438,
+    "pct": "70.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group >=60 / OCR-OCR OLE completers",
+    "num": 39,
+    "den": 438,
+    "pct": "8.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group <40 / IFN-OCR OLE completers",
+    "num": 85,
+    "den": 415,
+    "pct": "20.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group 40-59 / IFN-OCR OLE completers",
+    "num": 282,
+    "den": 415,
+    "pct": "68.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group >=60 / IFN-OCR OLE completers",
+    "num": 48,
+    "den": 415,
+    "pct": "11.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female / OCR-OCR all",
+    "num": 541,
+    "den": 827,
+    "pct": "65.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male / OCR-OCR all",
+    "num": 286,
+    "den": 827,
+    "pct": "34.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female / IFN-OCR all",
+    "num": 552,
+    "den": 829,
+    "pct": "66.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male / IFN-OCR all",
+    "num": 277,
+    "den": 829,
+    "pct": "33.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female / OCR-OCR OLE completers",
+    "num": 273,
+    "den": 438,
+    "pct": "62.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male / OCR-OCR OLE completers",
+    "num": 165,
+    "den": 438,
+    "pct": "36.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Female / IFN-OCR OLE completers",
+    "num": 258,
+    "den": 415,
+    "pct": "62.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex Male / IFN-OCR OLE completers",
+    "num": 157,
+    "den": 415,
+    "pct": "37.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT Yes / OCR-OCR all",
+    "num": 224,
+    "den": 827,
+    "pct": "27.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT No / OCR-OCR all",
+    "num": 603,
+    "den": 827,
+    "pct": "72.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT Yes / IFN-OCR all",
+    "num": 224,
+    "den": 829,
+    "pct": "27.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT No / IFN-OCR all",
+    "num": 605,
+    "den": 829,
+    "pct": "73.0",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT Yes / OCR-OCR OLE completers",
+    "num": 123,
+    "den": 438,
+    "pct": "28.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT No / OCR-OCR OLE completers",
+    "num": 315,
+    "den": 438,
+    "pct": "71.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT Yes / IFN-OCR OLE completers",
+    "num": 101,
+    "den": 415,
+    "pct": "24.3",
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT No / IFN-OCR OLE completers",
+    "num": 314,
+    "den": 415,
+    "pct": "75.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline <3.0 / OCR-OCR all",
+    "num": 427,
+    "den": 827,
+    "pct": "51.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline 3.0-5.5 / OCR-OCR all",
+    "num": 395,
+    "den": 827,
+    "pct": "47.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline >=6.0 / OCR-OCR all",
+    "num": 5,
+    "den": 827,
+    "pct": "0.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline <3.0 / IFN-OCR all",
+    "num": 440,
+    "den": 829,
+    "pct": "53.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline 3.0-5.5 / IFN-OCR all",
+    "num": 383,
+    "den": 829,
+    "pct": "46.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline >=6.0 / IFN-OCR all",
+    "num": 5,
+    "den": 829,
+    "pct": "0.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline <3.0 / OCR-OCR OLE completers",
+    "num": 248,
+    "den": 438,
+    "pct": "56.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline 3.0-5.5 / OCR-OCR OLE completers",
+    "num": 189,
+    "den": 438,
+    "pct": "43.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline >=6.0 / OCR-OCR OLE completers",
+    "num": 1,
+    "den": 438,
+    "pct": "0.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline <3.0 / IFN-OCR OLE completers",
+    "num": 225,
+    "den": 415,
+    "pct": "54.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline 3.0-5.5 / IFN-OCR OLE completers",
+    "num": 189,
+    "den": 415,
+    "pct": "45.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline >=6.0 / IFN-OCR OLE completers",
+    "num": 1,
+    "den": 415,
+    "pct": "0.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up None / OCR-OCR all",
+    "num": 343,
+    "den": 825,
+    "pct": "41.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up 1 / OCR-OCR all",
+    "num": 241,
+    "den": 825,
+    "pct": "29.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up >=2 / OCR-OCR all",
+    "num": 241,
+    "den": 825,
+    "pct": "29.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up None / IFN-OCR all",
+    "num": 148,
+    "den": 623,
+    "pct": "23.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up 1 / IFN-OCR all",
+    "num": 217,
+    "den": 623,
+    "pct": "34.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up >=2 / IFN-OCR all",
+    "num": 258,
+    "den": 623,
+    "pct": "41.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up None / OCR-OCR OLE completers",
+    "num": 183,
+    "den": 438,
+    "pct": "41.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up 1 / OCR-OCR OLE completers",
+    "num": 122,
+    "den": 438,
+    "pct": "27.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up >=2 / OCR-OCR OLE completers",
+    "num": 133,
+    "den": 438,
+    "pct": "30.4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up None / IFN-OCR OLE completers",
+    "num": 102,
+    "den": 415,
+    "pct": "24.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up 1 / IFN-OCR OLE completers",
+    "num": 139,
+    "den": 415,
+    "pct": "33.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up >=2 / IFN-OCR OLE completers",
+    "num": 174,
+    "den": 415,
+    "pct": "41.9",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 1 / OCR-OCR all",
+    "num": 553,
+    "den": 794,
+    "pct": "69.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 2 / OCR-OCR all",
+    "num": 197,
+    "den": 794,
+    "pct": "24.8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline >=3 / OCR-OCR all",
+    "num": 44,
+    "den": 794,
+    "pct": "5.5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 1 / IFN-OCR all",
+    "num": 558,
+    "den": 801,
+    "pct": "69.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 2 / IFN-OCR all",
+    "num": 197,
+    "den": 801,
+    "pct": "24.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline >=3 / IFN-OCR all",
+    "num": 46,
+    "den": 801,
+    "pct": "5.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 1 / OCR-OCR OLE completers",
+    "num": 295,
+    "den": 426,
+    "pct": "69.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 2 / OCR-OCR OLE completers",
+    "num": 105,
+    "den": 426,
+    "pct": "24.6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline >=3 / OCR-OCR OLE completers",
+    "num": 26,
+    "den": 426,
+    "pct": "6.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 1 / IFN-OCR OLE completers",
+    "num": 281,
+    "den": 403,
+    "pct": "69.7",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline 2 / IFN-OCR OLE completers",
+    "num": 97,
+    "den": 403,
+    "pct": "24.1",
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline >=3 / IFN-OCR OLE completers",
+    "num": 25,
+    "den": 403,
+    "pct": "6.2",
+    "source": "Table 1"
+   },
+   {
+    "label": "48-wk CDP event-free OCR-OCR",
+    "num": 680,
+    "den": 827,
+    "pct": "82.2",
+    "source": "Results p.4 / Fig 1A"
+   },
+   {
+    "label": "PIRA-free OCR-OCR",
+    "num": 712,
+    "den": 827,
+    "pct": "86.1",
+    "source": "Results"
+   },
+   {
+    "label": "EDSS<4 maintained OCR-OCR (baseline EDSS<=3)",
+    "num": 502,
+    "den": 538,
+    "pct": "93.3",
+    "source": "Results"
+   },
+   {
+    "label": "No walking aid OCR-OCR (baseline EDSS<6)",
+    "num": 774,
+    "den": 822,
+    "pct": "94.2",
+    "source": "Results"
+   },
+   {
+    "label": "Entered OLE",
+    "num": 1325,
+    "den": 1656,
+    "pct": "80.0",
+    "source": "Results"
+   },
+   {
+    "label": "Entered OLE OCR-OCR",
+    "num": 702,
+    "den": 827,
+    "pct": "84.9",
+    "source": "Results"
+   },
+   {
+    "label": "Entered OLE IFN-OCR",
+    "num": 623,
+    "den": 829,
+    "pct": "75.2",
+    "source": "Results"
+   },
+   {
+    "label": "Completed study",
+    "num": 853,
+    "den": 1656,
+    "pct": "51.5",
+    "source": "Results"
+   },
+   {
+    "label": "TN OCR-OCR NEDA-3",
+    "num": 367,
+    "den": 603,
+    "pct": "60.9",
+    "source": "Results"
+   },
+   {
+    "label": "TN OCR-OCR PIRA-free",
+    "num": 525,
+    "den": 603,
+    "pct": "87.1",
+    "source": "Results"
+   },
+   {
+    "label": "RDTN NEDA-3",
+    "num": 234,
+    "den": 375,
+    "pct": "62.4",
+    "source": "Results"
+   },
+   {
+    "label": "RDTN PIRA-free",
+    "num": 322,
+    "den": 375,
+    "pct": "85.9",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Age group / OCR-OCR all",
+    "overall": {
+     "n": 827
+    },
+    "rows": [
+     {
+      "sub": "<40",
+      "n": 247
+     },
+     {
+      "sub": "40-59",
+      "n": 517
+     },
+     {
+      "sub": ">=60",
+      "n": 63
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group / IFN-OCR all",
+    "overall": {
+     "n": 829
+    },
+    "rows": [
+     {
+      "sub": "<40",
+      "n": 280
+     },
+     {
+      "sub": "40-59",
+      "n": 488
+     },
+     {
+      "sub": ">=60",
+      "n": 61
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group / OCR-OCR OLE completers",
+    "overall": {
+     "n": 438
+    },
+    "rows": [
+     {
+      "sub": "<40",
+      "n": 90
+     },
+     {
+      "sub": "40-59",
+      "n": 309
+     },
+     {
+      "sub": ">=60",
+      "n": 39
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Age group / IFN-OCR OLE completers",
+    "overall": {
+     "n": 415
+    },
+    "rows": [
+     {
+      "sub": "<40",
+      "n": 85
+     },
+     {
+      "sub": "40-59",
+      "n": 282
+     },
+     {
+      "sub": ">=60",
+      "n": 48
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex / OCR-OCR all",
+    "overall": {
+     "n": 827
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "n": 541
+     },
+     {
+      "sub": "Male",
+      "n": 286
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex / IFN-OCR all",
+    "overall": {
+     "n": 829
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "n": 552
+     },
+     {
+      "sub": "Male",
+      "n": 277
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex / OCR-OCR OLE completers",
+    "overall": {
+     "n": 438
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "n": 273
+     },
+     {
+      "sub": "Male",
+      "n": 165
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Sex / IFN-OCR OLE completers",
+    "overall": {
+     "n": 415
+    },
+    "rows": [
+     {
+      "sub": "Female",
+      "n": 258
+     },
+     {
+      "sub": "Male",
+      "n": 157
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT / OCR-OCR all",
+    "overall": {
+     "n": 827
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "n": 224
+     },
+     {
+      "sub": "No",
+      "n": 603
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT / IFN-OCR all",
+    "overall": {
+     "n": 829
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "n": 224
+     },
+     {
+      "sub": "No",
+      "n": 605
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT / OCR-OCR OLE completers",
+    "overall": {
+     "n": 438
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "n": 123
+     },
+     {
+      "sub": "No",
+      "n": 315
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Previous DMT / IFN-OCR OLE completers",
+    "overall": {
+     "n": 415
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "n": 101
+     },
+     {
+      "sub": "No",
+      "n": 314
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline / OCR-OCR all",
+    "overall": {
+     "n": 827
+    },
+    "rows": [
+     {
+      "sub": "<3.0",
+      "n": 427
+     },
+     {
+      "sub": "3.0-5.5",
+      "n": 395
+     },
+     {
+      "sub": ">=6.0",
+      "n": 5
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline / IFN-OCR all",
+    "overall": {
+     "n": 829
+    },
+    "rows": [
+     {
+      "sub": "<3.0",
+      "n": 440
+     },
+     {
+      "sub": "3.0-5.5",
+      "n": 383
+     },
+     {
+      "sub": ">=6.0",
+      "n": 5
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline / OCR-OCR OLE completers",
+    "overall": {
+     "n": 438
+    },
+    "rows": [
+     {
+      "sub": "<3.0",
+      "n": 248
+     },
+     {
+      "sub": "3.0-5.5",
+      "n": 189
+     },
+     {
+      "sub": ">=6.0",
+      "n": 1
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "EDSS at baseline / IFN-OCR OLE completers",
+    "overall": {
+     "n": 415
+    },
+    "rows": [
+     {
+      "sub": "<3.0",
+      "n": 225
+     },
+     {
+      "sub": "3.0-5.5",
+      "n": 189
+     },
+     {
+      "sub": ">=6.0",
+      "n": 1
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up / OCR-OCR all",
+    "overall": {
+     "n": 825
+    },
+    "rows": [
+     {
+      "sub": "None",
+      "n": 343
+     },
+     {
+      "sub": "1",
+      "n": 241
+     },
+     {
+      "sub": ">=2",
+      "n": 241
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up / IFN-OCR all",
+    "overall": {
+     "n": 623
+    },
+    "rows": [
+     {
+      "sub": "None",
+      "n": 148
+     },
+     {
+      "sub": "1",
+      "n": 217
+     },
+     {
+      "sub": ">=2",
+      "n": 258
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up / OCR-OCR OLE completers",
+    "overall": {
+     "n": 438
+    },
+    "rows": [
+     {
+      "sub": "None",
+      "n": 183
+     },
+     {
+      "sub": "1",
+      "n": 122
+     },
+     {
+      "sub": ">=2",
+      "n": 133
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Comorbidities at last follow-up / IFN-OCR OLE completers",
+    "overall": {
+     "n": 415
+    },
+    "rows": [
+     {
+      "sub": "None",
+      "n": 102
+     },
+     {
+      "sub": "1",
+      "n": 139
+     },
+     {
+      "sub": ">=2",
+      "n": 174
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline / OCR-OCR all",
+    "overall": {
+     "n": 794
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 553
+     },
+     {
+      "sub": "2",
+      "n": 197
+     },
+     {
+      "sub": ">=3",
+      "n": 44
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline / IFN-OCR all",
+    "overall": {
+     "n": 801
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 558
+     },
+     {
+      "sub": "2",
+      "n": 197
+     },
+     {
+      "sub": ">=3",
+      "n": 46
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline / OCR-OCR OLE completers",
+    "overall": {
+     "n": 426
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 295
+     },
+     {
+      "sub": "2",
+      "n": 105
+     },
+     {
+      "sub": ">=3",
+      "n": 26
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Relapses in year before baseline / IFN-OCR OLE completers",
+    "overall": {
+     "n": 403
+    },
+    "rows": [
+     {
+      "sub": "1",
+      "n": 281
+     },
+     {
+      "sub": "2",
+      "n": 97
+     },
+     {
+      "sub": ">=3",
+      "n": 25
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Randomised",
+    "overall": {
+     "n": 1656
+    },
+    "rows": [
+     {
+      "sub": "OCR",
+      "n": 827
+     },
+     {
+      "sub": "IFN",
+      "n": 829
+     }
+    ],
+    "source": "Results"
+   },
+   {
+    "label": "Entered OLE",
+    "overall": {
+     "n": 1325
+    },
+    "rows": [
+     {
+      "sub": "OCR-OCR",
+      "n": 702
+     },
+     {
+      "sub": "IFN-OCR",
+      "n": 623
+     }
+    ],
+    "source": "Results"
+   },
+   {
+    "label": "OCR-exposed",
+    "overall": {
+     "n": 1448
+    },
+    "rows": [
+     {
+      "sub": "OCR-OCR",
+      "n": 825
+     },
+     {
+      "sub": "IFN-OCR",
+      "n": 623
+     }
+    ],
+    "source": "Safety text"
+   }
+  ],
+  "cross_refs": [
+   {
+    "label": "Patients exposed to OCR (DBP + OLE)",
+    "values": {
+     "Safety text": 1448,
+     "Table 2 header": 1488
+    }
+   },
+   {
+    "label": "Malignancy excl. NMSC, crude rate CI per 100 PY",
+    "values": {
+     "Text": "0.29 (0.20-0.41)",
+     "Table 2": "0.29 (0.33-0.59)"
+    }
+   }
+  ]
+ },
+ "count_outcomes": [
+  {
+   "name": "T1 Gd-enhancing lesions at baseline",
+   "source": "Table 1",
+   "count_type": "event_count",
+   "arms": [
+    {
+     "arm": "OCR-OCR all",
+     "n": 827,
+     "mean": "1.8",
+     "sd": "4.6"
+    },
+    {
+     "arm": "IFN-OCR all",
+     "n": 829,
+     "mean": "1.9",
+     "sd": "5.0"
+    },
+    {
+     "arm": "OCR-OCR OLE completers",
+     "n": 438,
+     "mean": "1.8",
+     "sd": "4.2"
+    },
+    {
+     "arm": "IFN-OCR OLE completers",
+     "n": 415,
+     "mean": "1.7",
+     "sd": "4.9"
+    }
+   ]
+  },
+  {
+   "name": "T2 lesions at baseline",
+   "source": "Table 1",
+   "count_type": "event_count",
+   "arms": [
+    {
+     "arm": "OCR-OCR all",
+     "n": 827,
+     "mean": "50.1",
+     "sd": "38.8"
+    },
+    {
+     "arm": "IFN-OCR all",
+     "n": 829,
+     "mean": "51.0",
+     "sd": "37.8"
+    },
+    {
+     "arm": "OCR-OCR OLE completers",
+     "n": 438,
+     "mean": "53.2",
+     "sd": "41.4"
+    },
+    {
+     "arm": "IFN-OCR OLE completers",
+     "n": 415,
+     "mean": "50.7",
+     "sd": "36.1"
+    }
+   ]
+  },
+  {
+   "kind": "rate_table",
+   "name": "Table 2 AE rates",
+   "per": 100,
+   "level": 95,
+   "rows": [
+    {
+     "label": "Any AE",
+     "group": "IFN DBP",
+     "rate": "296",
+     "lo": "287",
+     "hi": "305",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Any AE",
+     "group": "OCR DBP",
+     "rate": "290",
+     "lo": "281",
+     "hi": "299",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Any AE",
+     "group": "OCR DBP+OLE",
+     "rate": "194",
+     "lo": "191",
+     "hi": "196",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "AEs leading to discontinuation",
+     "group": "IFN DBP",
+     "rate": "3.93",
+     "lo": "2.96",
+     "hi": "5.12",
+     "source": "Table 2"
+    },
+    {
+     "label": "AEs leading to discontinuation",
+     "group": "OCR DBP",
+     "rate": "2.35",
+     "lo": "1.63",
+     "hi": "3.28",
+     "source": "Table 2"
+    },
+    {
+     "label": "AEs leading to discontinuation",
+     "group": "OCR DBP+OLE",
+     "rate": "1.26",
+     "lo": "1.06",
+     "hi": "1.49",
+     "source": "Table 2"
+    },
+    {
+     "label": "Serious AEs",
+     "group": "IFN DBP",
+     "rate": "6.29",
+     "lo": "5.05",
+     "hi": "7.75",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Serious AEs",
+     "group": "OCR DBP",
+     "rate": "5.39",
+     "lo": "4.26",
+     "hi": "6.72",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Serious AEs",
+     "group": "OCR DBP+OLE",
+     "rate": "6.29",
+     "lo": "5.82",
+     "hi": "6.78",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Infections and infestations",
+     "group": "IFN DBP",
+     "rate": "67.8",
+     "lo": "63.5",
+     "hi": "72.2",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Infections and infestations",
+     "group": "OCR DBP",
+     "rate": "84.5",
+     "lo": "79.9",
+     "hi": "89.4",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Infections and infestations",
+     "group": "OCR DBP+OLE",
+     "rate": "66.0",
+     "lo": "64.5",
+     "hi": "67.6",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Urinary tract infections",
+     "group": "IFN DBP",
+     "rate": "9.7",
+     "lo": "8.1",
+     "hi": "11.4",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Urinary tract infections",
+     "group": "OCR DBP",
+     "rate": "11.6",
+     "lo": "9.9",
+     "hi": "13.5",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Urinary tract infections",
+     "group": "OCR DBP+OLE",
+     "rate": "11.0",
+     "lo": "10.4",
+     "hi": "11.6",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Upper respiratory tract infections",
+     "group": "IFN DBP",
+     "rate": "9.4",
+     "lo": "7.8",
+     "hi": "11.1",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Upper respiratory tract infections",
+     "group": "OCR DBP",
+     "rate": "13.3",
+     "lo": "11.5",
+     "hi": "15.3",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Upper respiratory tract infections",
+     "group": "OCR DBP+OLE",
+     "rate": "10.7",
+     "lo": "10.1",
+     "hi": "11.3",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Nasopharyngitis",
+     "group": "IFN DBP",
+     "rate": "8.3",
+     "lo": "6.9",
+     "hi": "9.9",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Nasopharyngitis",
+     "group": "OCR DBP",
+     "rate": "13.0",
+     "lo": "11.2",
+     "hi": "15.0",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Nasopharyngitis",
+     "group": "OCR DBP+OLE",
+     "rate": "8.7",
+     "lo": "8.1",
+     "hi": "9.2",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Bronchitis",
+     "group": "IFN DBP",
+     "rate": "2.2",
+     "lo": "1.5",
+     "hi": "3.1",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Bronchitis",
+     "group": "OCR DBP",
+     "rate": "3.5",
+     "lo": "2.6",
+     "hi": "4.6",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Bronchitis",
+     "group": "OCR DBP+OLE",
+     "rate": "3.1",
+     "lo": "2.7",
+     "hi": "3.4",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Influenza",
+     "group": "IFN DBP",
+     "rate": "3.3",
+     "lo": "2.4",
+     "hi": "4.4",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Influenza",
+     "group": "OCR DBP",
+     "rate": "3.1",
+     "lo": "2.3",
+     "hi": "4.2",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Influenza",
+     "group": "OCR DBP+OLE",
+     "rate": "2.1",
+     "lo": "1.9",
+     "hi": "2.4",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Serious infections",
+     "group": "IFN DBP",
+     "rate": "1.79",
+     "lo": "1.16",
+     "hi": "2.64",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Serious infections",
+     "group": "OCR DBP",
+     "rate": "0.83",
+     "lo": "0.43",
+     "hi": "1.45",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Serious infections",
+     "group": "OCR DBP+OLE",
+     "rate": "1.76",
+     "lo": "1.52",
+     "hi": "2.03",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Serious pneumonia",
+     "group": "IFN DBP",
+     "rate": "0.14",
+     "lo": "0.02",
+     "hi": "0.52",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Serious pneumonia",
+     "group": "OCR DBP",
+     "rate": "0.07",
+     "lo": "0.002",
+     "hi": "0.39",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Serious pneumonia",
+     "group": "OCR DBP+OLE",
+     "rate": "0.43",
+     "lo": "0.31",
+     "hi": "0.57",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Serious urinary tract infections",
+     "group": "IFN DBP",
+     "rate": "0.14",
+     "lo": "0.02",
+     "hi": "0.52",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Serious urinary tract infections",
+     "group": "OCR DBP+OLE",
+     "rate": "0.13",
+     "lo": "0.07",
+     "hi": "0.22",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Infusion-related reactions",
+     "group": "IFN DBP",
+     "rate": "7.9",
+     "lo": "6.5",
+     "hi": "9.5",
+     "source": "Table 2",
+     "pt_group": "IFN DBP"
+    },
+    {
+     "label": "Infusion-related reactions",
+     "group": "OCR DBP",
+     "rate": "34.9",
+     "lo": "31.9",
+     "hi": "38.1",
+     "source": "Table 2",
+     "pt_group": "OCR DBP"
+    },
+    {
+     "label": "Infusion-related reactions",
+     "group": "OCR DBP+OLE",
+     "rate": "11.2",
+     "lo": "10.5",
+     "hi": "11.8",
+     "source": "Table 2",
+     "pt_group": "OCR DBP+OLE"
+    },
+    {
+     "label": "Malignancies (first)",
+     "group": "IFN DBP",
+     "rate": "0.14",
+     "lo": "0.02",
+     "hi": "0.52",
+     "source": "Table 2"
+    },
+    {
+     "label": "Malignancies (first)",
+     "group": "OCR DBP",
+     "rate": "0.28",
+     "lo": "0.08",
+     "hi": "0.71",
+     "source": "Table 2"
+    },
+    {
+     "label": "Malignancies (first)",
+     "group": "OCR DBP+OLE",
+     "rate": "0.44",
+     "lo": "0.33",
+     "hi": "0.59",
+     "source": "Table 2"
+    },
+    {
+     "label": "Malignancies excl. NMSC",
+     "group": "OCR DBP+OLE",
+     "rate": "0.29",
+     "lo": "0.33",
+     "hi": "0.59",
+     "source": "Table 2"
+    },
+    {
+     "label": "Fatalities",
+     "group": "IFN DBP",
+     "rate": "0.14",
+     "lo": "0.02",
+     "hi": "0.52",
+     "source": "Table 2"
+    },
+    {
+     "label": "Fatalities",
+     "group": "OCR DBP",
+     "rate": "0.07",
+     "lo": "0",
+     "hi": "0.38",
+     "source": "Table 2"
+    },
+    {
+     "label": "Fatalities",
+     "group": "OCR DBP+OLE",
+     "rate": "0.08",
+     "lo": "0.04",
+     "hi": "0.16",
+     "source": "Table 2"
+    }
+   ],
+   "person_time_by_group": {
+    "OCR DBP+OLE": "10813.5"
+   },
+   "source": "Table 2"
+  }
+ ]
+}

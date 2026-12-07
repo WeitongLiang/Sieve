@@ -1,0 +1,473 @@
+{
+ "paper": {
+  "id": "retracted_sato_aim2005_ad",
+  "citation": "Sato Y et al. Risedronate + ergocalciferol, hip fracture in women with Alzheimer disease. Arch Intern Med 2005;165:1737 (retracted 2016)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Hip fracture",
+   "arms": [
+    {
+     "arm": "Control",
+     "n_randomized": 250,
+     "events": 19,
+     "max_followup": 18,
+     "median": {
+      "value": "NR"
+     },
+     "source": "Fig 2"
+    },
+    {
+     "arm": "Risedronate",
+     "n_randomized": 250,
+     "events": 5,
+     "max_followup": 18,
+     "median": {
+      "value": "NR"
+     },
+     "source": "Fig 2"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "ratios": [
+   {
+    "label": "Hip fracture RR",
+    "type": "rr",
+    "a": 5,
+    "n1": 250,
+    "b": 19,
+    "n0": 250,
+    "est": "0.26",
+    "lo": "0.10",
+    "hi": "0.69",
+    "source": "Results"
+   },
+   {
+    "label": "Nonvertebral fracture RR (with text count 27)",
+    "type": "rr",
+    "a": 8,
+    "n1": 250,
+    "b": 27,
+    "n0": 250,
+    "est": "0.28",
+    "lo": "0.13",
+    "hi": "0.59",
+    "source": "Results p1740"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Control nonvertebral fractures by site",
+    "overall": {
+     "n": 27
+    },
+    "rows": [
+     {
+      "sub": "hip",
+      "n": 19
+     },
+     {
+      "sub": "distal forearm",
+      "n": 3
+     },
+     {
+      "sub": "proximal femur",
+      "n": 2
+     },
+     {
+      "sub": "humerus",
+      "n": 1
+     },
+     {
+      "sub": "ribs",
+      "n": 1
+     },
+     {
+      "sub": "pelvis",
+      "n": 1
+     }
+    ],
+    "source": "Results p1740"
+   },
+   {
+    "label": "Risedronate nonvertebral fractures by site",
+    "overall": {
+     "n": 8
+    },
+    "rows": [
+     {
+      "sub": "hip",
+      "n": 5
+     },
+     {
+      "sub": "forearm",
+      "n": 1
+     },
+     {
+      "sub": "humerus",
+      "n": 1
+     },
+     {
+      "sub": "ankle",
+      "n": 1
+     }
+    ],
+    "source": "Results p1740"
+   },
+   {
+    "label": "Risedronate arm",
+    "overall": {
+     "n": 250
+    },
+    "rows": [
+     {
+      "sub": "completed",
+      "n": 231
+     },
+     {
+      "sub": "dropped",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "label": "Control arm",
+    "overall": {
+     "n": 250
+    },
+    "rows": [
+     {
+      "sub": "completed",
+      "n": 230
+     },
+     {
+      "sub": "dropped",
+      "n": 20
+     }
+    ]
+   }
+  ],
+  "cross_refs": [
+   {
+    "label": "Control patients with nonvertebral fractures",
+    "values": {
+     "Abstract": 29,
+     "Results p1740 (by site)": 27,
+     "Results p1740 (next paragraph)": 29
+    }
+   },
+   {
+    "label": "Control hip fractures",
+    "values": {
+     "Abstract": 24,
+     "Results + Fig 2": 19
+    }
+   }
+  ],
+  "counts": [
+   {
+    "label": "Fallers at 18 mo, risedronate",
+    "num": 27,
+    "den": 231,
+    "pct": "12"
+   },
+   {
+    "label": "Fallers at 18 mo, control",
+    "num": 24,
+    "den": 230,
+    "pct": "10"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Control",
+   "Risedronate"
+  ],
+  "n": [
+   250,
+   250
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "77.7",
+      "sd": "5.1"
+     },
+     {
+      "mean": "77.7",
+      "sd": "5.3"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Duration of illness",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "4.4",
+      "sd": "2.0"
+     },
+     {
+      "mean": "4.4",
+      "sd": "1.9"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "MMSE",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "16.4",
+      "sd": "4.5"
+     },
+     {
+      "mean": "16.5",
+      "sd": "5.2"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     30
+    ]
+   },
+   {
+    "name": "Years since menopause",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "25.0",
+      "sd": "3.6"
+     },
+     {
+      "mean": "25.0",
+      "sd": "3.7"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Barthel",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "85.8",
+      "sd": "9.0"
+     },
+     {
+      "mean": "85.7",
+      "sd": "8.6"
+     }
+    ],
+    "source": "Table 1",
+    "bounds": [
+     0,
+     100
+    ]
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "19.6",
+      "sd": "2.3"
+     },
+     {
+      "mean": "19.7",
+      "sd": "2.0"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Calcium intake",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "864",
+      "sd": "167"
+     },
+     {
+      "mean": "862",
+      "sd": "161"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Vitamin D intake",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "80",
+      "sd": "19"
+     },
+     {
+      "mean": "80",
+      "sd": "18"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "BMD",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "1.90",
+      "sd": "0.29"
+     },
+     {
+      "mean": "1.90",
+      "sd": "0.32"
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Ionized calcium",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "2.38",
+      "sd": "0.14"
+     },
+     {
+      "mean": "2.38",
+      "sd": "0.13"
+     }
+    ],
+    "source": "Table 2 baseline"
+   },
+   {
+    "name": "PTH",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "79.1",
+      "sd": "18.5"
+     },
+     {
+      "mean": "79.2",
+      "sd": "17.5"
+     }
+    ],
+    "source": "Table 2 baseline"
+   },
+   {
+    "name": "25-OHD",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "9.1",
+      "sd": "3.5"
+     },
+     {
+      "mean": "9.1",
+      "sd": "3.0"
+     }
+    ],
+    "source": "Table 2 baseline"
+   },
+   {
+    "name": "Bone Gla protein",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "14.5",
+      "sd": "3.2"
+     },
+     {
+      "mean": "14.5",
+      "sd": "4.5"
+     }
+    ],
+    "source": "Table 2 baseline"
+   },
+   {
+    "name": "Deoxypyridinoline",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "13.6",
+      "sd": "2.4"
+     },
+     {
+      "mean": "13.6",
+      "sd": "2.1"
+     }
+    ],
+    "source": "Table 2 baseline"
+   },
+   {
+    "name": "Faller",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Faller",
+      "counts": [
+       90,
+       88
+      ],
+      "pcts": [
+       "36",
+       "35"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Sunlight exposure",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": ">15 min",
+      "counts": [
+       14,
+       13
+      ],
+      "pcts": [
+       "6",
+       "5"
+      ]
+     },
+     {
+      "level": "<=15 min",
+      "counts": [
+       26,
+       24
+      ],
+      "pcts": [
+       "10",
+       "10"
+      ]
+     },
+     {
+      "level": "None",
+      "counts": [
+       210,
+       213
+      ],
+      "pcts": [
+       "84",
+       "85"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

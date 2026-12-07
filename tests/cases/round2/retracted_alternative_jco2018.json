@@ -1,0 +1,640 @@
+{
+ "paper": {
+  "id": "retracted_alternative_jco2018",
+  "citation": "Johnston SRD et al. ALTERNATIVE. JCO 2018;36:741 (retracted 2020)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "PFS LAP+TRAS+AI vs TRAS+AI",
+   "arms": [
+    {
+     "arm": "LAP+TRAS+AI",
+     "role": "arm1",
+     "n_randomized": 120,
+     "events": 62,
+     "risk_table": {
+      "times": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20,
+       22,
+       24,
+       26,
+       28,
+       30,
+       32,
+       34,
+       36,
+       38,
+       40,
+       42,
+       44,
+       46
+      ],
+      "at_risk": [
+       120,
+       109,
+       77,
+       64,
+       59,
+       39,
+       24,
+       19,
+       16,
+       12,
+       10,
+       10,
+       7,
+       7,
+       5,
+       5,
+       2,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "11",
+      "lo": "8.3",
+      "hi": "13.8"
+     }
+    },
+    {
+     "arm": "TRAS+AI",
+     "role": "arm0",
+     "n_randomized": 117,
+     "events": 75,
+     "risk_table": {
+      "times": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20,
+       22,
+       24,
+       26,
+       28,
+       30,
+       32,
+       34,
+       36,
+       38,
+       40,
+       42,
+       44,
+       46
+      ],
+      "at_risk": [
+       117,
+       98,
+       57,
+       39,
+       37,
+       28,
+       19,
+       15,
+       13,
+       12,
+       7,
+       6,
+       3,
+       3,
+       3,
+       3,
+       2,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "5.7",
+      "lo": "5.5",
+      "hi": "8.4"
+     }
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "PFS LAP+TRAS+AI vs TRAS+AI",
+     "hr": "0.62",
+     "lo": "0.45",
+     "hi": "0.88",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2/text",
+     "p_value": "0.0064",
+     "events_arm1": 62,
+     "events_arm0": 75,
+     "events_total": 137,
+     "n_arm1": 120,
+     "n_arm0": 117
+    }
+   ]
+  },
+  {
+   "name": "PFS LAP+AI vs TRAS+AI",
+   "arms": [
+    {
+     "arm": "LAP+AI",
+     "role": "arm1",
+     "n_randomized": 118,
+     "events": 74,
+     "risk_table": {
+      "times": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20,
+       22,
+       24,
+       26,
+       28,
+       30,
+       32,
+       34,
+       36,
+       38,
+       40,
+       42,
+       44,
+       46
+      ],
+      "at_risk": [
+       118,
+       110,
+       70,
+       47,
+       44,
+       34,
+       23,
+       16,
+       15,
+       13,
+       10,
+       8,
+       6,
+       5,
+       3,
+       3,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ]
+     },
+     "median": {
+      "value": "8.3",
+      "lo": "5.8",
+      "hi": "11.2"
+     }
+    },
+    {
+     "arm": "TRAS+AI",
+     "role": "arm0",
+     "n_randomized": 117,
+     "events": 75,
+     "risk_table": {
+      "times": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       16,
+       18,
+       20,
+       22,
+       24,
+       26,
+       28,
+       30,
+       32,
+       34,
+       36,
+       38,
+       40,
+       42,
+       44,
+       46
+      ],
+      "at_risk": [
+       117,
+       98,
+       57,
+       39,
+       37,
+       28,
+       19,
+       15,
+       13,
+       12,
+       7,
+       6,
+       3,
+       3,
+       3,
+       3,
+       2,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "median": {
+      "value": "5.7",
+      "lo": "5.5",
+      "hi": "8.4"
+     }
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "PFS LAP+AI vs TRAS+AI",
+     "hr": "0.71",
+     "lo": "0.51",
+     "hi": "0.98",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2/text",
+     "p_value": "0.0361",
+     "events_arm1": 74,
+     "events_arm0": 75,
+     "events_total": 149,
+     "n_arm1": 118,
+     "n_arm0": 117
+    }
+   ]
+  },
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS LAP+TRAS+AI vs TRAS+AI",
+     "hr": "0.60",
+     "lo": "0.35",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 4",
+     "p_value": "0.070",
+     "events_arm1": 21,
+     "events_arm0": 30,
+     "events_total": 51,
+     "n_arm1": 120,
+     "n_arm0": 117
+    },
+    {
+     "label": "OS LAP+AI vs TRAS+AI",
+     "hr": "0.82",
+     "lo": "0.49",
+     "hi": "1.36",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 4",
+     "p_value": "0.440",
+     "events_arm1": 31,
+     "events_arm0": 30,
+     "events_total": 61,
+     "n_arm1": 118,
+     "n_arm0": 117
+    }
+   ]
+  },
+  {
+   "name": "PFS sensitivity",
+   "hr_rows": [
+    {
+     "label": "PFS sens: new therapy as event",
+     "hr": "0.65",
+     "lo": "0.47",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "PFS sens: non-radiologic PD",
+     "hr": "0.64",
+     "lo": "0.46",
+     "hi": "0.89",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text",
+     "events_arm1": 65,
+     "events_arm0": 77,
+     "events_total": 142
+    },
+    {
+     "label": "PFS Cox adjusted",
+     "hr": "0.56",
+     "lo": "0.394",
+     "hi": "0.794",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "PFS central HER2 FISH/IHC",
+     "hr": "0.62",
+     "lo": "0.39",
+     "hi": "0.99",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "PFS central FISH",
+     "hr": "0.58",
+     "lo": "0.35",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    },
+    {
+     "label": "PFS HER2+/HR+ central",
+     "hr": "0.73",
+     "lo": "0.43",
+     "hi": "1.24",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "text"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "CR LAP+TRAS+AI",
+    "num": 6,
+    "den": 120,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "CR LAP+AI",
+    "num": 8,
+    "den": 118,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "PR LAP+TRAS+AI",
+    "num": 32,
+    "den": 120,
+    "pct": "27",
+    "source": "Table 2"
+   },
+   {
+    "label": "PR TRAS+AI",
+    "num": 15,
+    "den": 117,
+    "pct": "13",
+    "source": "Table 2"
+   },
+   {
+    "label": "PR LAP+AI",
+    "num": 14,
+    "den": 118,
+    "pct": "12",
+    "source": "Table 2"
+   },
+   {
+    "label": "SD LAP+TRAS+AI",
+    "num": 52,
+    "den": 120,
+    "pct": "43",
+    "source": "Table 2"
+   },
+   {
+    "label": "SD TRAS+AI",
+    "num": 53,
+    "den": 117,
+    "pct": "45",
+    "source": "Table 2"
+   },
+   {
+    "label": "SD LAP+AI",
+    "num": 62,
+    "den": 118,
+    "pct": "53",
+    "source": "Table 2"
+   },
+   {
+    "label": "PD LAP+TRAS+AI",
+    "num": 18,
+    "den": 120,
+    "pct": "15",
+    "source": "Table 2"
+   },
+   {
+    "label": "PD TRAS+AI",
+    "num": 36,
+    "den": 117,
+    "pct": "31",
+    "source": "Table 2"
+   },
+   {
+    "label": "PD LAP+AI",
+    "num": 28,
+    "den": 118,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "ORR LAP+TRAS+AI",
+    "num": 38,
+    "den": 120,
+    "pct": "31.7",
+    "source": "Table 2"
+   },
+   {
+    "label": "ORR TRAS+AI",
+    "num": 16,
+    "den": 117,
+    "pct": "13.7",
+    "source": "Table 2"
+   },
+   {
+    "label": "ORR LAP+AI",
+    "num": 22,
+    "den": 118,
+    "pct": "18.6",
+    "source": "Table 2"
+   },
+   {
+    "label": "PFS events LAP+TRAS+AI",
+    "num": 62,
+    "den": 120,
+    "pct": "52",
+    "source": "Fig 2"
+   },
+   {
+    "label": "PFS events TRAS+AI",
+    "num": 75,
+    "den": 117,
+    "pct": "64",
+    "source": "Fig 2"
+   },
+   {
+    "label": "PFS events LAP+AI",
+    "num": 74,
+    "den": 118,
+    "pct": "63",
+    "source": "Fig 2"
+   },
+   {
+    "label": "OS deaths LAP+TRAS+AI",
+    "num": 21,
+    "den": 120,
+    "pct": "18",
+    "source": "Fig 4"
+   },
+   {
+    "label": "OS deaths TRAS+AI",
+    "num": 30,
+    "den": 117,
+    "pct": "26",
+    "source": "Fig 4"
+   },
+   {
+    "label": "OS deaths LAP+AI",
+    "num": 31,
+    "den": 118,
+    "pct": "26",
+    "source": "Fig 4"
+   }
+  ],
+  "prop_cis": [
+   {
+    "label": "ORR LAP+TRAS+AI",
+    "x": 38,
+    "n": 120,
+    "lo": "23.5",
+    "hi": "40.8",
+    "unit": "%"
+   },
+   {
+    "label": "ORR TRAS+AI",
+    "x": 16,
+    "n": 117,
+    "lo": "8.0",
+    "hi": "21.3",
+    "unit": "%"
+   },
+   {
+    "label": "ORR LAP+AI",
+    "x": 22,
+    "n": 118,
+    "lo": "12.1",
+    "hi": "26.9",
+    "unit": "%"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "CR+PR = ORR LAP+TRAS+AI",
+    "overall": {
+     "n": 38
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 6
+     },
+     {
+      "sub": "PR",
+      "n": 32
+     }
+    ]
+   },
+   {
+    "label": "CR+PR = ORR TRAS+AI",
+    "overall": {
+     "n": 16
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 1
+     },
+     {
+      "sub": "PR",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "label": "CR+PR = ORR LAP+AI",
+    "overall": {
+     "n": 22
+    },
+    "rows": [
+     {
+      "sub": "CR",
+      "n": 8
+     },
+     {
+      "sub": "PR",
+      "n": 14
+     }
+    ]
+   }
+  ]
+ }
+}

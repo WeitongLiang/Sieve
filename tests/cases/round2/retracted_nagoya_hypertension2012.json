@@ -1,0 +1,2621 @@
+{
+ "paper": {
+  "id": "retracted_nagoya_hypertension2012",
+  "citation": "Muramatsu T et al. NAGOYA HEART Study. Hypertension 2012;59:580 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Primary composite",
+   "hr_rows": [
+    {
+     "label": "Composite",
+     "hr": "0.97",
+     "lo": "0.66",
+     "hi": "1.40",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.85",
+     "events_arm1": 54,
+     "events_arm0": 56,
+     "events_total": 110,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "AMI",
+     "hr": "2.33",
+     "lo": "0.60",
+     "hi": "9.01",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.22",
+     "events_arm1": 7,
+     "events_arm0": 3,
+     "events_total": 10,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "Stroke",
+     "hr": "0.81",
+     "lo": "0.39",
+     "hi": "1.68",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.57",
+     "events_arm1": 13,
+     "events_arm0": 16,
+     "events_total": 29,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "Ischaemic stroke",
+     "hr": "0.90",
+     "lo": "0.38",
+     "hi": "2.12",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.81",
+     "events_arm1": 10,
+     "events_arm0": 11,
+     "events_total": 21,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "ICH",
+     "hr": "0.50",
+     "lo": "0.09",
+     "hi": "2.74",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.43",
+     "events_arm1": 2,
+     "events_arm0": 4,
+     "events_total": 6,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "SAH",
+     "hr": "1.00",
+     "lo": "0.06",
+     "hi": "16.1",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.997",
+     "events_arm1": 1,
+     "events_arm0": 1,
+     "events_total": 2,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "Coronary revascularisation",
+     "hr": "1.12",
+     "lo": "0.66",
+     "hi": "1.90",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.68",
+     "events_arm1": 29,
+     "events_arm0": 26,
+     "events_total": 55,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "HF admission",
+     "hr": "0.20",
+     "lo": "0.06",
+     "hi": "0.69",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.012",
+     "events_arm1": 3,
+     "events_arm0": 15,
+     "events_total": 18,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "CV death",
+     "hr": "1.00",
+     "lo": "0.25",
+     "hi": "3.99",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.997",
+     "events_arm1": 4,
+     "events_arm0": 4,
+     "events_total": 8,
+     "n_arm1": 575,
+     "n_arm0": 575
+    },
+    {
+     "label": "All-cause death",
+     "hr": "1.37",
+     "lo": "0.72",
+     "hi": "2.61",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Table 3 (crude Cox)",
+     "p_value": "0.34",
+     "events_arm1": 22,
+     "events_arm0": 16,
+     "events_total": 38,
+     "n_arm1": 575,
+     "n_arm0": 575
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Valsartan",
+     "role": "arm1",
+     "n_randomized": 575,
+     "events": 54,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54
+      ],
+      "at_risk": [
+       575,
+       562,
+       549,
+       536,
+       492,
+       443,
+       343,
+       253,
+       206,
+       165
+      ]
+     }
+    },
+    {
+     "arm": "Amlodipine",
+     "role": "arm0",
+     "n_randomized": 575,
+     "events": 56,
+     "risk_table": {
+      "times": [
+       0,
+       6,
+       12,
+       18,
+       24,
+       30,
+       36,
+       42,
+       48,
+       54
+      ],
+      "at_risk": [
+       575,
+       567,
+       555,
+       540,
+       493,
+       445,
+       336,
+       250,
+       197,
+       159
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Beta-blockers after allocation valsartan",
+    "num": 107,
+    "den": 575,
+    "pct": "19",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers after allocation amlodipine",
+    "num": 110,
+    "den": 575,
+    "pct": "19",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 12 valsartan",
+    "num": 138,
+    "den": 549,
+    "pct": "25",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 12 amlodipine",
+    "num": 142,
+    "den": 555,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 24 valsartan",
+    "num": 126,
+    "den": 492,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 24 amlodipine",
+    "num": 134,
+    "den": 493,
+    "pct": "27",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 36 valsartan",
+    "num": 83,
+    "den": 343,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 36 amlodipine",
+    "num": 98,
+    "den": 336,
+    "pct": "29",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 48 valsartan",
+    "num": 48,
+    "den": 206,
+    "pct": "23",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blockers month 48 amlodipine",
+    "num": 57,
+    "den": 197,
+    "pct": "29",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers after allocation valsartan",
+    "num": 13,
+    "den": 575,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers after allocation amlodipine",
+    "num": 14,
+    "den": 575,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 12 valsartan",
+    "num": 36,
+    "den": 549,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 12 amlodipine",
+    "num": 18,
+    "den": 555,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 24 valsartan",
+    "num": 33,
+    "den": 492,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 24 amlodipine",
+    "num": 19,
+    "den": 493,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 36 valsartan",
+    "num": 20,
+    "den": 343,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 36 amlodipine",
+    "num": 13,
+    "den": 336,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 48 valsartan",
+    "num": 10,
+    "den": 206,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blockers month 48 amlodipine",
+    "num": 10,
+    "den": 197,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers after allocation valsartan",
+    "num": 14,
+    "den": 575,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers after allocation amlodipine",
+    "num": 8,
+    "den": 575,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 12 valsartan",
+    "num": 14,
+    "den": 549,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 12 amlodipine",
+    "num": 15,
+    "den": 555,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 24 valsartan",
+    "num": 10,
+    "den": 492,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 24 amlodipine",
+    "num": 14,
+    "den": 493,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 36 valsartan",
+    "num": 10,
+    "den": 343,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 36 amlodipine",
+    "num": 8,
+    "den": 336,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 48 valsartan",
+    "num": 5,
+    "den": 206,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aldosterone blockers month 48 amlodipine",
+    "num": 4,
+    "den": 197,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides after allocation valsartan",
+    "num": 15,
+    "den": 575,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides after allocation amlodipine",
+    "num": 5,
+    "den": 575,
+    "pct": "1",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 12 valsartan",
+    "num": 64,
+    "den": 549,
+    "pct": "12",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 12 amlodipine",
+    "num": 24,
+    "den": 555,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 24 valsartan",
+    "num": 68,
+    "den": 492,
+    "pct": "14",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 24 amlodipine",
+    "num": 29,
+    "den": 493,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 36 valsartan",
+    "num": 57,
+    "den": 343,
+    "pct": "17",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 36 amlodipine",
+    "num": 26,
+    "den": 336,
+    "pct": "8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 48 valsartan",
+    "num": 33,
+    "den": 206,
+    "pct": "16",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazides month 48 amlodipine",
+    "num": 17,
+    "den": 197,
+    "pct": "9",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics after allocation valsartan",
+    "num": 19,
+    "den": 575,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics after allocation amlodipine",
+    "num": 22,
+    "den": 575,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 12 valsartan",
+    "num": 23,
+    "den": 549,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 12 amlodipine",
+    "num": 24,
+    "den": 555,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 24 valsartan",
+    "num": 23,
+    "den": 492,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 24 amlodipine",
+    "num": 25,
+    "den": 493,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 36 valsartan",
+    "num": 12,
+    "den": 343,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 36 amlodipine",
+    "num": 18,
+    "den": 336,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 48 valsartan",
+    "num": 8,
+    "den": 206,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics month 48 amlodipine",
+    "num": 12,
+    "den": 197,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation after allocation valsartan",
+    "num": 14,
+    "den": 575,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation after allocation amlodipine",
+    "num": 15,
+    "den": 575,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 12 valsartan",
+    "num": 77,
+    "den": 549,
+    "pct": "14",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 12 amlodipine",
+    "num": 66,
+    "den": 555,
+    "pct": "12",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 24 valsartan",
+    "num": 65,
+    "den": 492,
+    "pct": "13",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 24 amlodipine",
+    "num": 65,
+    "den": 493,
+    "pct": "13",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 36 valsartan",
+    "num": 62,
+    "den": 343,
+    "pct": "18",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 36 amlodipine",
+    "num": 49,
+    "den": 336,
+    "pct": "15",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 48 valsartan",
+    "num": 40,
+    "den": 206,
+    "pct": "19",
+    "source": "Table 2"
+   },
+   {
+    "label": "Discontinuation month 48 amlodipine",
+    "num": 35,
+    "den": 197,
+    "pct": "18",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy after allocation valsartan",
+    "num": 441,
+    "den": 575,
+    "pct": "77",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy after allocation amlodipine",
+    "num": 442,
+    "den": 575,
+    "pct": "77",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 12 valsartan",
+    "num": 328,
+    "den": 549,
+    "pct": "60",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 12 amlodipine",
+    "num": 347,
+    "den": 555,
+    "pct": "63",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 24 valsartan",
+    "num": 280,
+    "den": 492,
+    "pct": "57",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 24 amlodipine",
+    "num": 286,
+    "den": 493,
+    "pct": "58",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 36 valsartan",
+    "num": 185,
+    "den": 343,
+    "pct": "54",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 36 amlodipine",
+    "num": 180,
+    "den": 336,
+    "pct": "54",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 48 valsartan",
+    "num": 108,
+    "den": 206,
+    "pct": "52",
+    "source": "Table 2"
+   },
+   {
+    "label": "Monotherapy month 48 amlodipine",
+    "num": 113,
+    "den": 197,
+    "pct": "57",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea after allocation valsartan",
+    "num": 141,
+    "den": 575,
+    "pct": "25",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea after allocation amlodipine",
+    "num": 133,
+    "den": 575,
+    "pct": "23",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 12 valsartan",
+    "num": 133,
+    "den": 549,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 12 amlodipine",
+    "num": 126,
+    "den": 555,
+    "pct": "23",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 24 valsartan",
+    "num": 118,
+    "den": 492,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 24 amlodipine",
+    "num": 127,
+    "den": 493,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 36 valsartan",
+    "num": 89,
+    "den": 343,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 36 amlodipine",
+    "num": 82,
+    "den": 336,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 48 valsartan",
+    "num": 43,
+    "den": 206,
+    "pct": "21",
+    "source": "Table 2"
+   },
+   {
+    "label": "Sulfonylurea month 48 amlodipine",
+    "num": 52,
+    "den": 197,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin after allocation valsartan",
+    "num": 40,
+    "den": 575,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin after allocation amlodipine",
+    "num": 37,
+    "den": 575,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 12 valsartan",
+    "num": 30,
+    "den": 549,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 12 amlodipine",
+    "num": 28,
+    "den": 555,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 24 valsartan",
+    "num": 24,
+    "den": 492,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 24 amlodipine",
+    "num": 23,
+    "den": 493,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 36 valsartan",
+    "num": 14,
+    "den": 343,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 36 amlodipine",
+    "num": 14,
+    "den": 336,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 48 valsartan",
+    "num": 7,
+    "den": 206,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin month 48 amlodipine",
+    "num": 10,
+    "den": 197,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic after allocation valsartan",
+    "num": 216,
+    "den": 575,
+    "pct": "38",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic after allocation amlodipine",
+    "num": 211,
+    "den": 575,
+    "pct": "37",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 12 valsartan",
+    "num": 241,
+    "den": 549,
+    "pct": "44",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 12 amlodipine",
+    "num": 252,
+    "den": 555,
+    "pct": "45",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 24 valsartan",
+    "num": 229,
+    "den": 492,
+    "pct": "47",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 24 amlodipine",
+    "num": 252,
+    "den": 493,
+    "pct": "51",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 36 valsartan",
+    "num": 201,
+    "den": 343,
+    "pct": "59",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 36 amlodipine",
+    "num": 208,
+    "den": 336,
+    "pct": "62",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 48 valsartan",
+    "num": 102,
+    "den": 206,
+    "pct": "50",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic month 48 amlodipine",
+    "num": 123,
+    "den": 197,
+    "pct": "62",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin after allocation valsartan",
+    "num": 157,
+    "den": 575,
+    "pct": "27",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin after allocation amlodipine",
+    "num": 162,
+    "den": 575,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 12 valsartan",
+    "num": 149,
+    "den": 549,
+    "pct": "27",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 12 amlodipine",
+    "num": 160,
+    "den": 555,
+    "pct": "29",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 24 valsartan",
+    "num": 136,
+    "den": 492,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 24 amlodipine",
+    "num": 153,
+    "den": 493,
+    "pct": "31",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 36 valsartan",
+    "num": 89,
+    "den": 343,
+    "pct": "26",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 36 amlodipine",
+    "num": 94,
+    "den": 336,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 48 valsartan",
+    "num": 44,
+    "den": 206,
+    "pct": "21",
+    "source": "Table 2"
+   },
+   {
+    "label": "Aspirin month 48 amlodipine",
+    "num": 59,
+    "den": 197,
+    "pct": "30",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins after allocation valsartan",
+    "num": 227,
+    "den": 575,
+    "pct": "40",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins after allocation amlodipine",
+    "num": 217,
+    "den": 575,
+    "pct": "38",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 12 valsartan",
+    "num": 230,
+    "den": 549,
+    "pct": "42",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 12 amlodipine",
+    "num": 231,
+    "den": 555,
+    "pct": "42",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 24 valsartan",
+    "num": 220,
+    "den": 492,
+    "pct": "45",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 24 amlodipine",
+    "num": 225,
+    "den": 493,
+    "pct": "46",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 36 valsartan",
+    "num": 148,
+    "den": 343,
+    "pct": "43",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 36 amlodipine",
+    "num": 159,
+    "den": 336,
+    "pct": "47",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 48 valsartan",
+    "num": 90,
+    "den": 206,
+    "pct": "44",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statins month 48 amlodipine",
+    "num": 91,
+    "den": 197,
+    "pct": "46",
+    "source": "Table 2"
+   },
+   {
+    "label": "Composite valsartan",
+    "num": 54,
+    "den": 575,
+    "pct": "9.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "Composite amlodipine",
+    "num": 56,
+    "den": 575,
+    "pct": "9.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI valsartan",
+    "num": 7,
+    "den": 575,
+    "pct": "1.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI amlodipine",
+    "num": 3,
+    "den": 575,
+    "pct": "0.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke valsartan",
+    "num": 13,
+    "den": 575,
+    "pct": "2.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke amlodipine",
+    "num": 16,
+    "den": 575,
+    "pct": "2.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "Ischaemic stroke valsartan",
+    "num": 10,
+    "den": 575,
+    "pct": "1.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "Ischaemic stroke amlodipine",
+    "num": 11,
+    "den": 575,
+    "pct": "1.9",
+    "source": "Table 3"
+   },
+   {
+    "label": "ICH valsartan",
+    "num": 2,
+    "den": 575,
+    "pct": "0.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "ICH amlodipine",
+    "num": 4,
+    "den": 575,
+    "pct": "0.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "SAH valsartan",
+    "num": 1,
+    "den": 575,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "SAH amlodipine",
+    "num": 1,
+    "den": 575,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Coronary revascularisation valsartan",
+    "num": 29,
+    "den": 575,
+    "pct": "5.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "Coronary revascularisation amlodipine",
+    "num": 26,
+    "den": 575,
+    "pct": "4.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "HF admission valsartan",
+    "num": 3,
+    "den": 575,
+    "pct": "0.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "HF admission amlodipine",
+    "num": 15,
+    "den": 575,
+    "pct": "2.6",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death valsartan",
+    "num": 4,
+    "den": 575,
+    "pct": "0.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death amlodipine",
+    "num": 4,
+    "den": 575,
+    "pct": "0.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death valsartan",
+    "num": 22,
+    "den": 575,
+    "pct": "3.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death amlodipine",
+    "num": 16,
+    "den": 575,
+    "pct": "2.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "Completed follow-up",
+    "num": 1117,
+    "den": 1150,
+    "pct": "97",
+    "source": "Results"
+   },
+   {
+    "label": "Clinical AE patients valsartan",
+    "num": 148,
+    "den": 575,
+    "pct": "26",
+    "source": "Results"
+   },
+   {
+    "label": "Clinical AE patients amlodipine",
+    "num": 162,
+    "den": 575,
+    "pct": "28",
+    "source": "Results"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Stroke subtypes valsartan",
+    "overall": {
+     "n": 13
+    },
+    "rows": [
+     {
+      "sub": "isch",
+      "n": 10
+     },
+     {
+      "sub": "ICH",
+      "n": 2
+     },
+     {
+      "sub": "SAH",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Stroke subtypes amlodipine",
+    "overall": {
+     "n": 16
+    },
+    "rows": [
+     {
+      "sub": "isch",
+      "n": 11
+     },
+     {
+      "sub": "ICH",
+      "n": 4
+     },
+     {
+      "sub": "SAH",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Primary events (text 56 events) = component counts, valsartan",
+    "overall": {
+     "n": 56
+    },
+    "rows": [
+     {
+      "sub": "AMI",
+      "n": 7
+     },
+     {
+      "sub": "Stroke",
+      "n": 13
+     },
+     {
+      "sub": "Coronary revascularisation",
+      "n": 29
+     },
+     {
+      "sub": "HF admission",
+      "n": 3
+     },
+     {
+      "sub": "CV death",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "label": "Primary events (text 64 events) = component counts, amlodipine",
+    "overall": {
+     "n": 64
+    },
+    "rows": [
+     {
+      "sub": "AMI",
+      "n": 3
+     },
+     {
+      "sub": "Stroke",
+      "n": 16
+     },
+     {
+      "sub": "Coronary revascularisation",
+      "n": 26
+     },
+     {
+      "sub": "HF admission",
+      "n": 15
+     },
+     {
+      "sub": "CV death",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "label": "Glucose status valsartan",
+    "overall": {
+     "n": 575
+    },
+    "rows": [
+     {
+      "sub": "T2DM",
+      "n": 470
+     },
+     {
+      "sub": "IGT",
+      "n": 105
+     }
+    ]
+   },
+   {
+    "label": "Glucose status amlodipine",
+    "overall": {
+     "n": 575
+    },
+    "rows": [
+     {
+      "sub": "T2DM",
+      "n": 472
+     },
+     {
+      "sub": "IGT",
+      "n": 103
+     }
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "label": "Table 1 Women",
+    "type": "chi2",
+    "table": [
+     [
+      197,
+      378
+     ],
+     [
+      199,
+      376
+     ]
+    ],
+    "p": "0.90",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Current smoker",
+    "type": "chi2",
+    "table": [
+     [
+      106,
+      469
+     ],
+     [
+      104,
+      471
+     ]
+    ],
+    "p": "0.88",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Dyslipidaemia",
+    "type": "chi2",
+    "table": [
+     [
+      245,
+      330
+     ],
+     [
+      253,
+      322
+     ]
+    ],
+    "p": "0.63",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Previous CVD",
+    "type": "chi2",
+    "table": [
+     [
+      150,
+      425
+     ],
+     [
+      156,
+      419
+     ]
+    ],
+    "p": "0.69",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Previous cerebrovascular",
+    "type": "chi2",
+    "table": [
+     [
+      24,
+      551
+     ],
+     [
+      30,
+      545
+     ]
+    ],
+    "p": "0.40",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Antihypertensive use",
+    "type": "chi2",
+    "table": [
+     [
+      327,
+      248
+     ],
+     [
+      327,
+      248
+     ]
+    ],
+    "p": "1.00",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 ARB",
+    "type": "chi2",
+    "table": [
+     [
+      171,
+      404
+     ],
+     [
+      168,
+      407
+     ]
+    ],
+    "p": "0.85",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 ACEI",
+    "type": "chi2",
+    "table": [
+     [
+      54,
+      521
+     ],
+     [
+      44,
+      531
+     ]
+    ],
+    "p": "0.29",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 CCB",
+    "type": "chi2",
+    "table": [
+     [
+      258,
+      317
+     ],
+     [
+      275,
+      300
+     ]
+    ],
+    "p": "0.32",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Beta-blockers",
+    "type": "chi2",
+    "table": [
+     [
+      125,
+      450
+     ],
+     [
+      147,
+      428
+     ]
+    ],
+    "p": "0.13",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Alpha-blockers",
+    "type": "chi2",
+    "table": [
+     [
+      12,
+      563
+     ],
+     [
+      17,
+      558
+     ]
+    ],
+    "p": "0.35",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Antialdosterone",
+    "type": "chi2",
+    "table": [
+     [
+      15,
+      560
+     ],
+     [
+      10,
+      565
+     ]
+    ],
+    "p": "0.31",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Thiazides",
+    "type": "chi2",
+    "table": [
+     [
+      17,
+      558
+     ],
+     [
+      13,
+      562
+     ]
+    ],
+    "p": "0.46",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Other diuretics",
+    "type": "chi2",
+    "table": [
+     [
+      20,
+      555
+     ],
+     [
+      25,
+      550
+     ]
+    ],
+    "p": "0.45",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 T2DM",
+    "type": "chi2",
+    "table": [
+     [
+      470,
+      105
+     ],
+     [
+      472,
+      103
+     ]
+    ],
+    "p": "0.88",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Sulfonylurea",
+    "type": "chi2",
+    "table": [
+     [
+      141,
+      434
+     ],
+     [
+      134,
+      441
+     ]
+    ],
+    "p": "0.58",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Insulin",
+    "type": "chi2",
+    "table": [
+     [
+      40,
+      535
+     ],
+     [
+      36,
+      539
+     ]
+    ],
+    "p": "0.64",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Other hypoglycaemic",
+    "type": "chi2",
+    "table": [
+     [
+      196,
+      379
+     ],
+     [
+      198,
+      377
+     ]
+    ],
+    "p": "0.80",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Aspirin",
+    "type": "chi2",
+    "table": [
+     [
+      157,
+      418
+     ],
+     [
+      162,
+      413
+     ]
+    ],
+    "p": "0.74",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Statins",
+    "type": "chi2",
+    "table": [
+     [
+      227,
+      348
+     ],
+     [
+      217,
+      358
+     ]
+    ],
+    "p": "0.55",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Age",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "63",
+      "sd": "8",
+      "n": 575
+     },
+     {
+      "mean": "63",
+      "sd": "8",
+      "n": 575
+     }
+    ],
+    "p": "0.62",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 BMI",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "25",
+      "sd": "4",
+      "n": 575
+     },
+     {
+      "mean": "25",
+      "sd": "4",
+      "n": 575
+     }
+    ],
+    "p": "0.21",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 SBP",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "145",
+      "sd": "18",
+      "n": 575
+     },
+     {
+      "mean": "144",
+      "sd": "19",
+      "n": 575
+     }
+    ],
+    "p": "0.44",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 DBP",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "82",
+      "sd": "13",
+      "n": 575
+     },
+     {
+      "mean": "81",
+      "sd": "13",
+      "n": 575
+     }
+    ],
+    "p": "0.71",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Heart rate",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "70",
+      "sd": "11",
+      "n": 575
+     },
+     {
+      "mean": "71",
+      "sd": "12",
+      "n": 575
+     }
+    ],
+    "p": "0.31",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 HbA1c",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "7.0",
+      "sd": "1.4",
+      "n": 575
+     },
+     {
+      "mean": "6.9",
+      "sd": "1.1",
+      "n": 575
+     }
+    ],
+    "p": "0.08",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 FPG",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "8.2",
+      "sd": "3.0",
+      "n": 575
+     },
+     {
+      "mean": "7.9",
+      "sd": "2.6",
+      "n": 575
+     }
+    ],
+    "p": "0.08",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 HDL",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "1.6",
+      "sd": "0.4",
+      "n": 575
+     },
+     {
+      "mean": "1.6",
+      "sd": "0.4",
+      "n": 575
+     }
+    ],
+    "p": "0.49",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 LDL",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "3.6",
+      "sd": "1.0",
+      "n": 575
+     },
+     {
+      "mean": "3.6",
+      "sd": "1.0",
+      "n": 575
+     }
+    ],
+    "p": "0.12",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Uric acid",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "328",
+      "sd": "83",
+      "n": 575
+     },
+     {
+      "mean": "334",
+      "sd": "84",
+      "n": 575
+     }
+    ],
+    "p": "0.28",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 BUN",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "5.6",
+      "sd": "1.5",
+      "n": 575
+     },
+     {
+      "mean": "5.6",
+      "sd": "1.6",
+      "n": 575
+     }
+    ],
+    "p": "0.79",
+    "source": "Table 1"
+   },
+   {
+    "label": "Table 1 Creatinine",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "60",
+      "sd": "18",
+      "n": 575
+     },
+     {
+      "mean": "60",
+      "sd": "17",
+      "n": 575
+     }
+    ],
+    "p": "0.71",
+    "source": "Table 1"
+   }
+  ],
+  "common_pt": [
+   {
+    "label": "Table 3 incidence rates, valsartan",
+    "per": 1000,
+    "source": "Table 3",
+    "nesting": {
+     "Composite": [
+      "AMI",
+      "Stroke",
+      "Coronary revascularisation",
+      "HF admission",
+      "CV death"
+     ],
+     "Stroke": [
+      "Ischaemic stroke",
+      "ICH",
+      "SAH"
+     ]
+    },
+    "rows": [
+     {
+      "label": "Composite",
+      "events": 54,
+      "rate": "27.4"
+     },
+     {
+      "label": "AMI",
+      "events": 7,
+      "rate": "3.6"
+     },
+     {
+      "label": "Stroke",
+      "events": 13,
+      "rate": "6.6"
+     },
+     {
+      "label": "Ischaemic stroke",
+      "events": 10,
+      "rate": "5.1"
+     },
+     {
+      "label": "ICH",
+      "events": 2,
+      "rate": "1.0"
+     },
+     {
+      "label": "SAH",
+      "events": 1,
+      "rate": "0.5"
+     },
+     {
+      "label": "Coronary revascularisation",
+      "events": 29,
+      "rate": "14.7"
+     },
+     {
+      "label": "HF admission",
+      "events": 3,
+      "rate": "1.5"
+     },
+     {
+      "label": "CV death",
+      "events": 4,
+      "rate": "2.0"
+     },
+     {
+      "label": "All-cause death",
+      "events": 22,
+      "rate": "11.2"
+     }
+    ]
+   },
+   {
+    "label": "Table 3 incidence rates, amlodipine",
+    "per": 1000,
+    "source": "Table 3",
+    "nesting": {
+     "Composite": [
+      "AMI",
+      "Stroke",
+      "Coronary revascularisation",
+      "HF admission",
+      "CV death"
+     ],
+     "Stroke": [
+      "Ischaemic stroke",
+      "ICH",
+      "SAH"
+     ]
+    },
+    "rows": [
+     {
+      "label": "Composite",
+      "events": 56,
+      "rate": "28.5"
+     },
+     {
+      "label": "AMI",
+      "events": 3,
+      "rate": "1.5"
+     },
+     {
+      "label": "Stroke",
+      "events": 16,
+      "rate": "8.1"
+     },
+     {
+      "label": "Ischaemic stroke",
+      "events": 11,
+      "rate": "5.6"
+     },
+     {
+      "label": "ICH",
+      "events": 4,
+      "rate": "2.0"
+     },
+     {
+      "label": "SAH",
+      "events": 1,
+      "rate": "0.5"
+     },
+     {
+      "label": "Coronary revascularisation",
+      "events": 26,
+      "rate": "13.2"
+     },
+     {
+      "label": "HF admission",
+      "events": 15,
+      "rate": "7.6"
+     },
+     {
+      "label": "CV death",
+      "events": 4,
+      "rate": "2.0"
+     },
+     {
+      "label": "All-cause death",
+      "events": 16,
+      "rate": "8.1"
+     }
+    ]
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Valsartan",
+   "Amlodipine"
+  ],
+  "n": [
+   575,
+   575
+  ],
+  "variables": [
+   {
+    "name": "Women",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Women",
+      "counts": [
+       197,
+       199
+      ],
+      "pcts": [
+       "34",
+       "34"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Current smoker",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Current smoker",
+      "counts": [
+       106,
+       104
+      ],
+      "pcts": [
+       "18",
+       "18"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Dyslipidaemia",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Dyslipidaemia",
+      "counts": [
+       245,
+       253
+      ],
+      "pcts": [
+       "43",
+       "44"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Previous CVD",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Previous CVD",
+      "counts": [
+       150,
+       156
+      ],
+      "pcts": [
+       "26",
+       "27"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Previous cerebrovascular",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Previous cerebrovascular",
+      "counts": [
+       24,
+       30
+      ],
+      "pcts": [
+       "4",
+       "5"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Antihypertensive use",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Antihypertensive use",
+      "counts": [
+       327,
+       327
+      ],
+      "pcts": [
+       "57",
+       "57"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ARB",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ARB",
+      "counts": [
+       171,
+       168
+      ],
+      "pcts": [
+       "30",
+       "29"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "ACEI",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "ACEI",
+      "counts": [
+       54,
+       44
+      ],
+      "pcts": [
+       "9",
+       "8"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "CCB",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "CCB",
+      "counts": [
+       258,
+       275
+      ],
+      "pcts": [
+       "45",
+       "48"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Beta-blockers",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Beta-blockers",
+      "counts": [
+       125,
+       147
+      ],
+      "pcts": [
+       "22",
+       "26"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Alpha-blockers",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Alpha-blockers",
+      "counts": [
+       12,
+       17
+      ],
+      "pcts": [
+       "2",
+       "3"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Antialdosterone",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Antialdosterone",
+      "counts": [
+       15,
+       10
+      ],
+      "pcts": [
+       "3",
+       "2"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Thiazides",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Thiazides",
+      "counts": [
+       17,
+       13
+      ],
+      "pcts": [
+       "3",
+       "2"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Other diuretics",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Other diuretics",
+      "counts": [
+       20,
+       25
+      ],
+      "pcts": [
+       "4",
+       "4"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "T2DM",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "T2DM",
+      "counts": [
+       470,
+       472
+      ],
+      "pcts": [
+       "82",
+       "82"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Sulfonylurea",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Sulfonylurea",
+      "counts": [
+       141,
+       134
+      ],
+      "pcts": [
+       "25",
+       "23"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Insulin",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Insulin",
+      "counts": [
+       40,
+       36
+      ],
+      "pcts": [
+       "7",
+       "6"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Other hypoglycaemic",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Other hypoglycaemic",
+      "counts": [
+       196,
+       198
+      ],
+      "pcts": [
+       "34",
+       "34"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Aspirin",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Aspirin",
+      "counts": [
+       157,
+       162
+      ],
+      "pcts": [
+       "27",
+       "28"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Statins",
+    "type": "categorical",
+    "levels": [
+     {
+      "level": "Statins",
+      "counts": [
+       227,
+       217
+      ],
+      "pcts": [
+       "40",
+       "38"
+      ]
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "63",
+      "sd": "8"
+     },
+     {
+      "mean": "63",
+      "sd": "8"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.62"
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "25",
+      "sd": "4"
+     },
+     {
+      "mean": "25",
+      "sd": "4"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.21"
+   },
+   {
+    "name": "SBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "145",
+      "sd": "18"
+     },
+     {
+      "mean": "144",
+      "sd": "19"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.44"
+   },
+   {
+    "name": "DBP",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "82",
+      "sd": "13"
+     },
+     {
+      "mean": "81",
+      "sd": "13"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.71"
+   },
+   {
+    "name": "Heart rate",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "70",
+      "sd": "11"
+     },
+     {
+      "mean": "71",
+      "sd": "12"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.31"
+   },
+   {
+    "name": "HbA1c",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "7.0",
+      "sd": "1.4"
+     },
+     {
+      "mean": "6.9",
+      "sd": "1.1"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.08"
+   },
+   {
+    "name": "FPG",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "8.2",
+      "sd": "3.0"
+     },
+     {
+      "mean": "7.9",
+      "sd": "2.6"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.08"
+   },
+   {
+    "name": "HDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "1.6",
+      "sd": "0.4"
+     },
+     {
+      "mean": "1.6",
+      "sd": "0.4"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.49"
+   },
+   {
+    "name": "LDL",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "3.6",
+      "sd": "1.0"
+     },
+     {
+      "mean": "3.6",
+      "sd": "1.0"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.12"
+   },
+   {
+    "name": "Uric acid",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "328",
+      "sd": "83"
+     },
+     {
+      "mean": "334",
+      "sd": "84"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.28"
+   },
+   {
+    "name": "BUN",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "5.6",
+      "sd": "1.5"
+     },
+     {
+      "mean": "5.6",
+      "sd": "1.6"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.79"
+   },
+   {
+    "name": "Creatinine",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "60",
+      "sd": "18"
+     },
+     {
+      "mean": "60",
+      "sd": "17"
+     }
+    ],
+    "source": "Table 1",
+    "p": "0.71"
+   }
+  ]
+ }
+}

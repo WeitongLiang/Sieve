@@ -1,0 +1,714 @@
+{
+  "paper": {
+    "id": "control_rodenhuis_nejm2003",
+    "citation": "Rodenhuis S et al. High-dose chemotherapy with hematopoietic stem-cell rescue for high-risk breast cancer. NEJM 2003;349:7",
+    "set": "control"
+  },
+  "grade": {
+    "level": 0,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "nothing found infeasible or implausible by the applicable checks"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 4,
+        "not_applicable": 1
+      },
+      "info.hr_ci": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "C.hr_ci": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 38,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 15,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS high-dose vs conventional",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00559.",
+      "margin": 0.005588486842980855,
+      "source": "Abstract",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS high-dose vs conventional",
+      "message": "Wald width bound (total) satisfiable; slack 0.01460 on log scale.",
+      "margin": 0.014598976054708168,
+      "source": "Abstract",
+      "details": {
+        "s_printed": 0.11354,
+        "rho_printed": 0.97266,
+        "D": 319,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1008)"
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS high-dose vs conventional",
+      "message": "LR one-sided width bound satisfiable; slack 0.00730.",
+      "margin": 0.007299488027354056,
+      "source": "Abstract",
+      "details": {
+        "s_printed": 0.11354,
+        "rho_printed": 0.97266,
+        "D": 319,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1008)"
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "RFS high-dose vs conventional",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9727 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Abstract",
+      "details": {
+        "s_printed": 0.11354,
+        "rho_printed": 0.97266,
+        "D": 319,
+        "D1": null,
+        "D0": null,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1008)"
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "RFS high-dose vs conventional",
+      "message": "Reported p 0.09 vs Wald p from HR/CI 0.101",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Abstract",
+      "details": {
+        "p_wald": 0.10078263733086423,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / High-dose",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: plain).",
+      "margin": 0.34499373128248156,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator unknown, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "plain"
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / High-dose",
+      "message": "Censoring by t=60 must lie in [157, 245].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 129,
+        "C_bounds": [
+          157,
+          245
+        ],
+        "events_by_t_bounds": [
+          68,
+          156
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.greenwood_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / Conventional",
+      "message": "S(60) CI width compatible with the Greenwood floor (best scale: plain).",
+      "margin": 0.3076846957418664,
+      "assumptions": [
+        "Kaplan-Meier with Greenwood or Peto variance (estimator unknown, variance unknown as extracted); CI symmetric on the plain, log or log-log scale (union); N = arm size at time 0"
+      ],
+      "alternative_explanations": [
+        "CI for a larger population than this arm",
+        "cumulative incidence (competing risks) or Nelson-Aalen/Aalen variance, which can fall slightly below the Greenwood floor",
+        "bootstrap or exact interval"
+      ],
+      "details": {
+        "scale_margins": "plain"
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all / Conventional",
+      "message": "Censoring by t=60 must lie in [159, 273].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 101,
+        "C_bounds": [
+          159,
+          273
+        ],
+        "events_by_t_bounds": [
+          69,
+          183
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS all / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS all / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS all / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS all / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS 4-9 nodes / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS 4-9 nodes / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS 4-9 nodes / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS 4-9 nodes / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.width",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "RFS >=10 nodes",
+      "message": "No event count for this row; information/width bounds need D (symmetry check still run).",
+      "source": "Abstract"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01045.",
+      "margin": 0.010452822071999324,
+      "source": "Abstract",
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes",
+      "message": "Reported p 0.05 vs Wald p from HR/CI 0.0528",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Abstract",
+      "details": {
+        "p_wald": 0.05276099627994579,
+        "p_test": "log-rank"
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / High-dose",
+      "message": "Censoring by t=60 must lie in [53, 88].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 43,
+        "C_bounds": [
+          53,
+          88
+        ],
+        "events_by_t_bounds": [
+          27,
+          62
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS >=10 nodes / Conventional",
+      "message": "Censoring by t=60 must lie in [51, 100].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 60,
+        "R": 30,
+        "C_bounds": [
+          51,
+          100
+        ],
+        "events_by_t_bounds": [
+          29,
+          78
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS HER2-negative / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS HER2-negative / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS HER2-negative / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "OS HER2-negative / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-positive / High-dose",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-positive / High-dose",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-positive / Conventional",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-positive / Conventional",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all vs OS all / High-dose",
+      "message": "Risk tables nested at 7 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS all vs OS all / Conventional",
+      "message": "Risk tables nested at 7 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative vs OS HER2-negative / High-dose",
+      "message": "Risk tables nested at 7 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.km.nested_risk_table",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS HER2-negative vs OS HER2-negative / Conventional",
+      "message": "Risk tables nested at 7 common times.",
+      "assumptions": [
+        "the two analyses use the same censoring rules (stated)"
+      ],
+      "alternative_explanations": [
+        "different censoring rules for the two endpoints",
+        "transcription error in one risk table"
+      ],
+      "premise": "stated",
+      "exact": true
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS events",
+      "message": "319/885 = 36.045% matches 36%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=0 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (442).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=12 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (413).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=24 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (355).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=36 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (271).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=48 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (198).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=60 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (129).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=72 high-dose: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (80).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=0 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (443).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=12 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (399).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=24 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (343).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=36 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (247).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=48 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (176).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=60 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (101).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RFS at risk t=72 conventional: all = 4-9 + >=10 nodes",
+      "message": "Subgroup n sum to overall (58).",
+      "premise": "none"
+    }
+  ]
+}

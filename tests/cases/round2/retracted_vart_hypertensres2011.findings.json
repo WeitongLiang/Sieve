@@ -1,0 +1,2245 @@
+{
+  "paper": {
+    "id": "retracted_vart_hypertensres2011",
+    "citation": "Narumi H et al. VART. Hypertens Res 2011;34:62 (retracted)",
+    "set": "retracted"
+  },
+  "grade": {
+    "level": 3,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 5,
+      "reporting_error_rate": 0.067,
+      "outcome_incompatible_items": 1,
+      "inferred_premise_items": 3,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 0.7934260339548553,
+      "soft_flag_items": 2
+    },
+    "reasons": [
+      "1 T1 item plus soft / inferred-premise signals on >=2 other items",
+      "also 3 item(s) infeasible under an inferred premise"
+    ],
+    "outcome_tierA_items": [
+      "Angina (Table 5)"
+    ],
+    "inferred_premise_items": [
+      "Primary (Fig 3)",
+      "Primary (Table 5)",
+      "Stroke (Table 5)"
+    ],
+    "n_consistency_fail": 5,
+    "tierB_bonferroni_p": 0.7934260339548553,
+    "n_tierC_flags": 2,
+    "coverage": {
+      "C.hr_ci": {
+        "run": 11,
+        "not_applicable": 0
+      },
+      "A.hr_ci": {
+        "run": 40,
+        "not_applicable": 0
+      },
+      "info.hr_ci": {
+        "run": 12,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 5,
+        "not_applicable": 0
+      },
+      "C.km": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 75,
+        "not_applicable": 0
+      },
+      "info.cons": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 2,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "C.hr_ci.wald_symmetry",
+      "tier": "C",
+      "status": "flag",
+      "item": "Primary (Fig 3)",
+      "message": "HR is not the geometric midpoint of the CI for any values inside the rounding cells (log-Wald intervals are symmetric). [Wald only; standard LR interval not excluded]",
+      "margin": -0.0034911845733321956,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval"
+      ],
+      "alternative_explanations": [
+        "LR / score / exact interval",
+        "HR from a different model than the CI",
+        "transcription or typesetting error"
+      ],
+      "source": "Fig 3 / text",
+      "details": {
+        "s_printed": 0.31637,
+        "rho_printed": 0.95152,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "sqrt_LU_cell": [
+          1.053672150149182,
+          1.0656570742973557
+        ],
+        "hr_cell": [
+          0.95,
+          1.05
+        ]
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary (Fig 3)",
+      "message": "LR one-sided width bound satisfiable; slack 0.01486.",
+      "margin": 0.014861694765968214,
+      "source": "Fig 3 / text",
+      "details": {
+        "s_printed": 0.31637,
+        "rho_printed": 0.95152,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9515
+      },
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.method_dependent",
+      "tier": "C",
+      "status": "flag",
+      "item": "Primary (Fig 3)",
+      "message": "Fails under Wald but not under standard LR: incompatibility depends on the CI construction; check Methods/SMP for profile-likelihood CIs.",
+      "source": "Fig 3 / text",
+      "details": {
+        "s_printed": 0.31637,
+        "rho_printed": 0.95152,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9515
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Primary (Fig 3)",
+      "message": "With D1=21, D0=21 and HR 1.0, a Wald p cannot be below 0.868 (LR/score: 0.868); printed 0.843.",
+      "margin": -0.01243076776972711,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Fig 3 / text",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Primary (Fig 3)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9515 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig 3 / text",
+      "details": {
+        "s_printed": 0.31637,
+        "rho_printed": 0.95152,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9515
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Primary (Fig 3)",
+      "message": "Reported p 0.843 vs Wald p from HR/CI 1",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Fig 3 / text",
+      "details": {
+        "p_wald": 1.0,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01379.",
+      "margin": 0.013793978259414585,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.08354 on log scale.",
+      "margin": 0.08353829537178492,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.30714,
+        "rho_printed": 1.00956,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0096
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.08354 on log scale.",
+      "margin": 0.08353829537178492,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.30714,
+        "rho_printed": 1.00956,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0096
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.04177.",
+      "margin": 0.04176914768589257,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.30714,
+        "rho_printed": 1.00956,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0096
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Primary (Table 5)",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.010 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.30714,
+        "rho_printed": 1.00956,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0096
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Primary (Table 5)",
+      "message": "With D1=21, D0=21 and HR 1.0, a Wald p cannot be below 0.868 (LR/score: 0.868); printed 0.8432.",
+      "margin": -0.012559504833632029,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0096 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.30714,
+        "rho_printed": 1.00956,
+        "D": 42,
+        "D1": 21,
+        "D0": 21,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0096
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Primary (Table 5)",
+      "message": "Reported p 0.8432 vs Wald p from HR/CI 1",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 1.0,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.10008.",
+      "margin": 0.10008345855698252,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.14172 on log scale.",
+      "margin": 0.14171755673520936,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.45709,
+        "rho_printed": 0.95725,
+        "D": 20,
+        "D1": 10,
+        "D0": 10,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9573
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.14172 on log scale.",
+      "margin": 0.14171755673520936,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.45709,
+        "rho_printed": 0.95725,
+        "D": 20,
+        "D1": 10,
+        "D0": 10,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9573
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.07086.",
+      "margin": 0.07085877836760467,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.45709,
+        "rho_printed": 0.95725,
+        "D": 20,
+        "D1": 10,
+        "D0": 10,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9573
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Stroke (Table 5)",
+      "message": "With D1=10, D0=10 and HR 1.0, a Wald p cannot be below 0.909 (LR/score: 0.909); printed 0.8445.",
+      "margin": -0.03178877895917654,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9573 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.45709,
+        "rho_printed": 0.95725,
+        "D": 20,
+        "D1": 10,
+        "D0": 10,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9573
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Stroke (Table 5)",
+      "message": "Reported p 0.8445 vs Wald p from HR/CI 1",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 1.0,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.05001.",
+      "margin": 0.05001042057466132,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.32462 on log scale.",
+      "margin": 0.3246235223297136,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.19912,
+        "rho_printed": 0.92728,
+        "D": 3,
+        "D1": 2,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0432
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.05005 on log scale.",
+      "margin": 0.05005478227909066,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.19912,
+        "rho_printed": 0.92728,
+        "D": 3,
+        "D1": 2,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0432
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.05001.",
+      "margin": 0.05001042057466132,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.19912,
+        "rho_printed": 0.92728,
+        "D": 3,
+        "D1": 2,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0432
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "AMI (Table 5)",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.043 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.19912,
+        "rho_printed": 0.92728,
+        "D": 3,
+        "D1": 2,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0432
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "With D1=2, D0=1 and HR 2.0, a Wald p cannot be below 0.558 (LR/score: 0.534); printed 0.6673.",
+      "margin": 0.07787586672925936,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9273 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.19912,
+        "rho_printed": 0.92728,
+        "D": 3,
+        "D1": 2,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0432
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "AMI (Table 5)",
+      "message": "Reported p 0.6673 vs Wald p from HR/CI 0.563",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 0.5632340475439908,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Angina (Table 5)",
+      "message": "HR is not the geometric midpoint of the CI for any values inside the rounding cells (log-Wald intervals are symmetric).",
+      "margin": -1.0411077342812805,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval"
+      ],
+      "alternative_explanations": [
+        "LR / score / exact interval",
+        "HR from a different model than the CI",
+        "transcription or typesetting error"
+      ],
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.49641,
+        "rho_printed": 4.05799,
+        "D": 4,
+        "D1": 2,
+        "D0": 2,
+        "z": 1.959964,
+        "sqrt_LU_cell": [
+          0.18027756377319945,
+          0.33541019662496846
+        ],
+        "hr_cell": [
+          0.95,
+          1.05
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Angina (Table 5)",
+      "message": "One side of the CI is closer to the HR than any likelihood-ratio interval with D=4 allows (needs >= 1.95996 each side).",
+      "margin": -2.1963527626042842,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "likelihood-ratio interval"
+      ],
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.49641,
+        "rho_printed": 4.05799,
+        "D": 4,
+        "D1": 2,
+        "D0": 2,
+        "z": 1.959964,
+        "rho_arm_printed": 4.058
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Angina (Table 5)",
+      "message": "With D1=2, D0=2 and HR 1.0, a Wald p cannot be below 0.959 (LR/score: 0.959); printed 0.9313.",
+      "margin": -0.012747264145450467,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Angina (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 4.0580 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.49641,
+        "rho_printed": 4.05799,
+        "D": 4,
+        "D1": 2,
+        "D0": 2,
+        "z": 1.959964,
+        "rho_arm_printed": 4.058
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Angina (Table 5)",
+      "message": "Reported p 0.9313 vs Wald p from HR/CI 1",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 1.0,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.03334.",
+      "margin": 0.03333642026759187,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.64068 on log scale.",
+      "margin": 0.6406816761246525,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.1644,
+        "rho_printed": 0.73756,
+        "D": 4,
+        "D1": 3,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9834
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.03427 on log scale.",
+      "margin": 0.03426670890007433,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.1644,
+        "rho_printed": 0.73756,
+        "D": 4,
+        "D1": 3,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9834
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.03334.",
+      "margin": 0.03333642026759187,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.1644,
+        "rho_printed": 0.73756,
+        "D": 4,
+        "D1": 3,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9834
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "With D1=3, D0=1 and HR 3.0, a Wald p cannot be below 0.334 (LR/score: 0.265); printed 0.7331.",
+      "margin": 0.34122040935325976,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7376 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 1.1644,
+        "rho_printed": 0.73756,
+        "D": 4,
+        "D1": 3,
+        "D0": 1,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9834
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Heart failure (Table 5)",
+      "message": "Reported p 0.7331 vs Wald p from HR/CI 0.345",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 0.34542314100009697,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.20067.",
+      "margin": 0.20067069546215122,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.40134 on log scale.",
+      "margin": 0.4013444644290849,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.84267,
+        "rho_printed": 0.93884,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0562
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.20720 on log scale.",
+      "margin": 0.20719504643744324,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.84267,
+        "rho_printed": 0.93884,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0562
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.20067.",
+      "margin": 0.20067069546215122,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.84267,
+        "rho_printed": 0.93884,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0562
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.056 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.84267,
+        "rho_printed": 0.93884,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0562
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "With D1=2, D0=4 and HR 0.5, a Wald p cannot be below 0.357 (LR/score: 0.328); printed 0.5448.",
+      "margin": 0.18420629000890873,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9388 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.84267,
+        "rho_printed": 0.93884,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0562
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling (Table 5)",
+      "message": "Reported p 0.5448 vs Wald p from HR/CI 0.411",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 0.4107594818811373,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.14310.",
+      "margin": 0.1431008436406735,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.10291 on log scale.",
+      "margin": 0.10290682770464388,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.9346,
+        "rho_printed": 0.91588,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.954
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.03061 on log scale.",
+      "margin": 0.030608702576655933,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.9346,
+        "rho_printed": 0.91588,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.954
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.05145.",
+      "margin": 0.051453413852321994,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.9346,
+        "rho_printed": 0.91588,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.954
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "With D1=2, D0=3 and HR 0.7, a Wald p cannot be below 0.637 (LR/score: 0.63); printed 0.8976.",
+      "margin": 0.1489683851830934,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9159 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.9346,
+        "rho_printed": 0.91588,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.954
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Creatinine doubling (Table 5)",
+      "message": "Reported p 0.8976 vs Wald p from HR/CI 0.703",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 0.7027327796251086,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.14310.",
+      "margin": 0.1431008436406735,
+      "source": "Table 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "Wald width bound (total) satisfiable; slack 0.15291 on log scale.",
+      "margin": 0.1529094321154787,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.94106,
+        "rho_printed": 0.90335,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.941
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.08061 on log scale.",
+      "margin": 0.08061130698749075,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.94106,
+        "rho_printed": 0.90335,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.941
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "LR one-sided width bound satisfiable; slack 0.07645.",
+      "margin": 0.0764547160577394,
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.94106,
+        "rho_printed": 0.90335,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.941
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "With D1=2, D0=3 and HR 0.7, a Wald p cannot be below 0.637 (LR/score: 0.63); printed 0.8865.",
+      "margin": 0.14356458410243012,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Table 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9034 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Table 5",
+      "details": {
+        "s_printed": 0.94106,
+        "rho_printed": 0.90335,
+        "D": 5,
+        "D1": 2,
+        "D0": 3,
+        "z": 1.959964,
+        "rho_arm_printed": 0.941
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "All-cause mortality (Table 5)",
+      "message": "Reported p 0.8865 vs Wald p from HR/CI 0.705",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Table 5",
+      "details": {
+        "p_wald": 0.7046768372960592,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary composite / Valsartan",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary composite / Valsartan",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.person_time_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary composite / Valsartan",
+      "message": "Printed 1742 PY >= risk-table floor 1598.0; slack 144.5 PY for 182 patients leaving the table (mid-interval leaving would add 91.0) plus 328 still at risk at t=48.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary composite / Amlodipine",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary composite / Amlodipine",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "C.km.person_time_tight",
+      "tier": "C",
+      "status": "flag",
+      "item": "Primary composite / Amlodipine",
+      "message": "Printed 1648 PY >= risk-table floor 1639.0; slack 9.5 PY for 173 patients leaving the table (mid-interval leaving would add 86.5) plus 338 still at risk at t=48. Requires almost all leaving at interval starts and almost no follow-up beyond the last time.",
+      "margin": -12.125,
+      "alternative_explanations": [
+        "administrative censoring clustered at visit dates",
+        "person-time of a different endpoint"
+      ],
+      "evidence": "soft"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary valsartan",
+      "message": "21/510 = 4.118% matches 4.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary amlodipine",
+      "message": "21/511 = 4.110% matches 4.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Sudden death valsartan",
+      "message": "0/510 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Sudden death amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke valsartan",
+      "message": "10/510 = 1.961% matches 2.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke amlodipine",
+      "message": "10/511 = 1.957% matches 2.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI valsartan",
+      "message": "2/510 = 0.392% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AMI amlodipine",
+      "message": "1/511 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina valsartan",
+      "message": "2/510 = 0.392% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina amlodipine",
+      "message": "2/511 = 0.391% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure valsartan",
+      "message": "3/510 = 0.588% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure amlodipine",
+      "message": "1/511 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling valsartan",
+      "message": "2/510 = 0.392% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or creatinine doubling amlodipine",
+      "message": "4/511 = 0.783% matches 0.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Transition to dialysis valsartan",
+      "message": "0/510 = 0.000% but printed 0.4%.",
+      "alternative_explanations": [
+        "numerator(s) [2] fit the printed % with den 510",
+        "typographical error"
+      ],
+      "source": "Table 5",
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Transition to dialysis amlodipine",
+      "message": "1/511 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling valsartan",
+      "message": "2/510 = 0.392% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Creatinine doubling amlodipine",
+      "message": "3/511 = 0.587% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality valsartan",
+      "message": "2/510 = 0.392% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All-cause mortality amlodipine",
+      "message": "3/511 = 0.587% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Dizziness valsartan",
+      "message": "4/510 = 0.784% matches 0.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Dizziness amlodipine",
+      "message": "2/511 = 0.391% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Headache valsartan",
+      "message": "4/510 = 0.784% matches 0.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Headache amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Drowsiness valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Drowsiness amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hot flash valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hot flash amlodipine",
+      "message": "2/511 = 0.391% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Palpitations valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Palpitations amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hypotemperature valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hypotemperature amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Sweat valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Sweat amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Edema valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Edema amlodipine",
+      "message": "3/511 = 0.587% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Abdominal fullness valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Abdominal fullness amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE GI bleeding valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE GI bleeding amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Heart burn valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Heart burn amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Malaise valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Malaise amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Rash valsartan",
+      "message": "4/510 = 0.784% matches 0.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Rash amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Alopecia valsartan",
+      "message": "1/510 = 0.196% matches 0.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Alopecia amlodipine",
+      "message": "0/511 = 0.000% matches 0.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE total valsartan",
+      "message": "25/510 = 4.902% matches 4.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE total amlodipine",
+      "message": "7/511 = 1.370% matches 1.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "BP target valsartan",
+      "message": "261/510 = 51.176% matches 51%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "BP target amlodipine",
+      "message": "280/511 = 54.795% matches 55%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "New diabetes valsartan",
+      "message": "8/473 = 1.691% matches 1.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "New diabetes amlodipine",
+      "message": "16/465 = 3.441% matches 3.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "info.cons.partition_nonexhaustive",
+      "tier": "info",
+      "status": "flag",
+      "item": "AE total (patients) vs listed AE rows, valsartan",
+      "message": "Subgroup n sum to 23 < overall 25 (partition declared non-exhaustive).",
+      "evidence": "info"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE total (patients) vs listed AE rows, amlodipine",
+      "message": "Subgroup n sum to overall (7).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Renal composite valsartan",
+      "message": "Subgroup n sum to overall (2).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Renal composite amlodipine",
+      "message": "Subgroup n sum to overall (4).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Person-years",
+      "message": "Subgroup n sum to overall (3390).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Diabetes baseline split, valsartan",
+      "message": "Subgroup n sum to overall (510).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Diabetes baseline split, amlodipine",
+      "message": "Subgroup n sum to overall (511).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Dizziness",
+      "message": "Printed p 0.41 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.41147,
+          0.41147
+        ],
+        "Yates": [
+          0.68044,
+          0.68044
+        ],
+        "Fisher exact": [
+          0.45151,
+          0.45151
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "AE Headache",
+      "message": "Printed p 0.05 not attainable from the printed data: {'Pearson': [0.04487, 0.04487], 'Yates': [0.13235, 0.13235], 'Fisher exact': [0.06189, 0.06189]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Table 4",
+      "details": {
+        "Pearson": [
+          0.04487,
+          0.04487
+        ],
+        "Yates": [
+          0.13235,
+          0.13235
+        ],
+        "Fisher exact": [
+          0.06189,
+          0.06189
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Drowsiness",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hot flash",
+      "message": "Printed p 0.56 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.56428,
+          0.56428
+        ],
+        "Yates": [
+          1.0,
+          1.0
+        ],
+        "Fisher exact": [
+          1.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "AE Palpitations",
+      "message": "Printed p 0.16 not attainable from the printed data: {'Pearson': [0.3166, 0.3166], 'Yates': [0.99922, 0.99922], 'Fisher exact': [0.49951, 0.49951]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Table 4",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Hypotemperature",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Sweat",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Edema",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.31731,
+          0.31731
+        ],
+        "Yates": [
+          0.61777,
+          0.61777
+        ],
+        "Fisher exact": [
+          0.62426,
+          0.62426
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Abdominal fullness",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE GI bleeding",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Heart burn",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Malaise",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "AE Rash",
+      "message": "Printed p 0.05 not attainable from the printed data: {'Pearson': [0.04487, 0.04487], 'Yates': [0.13235, 0.13235], 'Fisher exact': [0.06189, 0.06189]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Table 4",
+      "details": {
+        "Pearson": [
+          0.04487,
+          0.04487
+        ],
+        "Yates": [
+          0.13235,
+          0.13235
+        ],
+        "Fisher exact": [
+          0.06189,
+          0.06189
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "AE Alopecia",
+      "message": "Printed p 0.32 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.3166,
+          0.3166
+        ],
+        "Yates": [
+          0.99922,
+          0.99922
+        ],
+        "Fisher exact": [
+          0.49951,
+          0.49951
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.ratio",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "New-onset diabetes OR",
+      "message": "est printed 0.47 vs 0.4828; hi printed 1.11 vs 1.1393",
+      "alternative_explanations": [
+        "adjusted or stratified estimate",
+        "exact / score CI",
+        "different denominators"
+      ],
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 11 variables: p(too similar)=1, p(too different)=1",
+      "p_value": 1.0,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.14709,
+              1.0
+            ]
+          ],
+          [
+            "BMI",
+            "anova",
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          [
+            "SBP",
+            "anova",
+            [
+              0.37514,
+              1.0
+            ]
+          ],
+          [
+            "DBP",
+            "anova",
+            [
+              0.01072,
+              1.0
+            ]
+          ],
+          [
+            "EF",
+            "anova",
+            [
+              0.06045,
+              1.0
+            ]
+          ],
+          [
+            "HDL",
+            "anova",
+            [
+              0.46181,
+              1.0
+            ]
+          ],
+          [
+            "LDL",
+            "anova",
+            [
+              0.0531,
+              0.34759
+            ]
+          ],
+          [
+            "TG",
+            "anova",
+            [
+              0.13536,
+              0.25023
+            ]
+          ],
+          [
+            "FPG",
+            "anova",
+            [
+              0.18347,
+              1.0
+            ]
+          ],
+          [
+            "HbA1c",
+            "anova",
+            [
+              0.11447,
+              1.0
+            ]
+          ],
+          [
+            "Creatinine",
+            "anova",
+            [
+              0.40212,
+              1.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_similar",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Exact conditional similarity over 18 binary variables: Fisher p(too similar) = 0.397; 0 variable(s) with p < 0.1",
+      "p_value": 0.39671301697742767,
+      "assumptions": [
+        "simple randomisation (not stratified on these variables)",
+        "independent variables",
+        "exact hypergeometric p, conditional on margins (super-uniform)"
+      ],
+      "alternative_explanations": [
+        "stratified / minimised allocation on these variables",
+        "correlated variables"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Men",
+            0.1996
+          ],
+          [
+            "Current smoker",
+            0.122
+          ],
+          [
+            "CAD",
+            0.2686
+          ],
+          [
+            "Heart failure",
+            0.9618
+          ],
+          [
+            "Diabetes",
+            0.6947
+          ],
+          [
+            "Hyperlipidaemia",
+            0.4712
+          ],
+          [
+            "LVH",
+            0.1178
+          ],
+          [
+            "Prior antihypertensive",
+            0.1494
+          ],
+          [
+            "ACEI",
+            0.7498
+          ],
+          [
+            "CCB",
+            0.2226
+          ],
+          [
+            "Alpha-blocker",
+            0.6152
+          ],
+          [
+            "Beta-blocker",
+            0.6727
+          ],
+          [
+            "Diuretic",
+            0.157
+          ],
+          [
+            "ARB",
+            0.3275
+          ],
+          [
+            "Statin",
+            0.5272
+          ],
+          [
+            "Fibrate",
+            0.8564
+          ],
+          [
+            "OHA",
+            0.1422
+          ],
+          [
+            "Anticoagulant",
+            0.8368
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1603 @@
+{
+ "paper": {
+  "id": "retracted_lungtime_natmed2025",
+  "citation": "Huang Z et al. LungTIME-C01. Nat Med 2025 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "PFS",
+   "hr_rows": [
+    {
+     "label": "PFS / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 172,
+     "n_total": 210,
+     "hr": "0.40",
+     "lo": "0.29",
+     "hi": "0.55",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b",
+     "p_value": "<0.001"
+    },
+    {
+     "label": "PFS / Age / <=60",
+     "partition": "Age",
+     "subgroup": "<=60",
+     "events_total": 82,
+     "n_total": 100,
+     "hr": "0.29",
+     "lo": "0.18",
+     "hi": "0.46",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Age / >60",
+     "partition": "Age",
+     "subgroup": ">60",
+     "events_total": 90,
+     "n_total": 110,
+     "hr": "0.54",
+     "lo": "0.35",
+     "hi": "0.82",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Sex / Male",
+     "partition": "Sex",
+     "subgroup": "Male",
+     "events_total": 154,
+     "n_total": 190,
+     "hr": "0.41",
+     "lo": "0.30",
+     "hi": "0.57",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Sex / Female",
+     "partition": "Sex",
+     "subgroup": "Female",
+     "events_total": 18,
+     "n_total": 20,
+     "hr": "0.20",
+     "lo": "0.07",
+     "hi": "0.62",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Smoking / Smoker",
+     "partition": "Smoking",
+     "subgroup": "Smoker",
+     "events_total": 137,
+     "n_total": 171,
+     "hr": "0.39",
+     "lo": "0.28",
+     "hi": "0.56",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Smoking / Never",
+     "partition": "Smoking",
+     "subgroup": "Never",
+     "events_total": 35,
+     "n_total": 39,
+     "hr": "0.43",
+     "lo": "0.22",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 57,
+     "n_total": 70,
+     "hr": "0.36",
+     "lo": "0.21",
+     "hi": "0.63",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 115,
+     "n_total": 140,
+     "hr": "0.42",
+     "lo": "0.29",
+     "hi": "0.61",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Histology / Squamous",
+     "partition": "Histology",
+     "subgroup": "Squamous",
+     "events_total": 93,
+     "n_total": 116,
+     "hr": "0.43",
+     "lo": "0.29",
+     "hi": "0.67",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Histology / Adeno",
+     "partition": "Histology",
+     "subgroup": "Adeno",
+     "events_total": 79,
+     "n_total": 94,
+     "hr": "0.37",
+     "lo": "0.23",
+     "hi": "0.59",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Stage / IIIC",
+     "partition": "Stage",
+     "subgroup": "IIIC",
+     "events_total": 34,
+     "n_total": 41,
+     "hr": "0.35",
+     "lo": "0.17",
+     "hi": "0.72",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Stage / IV",
+     "partition": "Stage",
+     "subgroup": "IV",
+     "events_total": 138,
+     "n_total": 169,
+     "hr": "0.40",
+     "lo": "0.28",
+     "hi": "0.56",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Brain mets / Without",
+     "partition": "Brain mets",
+     "subgroup": "Without",
+     "events_total": 149,
+     "n_total": 181,
+     "hr": "0.38",
+     "lo": "0.27",
+     "hi": "0.54",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Brain mets / With",
+     "partition": "Brain mets",
+     "subgroup": "With",
+     "events_total": 23,
+     "n_total": 29,
+     "hr": "0.49",
+     "lo": "0.20",
+     "hi": "1.17",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Liver mets / Without",
+     "partition": "Liver mets",
+     "subgroup": "Without",
+     "events_total": 156,
+     "n_total": 194,
+     "hr": "0.37",
+     "lo": "0.21",
+     "hi": "0.59",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Liver mets / With",
+     "partition": "Liver mets",
+     "subgroup": "With",
+     "events_total": 16,
+     "n_total": 16,
+     "hr": "1.31",
+     "lo": "0.48",
+     "hi": "2.23",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / PD-L1 / <1%",
+     "partition": "PD-L1",
+     "subgroup": "<1%",
+     "events_total": 75,
+     "n_total": 88,
+     "hr": "0.35",
+     "lo": "0.19",
+     "hi": "0.50",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / PD-L1 / 1-49%",
+     "partition": "PD-L1",
+     "subgroup": "1-49%",
+     "events_total": 54,
+     "n_total": 60,
+     "hr": "0.53",
+     "lo": "0.41",
+     "hi": "0.72",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / PD-L1 / >=50%",
+     "partition": "PD-L1",
+     "subgroup": ">=50%",
+     "events_total": 32,
+     "n_total": 48,
+     "hr": "0.46",
+     "lo": "0.23",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / PD-L1 / Unknown",
+     "partition": "PD-L1",
+     "subgroup": "Unknown",
+     "events_total": 12,
+     "n_total": 14,
+     "hr": "0.53",
+     "lo": "0.17",
+     "hi": "1.70",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / ICI / Sintilimab",
+     "partition": "ICI",
+     "subgroup": "Sintilimab",
+     "events_total": 134,
+     "n_total": 162,
+     "hr": "0.42",
+     "lo": "0.30",
+     "hi": "0.60",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / ICI / Pembrolizumab",
+     "partition": "ICI",
+     "subgroup": "Pembrolizumab",
+     "events_total": 38,
+     "n_total": 48,
+     "hr": "0.36",
+     "lo": "0.18",
+     "hi": "0.70",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Tumour burden / <80 mm",
+     "partition": "Tumour burden",
+     "subgroup": "<80 mm",
+     "events_total": 93,
+     "n_total": 111,
+     "hr": "0.32",
+     "lo": "0.21",
+     "hi": "0.49",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / Tumour burden / >=80 mm",
+     "partition": "Tumour burden",
+     "subgroup": ">=80 mm",
+     "events_total": 79,
+     "n_total": 99,
+     "hr": "0.51",
+     "lo": "0.33",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / LDH / <=1 ULN",
+     "partition": "LDH",
+     "subgroup": "<=1 ULN",
+     "events_total": 127,
+     "n_total": 152,
+     "hr": "0.36",
+     "lo": "0.25",
+     "hi": "0.52",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / LDH / >1 ULN",
+     "partition": "LDH",
+     "subgroup": ">1 ULN",
+     "events_total": 45,
+     "n_total": 58,
+     "hr": "0.51",
+     "lo": "0.28",
+     "hi": "0.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / LIPI / Low",
+     "partition": "LIPI",
+     "subgroup": "Low",
+     "events_total": 101,
+     "n_total": 121,
+     "hr": "0.37",
+     "lo": "0.25",
+     "hi": "0.56",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / LIPI / Medium",
+     "partition": "LIPI",
+     "subgroup": "Medium",
+     "events_total": 58,
+     "n_total": 72,
+     "hr": "0.47",
+     "lo": "0.28",
+     "hi": "0.79",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    },
+    {
+     "label": "PFS / LIPI / High",
+     "partition": "LIPI",
+     "subgroup": "High",
+     "events_total": 13,
+     "n_total": 17,
+     "hr": "0.33",
+     "lo": "0.10",
+     "hi": "1.13",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 2b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Early ToD",
+     "role": "arm1",
+     "n_randomized": 105,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       105,
+       103,
+       81,
+       69,
+       50,
+       41,
+       34,
+       28,
+       26,
+       18,
+       10,
+       5,
+       0
+      ]
+     },
+     "scale": "percent",
+     "median": {
+      "value": "11.3",
+      "lo": "9.2",
+      "hi": "13.4"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "47.6",
+       "lo": "39.0",
+       "hi": "58.2"
+      }
+     ]
+    },
+    {
+     "arm": "Late ToD",
+     "role": "arm0",
+     "n_randomized": 105,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       105,
+       93,
+       49,
+       33,
+       20,
+       11,
+       9,
+       5,
+       2,
+       1,
+       1,
+       1,
+       0
+      ]
+     },
+     "scale": "percent",
+     "median": {
+      "value": "5.7",
+      "lo": "5.2",
+      "hi": "6.2"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "19.0",
+       "lo": "12.8",
+       "hi": "28.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS / Overall / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_total": 126,
+     "n_total": 210,
+     "hr": "0.42",
+     "lo": "0.29",
+     "hi": "0.60",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b",
+     "p_value": "<0.001"
+    },
+    {
+     "label": "OS / Age / <=60",
+     "partition": "Age",
+     "subgroup": "<=60",
+     "events_total": 58,
+     "n_total": 100,
+     "hr": "0.34",
+     "lo": "0.20",
+     "hi": "0.60",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Age / >60",
+     "partition": "Age",
+     "subgroup": ">60",
+     "events_total": 68,
+     "n_total": 110,
+     "hr": "0.49",
+     "lo": "0.30",
+     "hi": "0.80",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Sex / Male",
+     "partition": "Sex",
+     "subgroup": "Male",
+     "events_total": 113,
+     "n_total": 190,
+     "hr": "0.42",
+     "lo": "0.29",
+     "hi": "0.62",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Sex / Female",
+     "partition": "Sex",
+     "subgroup": "Female",
+     "events_total": 13,
+     "n_total": 20,
+     "hr": "0.38",
+     "lo": "0.12",
+     "hi": "1.24",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Smoking / Smoker",
+     "partition": "Smoking",
+     "subgroup": "Smoker",
+     "events_total": 100,
+     "n_total": 171,
+     "hr": "0.38",
+     "lo": "0.25",
+     "hi": "0.58",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Smoking / Never",
+     "partition": "Smoking",
+     "subgroup": "Never",
+     "events_total": 26,
+     "n_total": 39,
+     "hr": "0.62",
+     "lo": "0.29",
+     "hi": "1.37",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / ECOG / 0",
+     "partition": "ECOG",
+     "subgroup": "0",
+     "events_total": 42,
+     "n_total": 70,
+     "hr": "0.32",
+     "lo": "0.17",
+     "hi": "0.61",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / ECOG / 1",
+     "partition": "ECOG",
+     "subgroup": "1",
+     "events_total": 84,
+     "n_total": 140,
+     "hr": "0.48",
+     "lo": "0.31",
+     "hi": "0.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Histology / Squamous",
+     "partition": "Histology",
+     "subgroup": "Squamous",
+     "events_total": 67,
+     "n_total": 116,
+     "hr": "0.34",
+     "lo": "0.21",
+     "hi": "0.56",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Histology / Adeno",
+     "partition": "Histology",
+     "subgroup": "Adeno",
+     "events_total": 59,
+     "n_total": 94,
+     "hr": "0.52",
+     "lo": "0.31",
+     "hi": "0.87",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Stage / IIIC",
+     "partition": "Stage",
+     "subgroup": "IIIC",
+     "events_total": 22,
+     "n_total": 41,
+     "hr": "0.31",
+     "lo": "0.13",
+     "hi": "0.75",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Stage / IV",
+     "partition": "Stage",
+     "subgroup": "IV",
+     "events_total": 104,
+     "n_total": 169,
+     "hr": "0.45",
+     "lo": "0.30",
+     "hi": "0.68",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Brain mets / Without",
+     "partition": "Brain mets",
+     "subgroup": "Without",
+     "events_total": 106,
+     "n_total": 181,
+     "hr": "0.40",
+     "lo": "0.27",
+     "hi": "0.60",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Brain mets / With",
+     "partition": "Brain mets",
+     "subgroup": "With",
+     "events_total": 20,
+     "n_total": 29,
+     "hr": "0.55",
+     "lo": "0.22",
+     "hi": "1.37",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Liver mets / Without",
+     "partition": "Liver mets",
+     "subgroup": "Without",
+     "events_total": 113,
+     "n_total": 194,
+     "hr": "0.42",
+     "lo": "0.29",
+     "hi": "0.62",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Liver mets / With",
+     "partition": "Liver mets",
+     "subgroup": "With",
+     "events_total": 13,
+     "n_total": 16,
+     "hr": "0.40",
+     "lo": "0.10",
+     "hi": "1.55",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / PD-L1 / <1%",
+     "partition": "PD-L1",
+     "subgroup": "<1%",
+     "events_total": 58,
+     "n_total": 88,
+     "hr": "0.32",
+     "lo": "0.20",
+     "hi": "0.59",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / PD-L1 / 1-49%",
+     "partition": "PD-L1",
+     "subgroup": "1-49%",
+     "events_total": 40,
+     "n_total": 60,
+     "hr": "0.40",
+     "lo": "0.21",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / PD-L1 / >=50%",
+     "partition": "PD-L1",
+     "subgroup": ">=50%",
+     "events_total": 20,
+     "n_total": 48,
+     "hr": "0.57",
+     "lo": "0.23",
+     "hi": "1.40",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / PD-L1 / Unknown",
+     "partition": "PD-L1",
+     "subgroup": "Unknown",
+     "events_total": 8,
+     "n_total": 14,
+     "hr": "0.30",
+     "lo": "0.05",
+     "hi": "1.77",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / ICI / Sintilimab",
+     "partition": "ICI",
+     "subgroup": "Sintilimab",
+     "events_total": 99,
+     "n_total": 162,
+     "hr": "0.44",
+     "lo": "0.29",
+     "hi": "0.66",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / ICI / Pembrolizumab",
+     "partition": "ICI",
+     "subgroup": "Pembrolizumab",
+     "events_total": 27,
+     "n_total": 48,
+     "hr": "0.34",
+     "lo": "0.15",
+     "hi": "0.76",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Tumour burden / <80 mm",
+     "partition": "Tumour burden",
+     "subgroup": "<80 mm",
+     "events_total": 63,
+     "n_total": 111,
+     "hr": "0.34",
+     "lo": "0.20",
+     "hi": "0.59",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / Tumour burden / >=80 mm",
+     "partition": "Tumour burden",
+     "subgroup": ">=80 mm",
+     "events_total": 63,
+     "n_total": 99,
+     "hr": "0.48",
+     "lo": "0.29",
+     "hi": "0.77",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / LDH / <=1 ULN",
+     "partition": "LDH",
+     "subgroup": "<=1 ULN",
+     "events_total": 91,
+     "n_total": 152,
+     "hr": "0.43",
+     "lo": "0.28",
+     "hi": "0.66",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / LDH / >1 ULN",
+     "partition": "LDH",
+     "subgroup": ">1 ULN",
+     "events_total": 35,
+     "n_total": 58,
+     "hr": "0.39",
+     "lo": "0.19",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / LIPI / Low",
+     "partition": "LIPI",
+     "subgroup": "Low",
+     "events_total": 71,
+     "n_total": 121,
+     "hr": "0.43",
+     "lo": "0.26",
+     "hi": "0.69",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / LIPI / Medium",
+     "partition": "LIPI",
+     "subgroup": "Medium",
+     "events_total": 43,
+     "n_total": 72,
+     "hr": "0.46",
+     "lo": "0.25",
+     "hi": "0.85",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    },
+    {
+     "label": "OS / LIPI / High",
+     "partition": "LIPI",
+     "subgroup": "High",
+     "events_total": 12,
+     "n_total": 17,
+     "hr": "0.25",
+     "lo": "0.05",
+     "hi": "1.17",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": false,
+     "source": "Fig 3b"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Early ToD",
+     "role": "arm1",
+     "n_randomized": 105,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       105,
+       104,
+       101,
+       97,
+       93,
+       80,
+       73,
+       66,
+       49,
+       39,
+       20,
+       10,
+       0
+      ]
+     },
+     "median": {
+      "value": "28.0"
+     }
+    },
+    {
+     "arm": "Late ToD",
+     "role": "arm0",
+     "n_randomized": 105,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36
+      ],
+      "at_risk": [
+       105,
+       101,
+       99,
+       90,
+       74,
+       50,
+       41,
+       33,
+       20,
+       10,
+       6,
+       2,
+       0
+      ]
+     },
+     "median": {
+      "value": "16.8",
+      "lo": "13.7",
+      "hi": "19.9"
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "partitions": [
+   {
+    "label": "PFS forest: Age",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<=60",
+      "events": 82,
+      "n": 100
+     },
+     {
+      "sub": ">60",
+      "events": 90,
+      "n": 110
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Sex",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "events": 154,
+      "n": 190
+     },
+     {
+      "sub": "Female",
+      "events": 18,
+      "n": 20
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Smoking",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Smoker",
+      "events": 137,
+      "n": 171
+     },
+     {
+      "sub": "Never",
+      "events": 35,
+      "n": 39
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: ECOG",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 57,
+      "n": 70
+     },
+     {
+      "sub": "1",
+      "events": 115,
+      "n": 140
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Histology",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Squamous",
+      "events": 93,
+      "n": 116
+     },
+     {
+      "sub": "Adeno",
+      "events": 79,
+      "n": 94
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Stage",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "IIIC",
+      "events": 34,
+      "n": 41
+     },
+     {
+      "sub": "IV",
+      "events": 138,
+      "n": 169
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Brain mets",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Without",
+      "events": 149,
+      "n": 181
+     },
+     {
+      "sub": "With",
+      "events": 23,
+      "n": 29
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Liver mets",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Without",
+      "events": 156,
+      "n": 194
+     },
+     {
+      "sub": "With",
+      "events": 16,
+      "n": 16
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: PD-L1",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<1%",
+      "events": 75,
+      "n": 88
+     },
+     {
+      "sub": "1-49%",
+      "events": 54,
+      "n": 60
+     },
+     {
+      "sub": ">=50%",
+      "events": 32,
+      "n": 48
+     },
+     {
+      "sub": "Unknown",
+      "events": 12,
+      "n": 14
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: ICI",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Sintilimab",
+      "events": 134,
+      "n": 162
+     },
+     {
+      "sub": "Pembrolizumab",
+      "events": 38,
+      "n": 48
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: Tumour burden",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<80 mm",
+      "events": 93,
+      "n": 111
+     },
+     {
+      "sub": ">=80 mm",
+      "events": 79,
+      "n": 99
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: LDH",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<=1 ULN",
+      "events": 127,
+      "n": 152
+     },
+     {
+      "sub": ">1 ULN",
+      "events": 45,
+      "n": 58
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "PFS forest: LIPI",
+    "overall": {
+     "events": 172,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Low",
+      "events": 101,
+      "n": 121
+     },
+     {
+      "sub": "Medium",
+      "events": 58,
+      "n": 72
+     },
+     {
+      "sub": "High",
+      "events": 13,
+      "n": 17
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Age",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<=60",
+      "events": 58,
+      "n": 100
+     },
+     {
+      "sub": ">60",
+      "events": 68,
+      "n": 110
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Sex",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "events": 113,
+      "n": 190
+     },
+     {
+      "sub": "Female",
+      "events": 13,
+      "n": 20
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Smoking",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Smoker",
+      "events": 100,
+      "n": 171
+     },
+     {
+      "sub": "Never",
+      "events": 26,
+      "n": 39
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: ECOG",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "0",
+      "events": 42,
+      "n": 70
+     },
+     {
+      "sub": "1",
+      "events": 84,
+      "n": 140
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Histology",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Squamous",
+      "events": 67,
+      "n": 116
+     },
+     {
+      "sub": "Adeno",
+      "events": 59,
+      "n": 94
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Stage",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "IIIC",
+      "events": 22,
+      "n": 41
+     },
+     {
+      "sub": "IV",
+      "events": 104,
+      "n": 169
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Brain mets",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Without",
+      "events": 106,
+      "n": 181
+     },
+     {
+      "sub": "With",
+      "events": 20,
+      "n": 29
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Liver mets",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Without",
+      "events": 113,
+      "n": 194
+     },
+     {
+      "sub": "With",
+      "events": 13,
+      "n": 16
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: PD-L1",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<1%",
+      "events": 58,
+      "n": 88
+     },
+     {
+      "sub": "1-49%",
+      "events": 40,
+      "n": 60
+     },
+     {
+      "sub": ">=50%",
+      "events": 20,
+      "n": 48
+     },
+     {
+      "sub": "Unknown",
+      "events": 8,
+      "n": 14
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: ICI",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Sintilimab",
+      "events": 99,
+      "n": 162
+     },
+     {
+      "sub": "Pembrolizumab",
+      "events": 27,
+      "n": 48
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: Tumour burden",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<80 mm",
+      "events": 63,
+      "n": 111
+     },
+     {
+      "sub": ">=80 mm",
+      "events": 63,
+      "n": 99
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: LDH",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "<=1 ULN",
+      "events": 91,
+      "n": 152
+     },
+     {
+      "sub": ">1 ULN",
+      "events": 35,
+      "n": 58
+     }
+    ],
+    "source": "Fig b"
+   },
+   {
+    "label": "OS forest: LIPI",
+    "overall": {
+     "events": 126,
+     "n": 210
+    },
+    "rows": [
+     {
+      "sub": "Low",
+      "events": 71,
+      "n": 121
+     },
+     {
+      "sub": "Medium",
+      "events": 43,
+      "n": 72
+     },
+     {
+      "sub": "High",
+      "events": 12,
+      "n": 17
+     }
+    ],
+    "source": "Fig b"
+   }
+  ]
+ }
+}

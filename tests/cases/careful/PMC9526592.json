@@ -1,0 +1,264 @@
+{
+ "paper": {
+  "id": "PMC9526592",
+  "citation": "TEVAR + BMT in acute uncomplicated TBAD, Dis Markers 2022:2380412",
+  "status": "retracted",
+  "extraction": "careful (AI, JATS text; Table 3 values from text; KM figure not available)"
+ },
+ "endpoints": [
+  {
+   "name": "OS",
+   "hr_rows": [],
+   "arms": [
+    {
+     "arm": "Control (BMT)",
+     "n_randomized": 45,
+     "events": 15,
+     "max_followup": 24,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "75.56"
+      },
+      {
+       "t": 24,
+       "S": "66.67"
+      }
+     ],
+     "median": {
+      "value": "reached",
+      "by": 24
+     }
+    },
+    {
+     "arm": "Study (TEVAR+BMT)",
+     "n_randomized": 45,
+     "events": 6,
+     "max_followup": 24,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "91.11"
+      },
+      {
+       "t": 24,
+       "S": "86.67"
+      }
+     ],
+     "median": {
+      "value": "reached",
+      "by": 24
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Survival 1 y control (34/45)",
+    "num": 34,
+    "den": 45,
+    "pct": "75.56"
+   },
+   {
+    "label": "Survival 1 y study (41/45)",
+    "num": 41,
+    "den": 45,
+    "pct": "91.11"
+   },
+   {
+    "label": "Survival 2 y control (30/45)",
+    "num": 30,
+    "den": 45,
+    "pct": "66.67"
+   },
+   {
+    "label": "Survival 2 y study (39/45)",
+    "num": 39,
+    "den": 45,
+    "pct": "86.67"
+   },
+   {
+    "label": "Adverse reactions control",
+    "num": 6,
+    "den": 45,
+    "pct": "13.33"
+   },
+   {
+    "label": "Adverse reactions study (text: 4/45)",
+    "num": 4,
+    "den": 45,
+    "pct": "20.00",
+    "source": "Results 3.2"
+   },
+   {
+    "label": "Endoleak study (Discussion 8.89%)",
+    "num": 4,
+    "den": 45,
+    "pct": "8.89"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Adverse reactions control: 0 endoleak + 4 + 3 poor perfusion vs total 6",
+    "overall": {
+     "n": 6
+    },
+    "rows": [
+     {
+      "sub": "endoleak",
+      "n": 0
+     },
+     {
+      "sub": "poor perfusion a",
+      "n": 4
+     },
+     {
+      "sub": "poor perfusion b",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "label": "Adverse reactions study: 4 endoleak + 2 + 1 + 1 vs total 4",
+    "overall": {
+     "n": 4
+    },
+    "rows": [
+     {
+      "sub": "endoleak",
+      "n": 4
+     },
+     {
+      "sub": "poor perfusion",
+      "n": 2
+     },
+     {
+      "sub": "x",
+      "n": 1
+     },
+     {
+      "sub": "other",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "tests": []
+ },
+ "baseline": {
+  "arms": [
+   "Control",
+   "Study"
+  ],
+  "n": [
+   45,
+   45
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "48.13",
+      "sd": "8.24"
+     },
+     {
+      "mean": "51.35",
+      "sd": "10.24"
+     }
+    ]
+   },
+   {
+    "name": "Male",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "M",
+      "counts": [
+       29,
+       21
+      ]
+     },
+     {
+      "level": "F",
+      "counts": [
+       16,
+       24
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Smoker",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "y",
+      "counts": [
+       18,
+       15
+      ]
+     },
+     {
+      "level": "n",
+      "counts": [
+       27,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Hypertension",
+    "type": "categorical",
+    "complete": true,
+    "levels": [
+     {
+      "level": "y",
+      "counts": [
+       30,
+       19
+      ]
+     },
+     {
+      "level": "n",
+      "counts": [
+       15,
+       26
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "TEVAR",
+   "timeline": {
+    "enrol_start": "2018-01",
+    "enrol_end": "2020-01",
+    "received": "2022-08",
+    "all_followed_months": 24
+   }
+  }
+ ],
+ "manual_review": [
+  {
+   "module": "other",
+   "item": "Sample size",
+   "finding": "Sample-size sentence ('detect a 3-point difference ... power 0.8') is generic and identical in wording to another Disease Markers paper in this set (PMC9484925, periodontitis), and does not fit a survival endpoint.",
+   "status": "flag"
+  },
+  {
+   "module": "km_shape",
+   "item": "Median survival",
+   "finding": "Text states both groups 'reached the median survival time', but 2-year survival is 66.67% and 86.67% with all patients followed 2 years.",
+   "status": "flag"
+  }
+ ]
+}

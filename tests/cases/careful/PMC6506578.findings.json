@@ -1,0 +1,499 @@
+{
+  "paper": {
+    "id": "PMC6506578",
+    "citation": "Probiotics + esomeprazole in reflux esophagitis, World J Gastroenterol 2019;25:2110",
+    "status": "retracted",
+    "extraction": "careful (AI, JATS text/tables; forest plot Fig 4 and KM Fig 3 not available)"
+  },
+  "grade": {
+    "level": 0,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 0.4430413867552826,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "nothing found infeasible or implausible by the applicable checks"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": 0.4430413867552826,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 1,
+        "not_applicable": 1
+      },
+      "A.cons": {
+        "run": 30,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 1,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Relapse / Cox (treatment)",
+      "message": "With D1=22, D0=28 and HR 0.52, a Wald p cannot be below 0.0198 (LR/score: 0.019); printed 0.033.",
+      "margin": 0.22730120362361575,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Results; Fig 4",
+      "premise": "inferred"
+    },
+    {
+      "check": "A.hr_ci",
+      "tier": "info",
+      "status": "not_applicable",
+      "item": "Relapse / Cox (treatment)",
+      "message": "HR or CI not reported numerically.",
+      "source": "Results; Fig 4"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male probiotics",
+      "message": "39/66 = 59.091% matches 59.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male placebo",
+      "message": "40/64 = 62.500% matches 62.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Smoking probiotics",
+      "message": "12/66 = 18.182% matches 18.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Smoking placebo",
+      "message": "10/64 = 15.625% matches 15.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing B probiotics",
+      "message": "21/22 = 95.455% matches 95.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing C probiotics",
+      "message": "9/13 = 69.231% matches 69.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing D probiotics",
+      "message": "2/5 = 40.000% matches 40.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing B placebo",
+      "message": "20/21 = 95.238% matches 95.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing C placebo",
+      "message": "6/11 = 54.545% matches 54.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healing D placebo",
+      "message": "1/3 = 33.333% matches 33.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SIBO-neg wk8 probiotics",
+      "message": "56/66 = 84.848% matches 84.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SIBO-neg wk8 placebo",
+      "message": "39/64 = 60.938% matches 60.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SIBO-neg end probiotics",
+      "message": "44/50 = 88.000% matches 88.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SIBO-neg end placebo",
+      "message": "30/46 = 65.217% matches 65.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Healed patients (114 eligible)",
+      "message": "Subgroup n sum to overall (114).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Phase 2 completers",
+      "message": "Subgroup n sum to overall (96).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Grade distribution probiotics",
+      "message": "Subgroup n sum to overall (66).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Grade distribution placebo",
+      "message": "Subgroup n sum to overall (64).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Age",
+      "message": "Printed p 0.937 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.9336,
+          0.94312
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "BMI",
+      "message": "Printed p 0.230 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.21976,
+          0.23416
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Waist",
+      "message": "Printed p 0.874 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.86734,
+          0.88303
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "RDQ",
+      "message": "Printed p 0.244 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.23792,
+          0.24858
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "GSRS abdominal pain",
+      "message": "Printed p 0.846 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.83055,
+          0.86147
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "GSRS reflux",
+      "message": "Printed p 0.937 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.91205,
+          0.94737
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "GSRS diarrhea",
+      "message": "Printed p 0.242 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.23167,
+          0.25463
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "GSRS indigestion",
+      "message": "Printed p 0.245 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.23412,
+          0.2548
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "GSRS constipation",
+      "message": "Printed p 0.647 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.62515,
+          0.67366
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Male",
+      "message": "Printed p 0.691 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.69064,
+          0.69064
+        ],
+        "Yates": [
+          0.82716,
+          0.82716
+        ],
+        "Fisher exact": [
+          0.72223,
+          0.72223
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Smoking",
+      "message": "Printed p 0.698 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.6975,
+          0.6975
+        ],
+        "Yates": [
+          0.87701,
+          0.87701
+        ],
+        "Fisher exact": [
+          0.81611,
+          0.81611
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "SIBO-neg wk8",
+      "message": "Printed p 0.002 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.00212,
+          0.00212
+        ],
+        "Yates": [
+          0.00404,
+          0.00404
+        ],
+        "Fisher exact": [
+          0.00283,
+          0.00283
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 9 variables: p(too similar)=0.222, p(too different)=0.857",
+      "p_value": 0.4430413867552826,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.9336,
+              0.94312
+            ]
+          ],
+          [
+            "BMI",
+            "anova",
+            [
+              0.21976,
+              0.23416
+            ]
+          ],
+          [
+            "Waist",
+            "anova",
+            [
+              0.86734,
+              0.88303
+            ]
+          ],
+          [
+            "RDQ",
+            "anova",
+            [
+              0.23792,
+              0.24858
+            ]
+          ],
+          [
+            "GSRS pain",
+            "anova",
+            [
+              0.83055,
+              0.86147
+            ]
+          ],
+          [
+            "GSRS reflux",
+            "anova",
+            [
+              0.91205,
+              0.94737
+            ]
+          ],
+          [
+            "GSRS diarrhea",
+            "anova",
+            [
+              0.23167,
+              0.25463
+            ]
+          ],
+          [
+            "GSRS indigestion",
+            "anova",
+            [
+              0.23412,
+              0.2548
+            ]
+          ],
+          [
+            "GSRS constipation",
+            "anova",
+            [
+              0.62515,
+              0.67366
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

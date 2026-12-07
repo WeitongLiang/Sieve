@@ -1,0 +1,479 @@
+{
+  "paper": {
+    "id": "control_opera_nejm2017",
+    "citation": "Hauser SL et al. OPERA I/II. NEJM 2017;376:221",
+    "set": "control"
+  },
+  "grade": {
+    "level": 0,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 0,
+      "reporting_error_rate": 0.0,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 0,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": null,
+      "soft_flag_items": 0
+    },
+    "reasons": [
+      "nothing found infeasible or implausible by the applicable checks"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [],
+    "n_consistency_fail": 0,
+    "tierB_bonferroni_p": null,
+    "n_tierC_flags": 0,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 10,
+        "not_applicable": 0
+      },
+      "info.hr_ci": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "C.hr_ci": {
+        "run": 2,
+        "not_applicable": 0
+      },
+      "A.km": {
+        "run": 12,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 4,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01077.",
+      "margin": 0.01077017823843951,
+      "source": "Fig 2/Abstract",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "Wald width bound (total) satisfiable; slack 0.03333 on log scale.",
+      "margin": 0.03333357119239344,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.14995,
+        "rho_printed": 0.94628,
+        "D": 188,
+        "D1": 75,
+        "D0": 113,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9866
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.02128 on log scale.",
+      "margin": 0.02128282215100874,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.14995,
+        "rho_printed": 0.94628,
+        "D": 188,
+        "D1": 75,
+        "D0": 113,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9866
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "LR one-sided width bound satisfiable; slack 0.01667.",
+      "margin": 0.01666705248521172,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.14995,
+        "rho_printed": 0.94628,
+        "D": 188,
+        "D1": 75,
+        "D0": 113,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9866
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "With D1=75, D0=113 and HR 0.60, a Wald p cannot be below 0.00049 (LR/score: 0.000372); printed <0.001.",
+      "margin": 0.3094473685098052,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Fig 2/Abstract",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9463 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.14995,
+        "rho_printed": 0.94628,
+        "D": 188,
+        "D1": 75,
+        "D0": 113,
+        "z": 1.959964,
+        "rho_arm_printed": 0.9866
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "CDP 12 wk (pooled)",
+      "message": "Reported p <0.001 vs Wald p from HR/CI 0.000658",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Fig 2/Abstract",
+      "details": {
+        "p_wald": 0.0006575875869838654,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Ocrelizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Ocrelizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Ocrelizumab",
+      "message": "Censoring by t=96 must lie in [220, 244].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 96,
+        "R": 526,
+        "C_bounds": [
+          220,
+          244
+        ],
+        "events_by_t_bounds": [
+          57,
+          81
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Interferon beta-1a",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Interferon beta-1a",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 12 wk / Interferon beta-1a",
+      "message": "Censoring by t=96 must lie in [254, 299].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 96,
+        "R": 449,
+        "C_bounds": [
+          254,
+          299
+        ],
+        "events_by_t_bounds": [
+          81,
+          126
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01547.",
+      "margin": 0.015468011143205285,
+      "source": "Fig 2/Abstract",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "Wald width bound (total) satisfiable; slack 0.03393 on log scale.",
+      "margin": 0.03392613025273905,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.17082,
+        "rho_printed": 0.95192,
+        "D": 144,
+        "D1": 57,
+        "D0": 87,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.002786)",
+        "rho_arm_printed": 0.9951
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "Wald width bound (arm) satisfiable; slack 0.01927 on log scale.",
+      "margin": 0.019269274697447436,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.17082,
+        "rho_printed": 0.95192,
+        "D": 144,
+        "D1": 57,
+        "D0": 87,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.002786)",
+        "rho_arm_printed": 0.9951
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "LR one-sided width bound satisfiable; slack 0.01667.",
+      "margin": 0.01666705248521172,
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.17082,
+        "rho_printed": 0.95192,
+        "D": 144,
+        "D1": 57,
+        "D0": 87,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.002786)",
+        "rho_arm_printed": 0.9951
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "With D1=57, D0=87 and HR 0.60, a Wald p cannot be below 0.00231 (LR/score: 0.00184); printed 0.003.",
+      "margin": 0.17992267824244745,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Fig 2/Abstract",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9519 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Fig 2/Abstract",
+      "details": {
+        "s_printed": 0.17082,
+        "rho_printed": 0.95192,
+        "D": 144,
+        "D1": 57,
+        "D0": 87,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.002786)",
+        "rho_arm_printed": 0.9951
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "CDP 24 wk (pooled)",
+      "message": "Reported p 0.003 vs Wald p from HR/CI 0.00279",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Fig 2/Abstract",
+      "details": {
+        "p_wald": 0.0027864241874144824,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Ocrelizumab",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Ocrelizumab",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Ocrelizumab",
+      "message": "Censoring by t=96 must lie in [224, 242].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 96,
+        "R": 540,
+        "C_bounds": [
+          224,
+          242
+        ],
+        "events_by_t_bounds": [
+          45,
+          63
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_start",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Interferon beta-1a",
+      "message": "At risk at t=0 equals n.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.risk_table_monotone",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Interferon beta-1a",
+      "message": "Number at risk non-increasing.",
+      "premise": "none"
+    },
+    {
+      "check": "A.km.censoring_bounds",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP 24 wk / Interferon beta-1a",
+      "message": "Censoring by t=96 must lie in [264, 299].",
+      "assumptions": [
+        "no delayed entry",
+        "R(t) treated as number remaining after exits through t (risk-table boundary convention matters, memo 6)",
+        "ordinary KM on the same analysis population"
+      ],
+      "details": {
+        "t": 96,
+        "R": 466,
+        "C_bounds": [
+          264,
+          299
+        ],
+        "events_by_t_bounds": [
+          64,
+          99
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP12 ocrelizumab",
+      "message": "75/827 = 9.069% matches 9.1%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP12 IFN",
+      "message": "113/829 = 13.631% matches 13.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP24 ocrelizumab",
+      "message": "57/827 = 6.892% matches 6.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "CDP24 IFN",
+      "message": "87/829 = 10.495% matches 10.5%.",
+      "premise": "none"
+    }
+  ]
+}

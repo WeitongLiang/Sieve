@@ -1,0 +1,235 @@
+{
+ "paper": {
+  "id": "control_opera_nejm2017",
+  "citation": "Hauser SL et al. OPERA I/II. NEJM 2017;376:221",
+  "set": "control"
+ },
+ "endpoints": [
+  {
+   "name": "CDP 12 wk",
+   "arms": [
+    {
+     "arm": "Ocrelizumab",
+     "role": "arm1",
+     "n_randomized": 827,
+     "events": 75,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60,
+       72,
+       84,
+       96
+      ],
+      "at_risk": [
+       827,
+       795,
+       765,
+       737,
+       716,
+       702,
+       688,
+       672,
+       526
+      ]
+     },
+     "scale": "percent",
+     "landmarks": [
+      {
+       "t": 96,
+       "F": "9.8"
+      }
+     ]
+    },
+    {
+     "arm": "Interferon beta-1a",
+     "role": "arm0",
+     "n_randomized": 829,
+     "events": 113,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60,
+       72,
+       84,
+       96
+      ],
+      "at_risk": [
+       829,
+       784,
+       741,
+       696,
+       665,
+       632,
+       608,
+       583,
+       449
+      ]
+     },
+     "scale": "percent",
+     "landmarks": [
+      {
+       "t": 96,
+       "F": "15.2"
+      }
+     ]
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "CDP 12 wk (pooled)",
+     "hr": "0.60",
+     "lo": "0.45",
+     "hi": "0.81",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 2/Abstract",
+     "p_value": "<0.001",
+     "events_arm1": 75,
+     "events_arm0": 113,
+     "events_total": 188,
+     "n_arm1": 827,
+     "n_arm0": 829
+    }
+   ]
+  },
+  {
+   "name": "CDP 24 wk",
+   "arms": [
+    {
+     "arm": "Ocrelizumab",
+     "role": "arm1",
+     "n_randomized": 827,
+     "events": 57,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60,
+       72,
+       84,
+       96
+      ],
+      "at_risk": [
+       827,
+       797,
+       772,
+       748,
+       731,
+       717,
+       704,
+       688,
+       540
+      ]
+     },
+     "scale": "percent",
+     "landmarks": [
+      {
+       "t": 96,
+       "F": "7.6"
+      }
+     ]
+    },
+    {
+     "arm": "Interferon beta-1a",
+     "role": "arm0",
+     "n_randomized": 829,
+     "events": 87,
+     "risk_table": {
+      "times": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60,
+       72,
+       84,
+       96
+      ],
+      "at_risk": [
+       829,
+       785,
+       747,
+       705,
+       677,
+       644,
+       622,
+       600,
+       466
+      ]
+     },
+     "scale": "percent",
+     "landmarks": [
+      {
+       "t": 96,
+       "F": "12.0"
+      }
+     ]
+    }
+   ],
+   "hr_rows": [
+    {
+     "label": "CDP 24 wk (pooled)",
+     "hr": "0.60",
+     "lo": "0.43",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 2/Abstract",
+     "p_value": "0.003",
+     "events_arm1": 57,
+     "events_arm0": 87,
+     "events_total": 144,
+     "n_arm1": 827,
+     "n_arm0": 829
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "CDP12 ocrelizumab",
+    "num": 75,
+    "den": 827,
+    "pct": "9.1",
+    "source": "Abstract"
+   },
+   {
+    "label": "CDP12 IFN",
+    "num": 113,
+    "den": 829,
+    "pct": "13.6",
+    "source": "Abstract"
+   },
+   {
+    "label": "CDP24 ocrelizumab",
+    "num": 57,
+    "den": 827,
+    "pct": "6.9",
+    "source": "Abstract"
+   },
+   {
+    "label": "CDP24 IFN",
+    "num": 87,
+    "den": 829,
+    "pct": "10.5",
+    "source": "Abstract"
+   }
+  ]
+ }
+}

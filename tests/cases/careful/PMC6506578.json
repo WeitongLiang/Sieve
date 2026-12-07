@@ -1,0 +1,570 @@
+{
+ "paper": {
+  "id": "PMC6506578",
+  "citation": "Probiotics + esomeprazole in reflux esophagitis, World J Gastroenterol 2019;25:2110",
+  "status": "retracted",
+  "extraction": "careful (AI, JATS text/tables; forest plot Fig 4 and KM Fig 3 not available)"
+ },
+ "endpoints": [
+  {
+   "name": "Symptomatic relapse (12-wk follow-up)",
+   "hr_rows": [
+    {
+     "label": "Relapse / Cox (treatment)",
+     "partition": "Overall",
+     "hr": "0.52",
+     "p_value": "0.033",
+     "events_arm1": 22,
+     "events_arm0": 28,
+     "n_total": 96,
+     "covariates": true,
+     "source": "Results; Fig 4"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Probiotics",
+     "n_randomized": 50,
+     "events": 22
+    },
+    {
+     "arm": "Placebo",
+     "n_randomized": 46,
+     "events": 28
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Male probiotics",
+    "num": 39,
+    "den": 66,
+    "pct": "59.1"
+   },
+   {
+    "label": "Male placebo",
+    "num": 40,
+    "den": 64,
+    "pct": "62.5"
+   },
+   {
+    "label": "Smoking probiotics",
+    "num": 12,
+    "den": 66,
+    "pct": "18.2"
+   },
+   {
+    "label": "Smoking placebo",
+    "num": 10,
+    "den": 64,
+    "pct": "15.6"
+   },
+   {
+    "label": "Healing B probiotics",
+    "num": 21,
+    "den": 22,
+    "pct": "95.5"
+   },
+   {
+    "label": "Healing C probiotics",
+    "num": 9,
+    "den": 13,
+    "pct": "69.2"
+   },
+   {
+    "label": "Healing D probiotics",
+    "num": 2,
+    "den": 5,
+    "pct": "40.0"
+   },
+   {
+    "label": "Healing B placebo",
+    "num": 20,
+    "den": 21,
+    "pct": "95.2"
+   },
+   {
+    "label": "Healing C placebo",
+    "num": 6,
+    "den": 11,
+    "pct": "54.5"
+   },
+   {
+    "label": "Healing D placebo",
+    "num": 1,
+    "den": 3,
+    "pct": "33.3"
+   },
+   {
+    "label": "SIBO-neg wk8 probiotics",
+    "num": 56,
+    "den": 66,
+    "pct": "84.8"
+   },
+   {
+    "label": "SIBO-neg wk8 placebo",
+    "num": 39,
+    "den": 64,
+    "pct": "60.9"
+   },
+   {
+    "label": "SIBO-neg end probiotics",
+    "num": 44,
+    "den": 50,
+    "pct": "88.0"
+   },
+   {
+    "label": "SIBO-neg end placebo",
+    "num": 30,
+    "den": 46,
+    "pct": "65.2"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Healed patients (114 eligible)",
+    "overall": {
+     "n": 114
+    },
+    "rows": [
+     {
+      "sub": "pA",
+      "n": 26
+     },
+     {
+      "sub": "pB",
+      "n": 21
+     },
+     {
+      "sub": "pC",
+      "n": 9
+     },
+     {
+      "sub": "pD",
+      "n": 2
+     },
+     {
+      "sub": "cA",
+      "n": 29
+     },
+     {
+      "sub": "cB",
+      "n": 20
+     },
+     {
+      "sub": "cC",
+      "n": 6
+     },
+     {
+      "sub": "cD",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "label": "Phase 2 completers",
+    "overall": {
+     "n": 96
+    },
+    "rows": [
+     {
+      "sub": "probiotics",
+      "n": 50
+     },
+     {
+      "sub": "placebo",
+      "n": 46
+     }
+    ]
+   },
+   {
+    "label": "Grade distribution probiotics",
+    "overall": {
+     "n": 66
+    },
+    "rows": [
+     {
+      "sub": "A",
+      "n": 26
+     },
+     {
+      "sub": "B",
+      "n": 22
+     },
+     {
+      "sub": "C",
+      "n": 13
+     },
+     {
+      "sub": "D",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "label": "Grade distribution placebo",
+    "overall": {
+     "n": 64
+    },
+    "rows": [
+     {
+      "sub": "A",
+      "n": 29
+     },
+     {
+      "sub": "B",
+      "n": 21
+     },
+     {
+      "sub": "C",
+      "n": 11
+     },
+     {
+      "sub": "D",
+      "n": 3
+     }
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "label": "Age",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "41.76",
+      "sd": "9.38",
+      "n": 66
+     },
+     {
+      "mean": "41.89",
+      "sd": "9.75",
+      "n": 64
+     }
+    ],
+    "p": "0.937"
+   },
+   {
+    "label": "BMI",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "24.61",
+      "sd": "3.51",
+      "n": 66
+     },
+     {
+      "mean": "23.90",
+      "sd": "3.14",
+      "n": 64
+     }
+    ],
+    "p": "0.230"
+   },
+   {
+    "label": "Waist",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "78.68",
+      "sd": "5.03",
+      "n": 66
+     },
+     {
+      "mean": "78.84",
+      "sd": "6.49",
+      "n": 64
+     }
+    ],
+    "p": "0.874"
+   },
+   {
+    "label": "RDQ",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "19.41",
+      "sd": "4.23",
+      "n": 66
+     },
+     {
+      "mean": "18.44",
+      "sd": "5.17",
+      "n": 64
+     }
+    ],
+    "p": "0.244"
+   },
+   {
+    "label": "GSRS abdominal pain",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "6.38",
+      "sd": "2.64",
+      "n": 66
+     },
+     {
+      "mean": "6.48",
+      "sd": "3.20",
+      "n": 64
+     }
+    ],
+    "p": "0.846"
+   },
+   {
+    "label": "GSRS reflux",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "10.35",
+      "sd": "2.48",
+      "n": 66
+     },
+     {
+      "mean": "10.31",
+      "sd": "2.68",
+      "n": 64
+     }
+    ],
+    "p": "0.937"
+   },
+   {
+    "label": "GSRS diarrhea",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "6.44",
+      "sd": "1.97",
+      "n": 66
+     },
+     {
+      "mean": "6.89",
+      "sd": "2.39",
+      "n": 64
+     }
+    ],
+    "p": "0.242"
+   },
+   {
+    "label": "GSRS indigestion",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "7.53",
+      "sd": "2.67",
+      "n": 66
+     },
+     {
+      "mean": "7.03",
+      "sd": "2.17",
+      "n": 64
+     }
+    ],
+    "p": "0.245"
+   },
+   {
+    "label": "GSRS constipation",
+    "type": "t",
+    "groups": [
+     {
+      "mean": "5.48",
+      "sd": "1.28",
+      "n": 66
+     },
+     {
+      "mean": "5.34",
+      "sd": "2.13",
+      "n": 64
+     }
+    ],
+    "p": "0.647"
+   },
+   {
+    "label": "Male",
+    "type": "chi2",
+    "table": [
+     [
+      39,
+      27
+     ],
+     [
+      40,
+      24
+     ]
+    ],
+    "p": "0.691"
+   },
+   {
+    "label": "Smoking",
+    "type": "chi2",
+    "table": [
+     [
+      12,
+      54
+     ],
+     [
+      10,
+      54
+     ]
+    ],
+    "p": "0.698"
+   },
+   {
+    "label": "SIBO-neg wk8",
+    "type": "chi2",
+    "table": [
+     [
+      56,
+      10
+     ],
+     [
+      39,
+      25
+     ]
+    ],
+    "p": "0.002"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Probiotics",
+   "Placebo"
+  ],
+  "n": [
+   66,
+   64
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "41.76",
+      "sd": "9.38"
+     },
+     {
+      "mean": "41.89",
+      "sd": "9.75"
+     }
+    ]
+   },
+   {
+    "name": "BMI",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "24.61",
+      "sd": "3.51"
+     },
+     {
+      "mean": "23.90",
+      "sd": "3.14"
+     }
+    ]
+   },
+   {
+    "name": "Waist",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "78.68",
+      "sd": "5.03"
+     },
+     {
+      "mean": "78.84",
+      "sd": "6.49"
+     }
+    ]
+   },
+   {
+    "name": "RDQ",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "19.41",
+      "sd": "4.23"
+     },
+     {
+      "mean": "18.44",
+      "sd": "5.17"
+     }
+    ]
+   },
+   {
+    "name": "GSRS pain",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "6.38",
+      "sd": "2.64"
+     },
+     {
+      "mean": "6.48",
+      "sd": "3.20"
+     }
+    ]
+   },
+   {
+    "name": "GSRS reflux",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "10.35",
+      "sd": "2.48"
+     },
+     {
+      "mean": "10.31",
+      "sd": "2.68"
+     }
+    ]
+   },
+   {
+    "name": "GSRS diarrhea",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "6.44",
+      "sd": "1.97"
+     },
+     {
+      "mean": "6.89",
+      "sd": "2.39"
+     }
+    ]
+   },
+   {
+    "name": "GSRS indigestion",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "7.53",
+      "sd": "2.67"
+     },
+     {
+      "mean": "7.03",
+      "sd": "2.17"
+     }
+    ]
+   },
+   {
+    "name": "GSRS constipation",
+    "type": "continuous",
+    "values": [
+     {
+      "mean": "5.48",
+      "sd": "1.28"
+     },
+     {
+      "mean": "5.34",
+      "sd": "2.13"
+     }
+    ]
+   }
+  ]
+ }
+}

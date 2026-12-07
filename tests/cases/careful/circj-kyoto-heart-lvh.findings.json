@@ -1,0 +1,5328 @@
+{
+  "paper": {
+    "id": "circj-kyoto-heart-lvh",
+    "doi": "10.1253/circj.cj-11-0059",
+    "citation": "Shiraishi J et al. Circ J 2011;75:806 (KYOTO HEART sub-analysis)",
+    "status": "retracted",
+    "extraction": "careful (AI, from PDF text; Table 1, Table 2, Fig 1, Fig 5)",
+    "notes": "Forest-plot HRs adjusted for 9 covariates (width bounds still apply, memo 2.3); LVH subgroups are post-randomisation-free baseline strata."
+  },
+  "grade": {
+    "level": 2,
+    "calibrated": false,
+    "level_meaning": "priority for human review (provisional thresholds); not a probability of misconduct",
+    "axes": {
+      "reporting_errors": 16,
+      "reporting_error_rate": 0.124,
+      "outcome_incompatible_items": 0,
+      "inferred_premise_items": 9,
+      "cannot_determine": 0,
+      "rarity_bonferroni_p": 1.4743633869329642e-08,
+      "soft_flag_items": 2
+    },
+    "reasons": [
+      "Tier-B Bonferroni p = 1.5e-08",
+      "also 9 item(s) infeasible under an inferred premise"
+    ],
+    "outcome_tierA_items": [],
+    "inferred_premise_items": [
+      "All cause mortality / LVH+",
+      "All cause mortality / LVH-",
+      "Angina pectoris / LVH-",
+      "Combined CV event / LVH-",
+      "Dialysis or doubling creatinine / LVH+",
+      "Lower limb arterial obstruction / LVH-",
+      "Primary endpoint / LVH+",
+      "Primary endpoint / LVH-",
+      "Stroke / LVH-"
+    ],
+    "n_consistency_fail": 16,
+    "tierB_bonferroni_p": 1.4743633869329642e-08,
+    "n_tierC_flags": 2,
+    "coverage": {
+      "A.hr_ci": {
+        "run": 102,
+        "not_applicable": 0
+      },
+      "info.hr_ci": {
+        "run": 31,
+        "not_applicable": 0
+      },
+      "C.hr_ci": {
+        "run": 26,
+        "not_applicable": 0
+      },
+      "B.subgroup_underdispersion": {
+        "run": 10,
+        "not_applicable": 0
+      },
+      "A.cons": {
+        "run": 129,
+        "not_applicable": 0
+      },
+      "B.cons": {
+        "run": 1,
+        "not_applicable": 0
+      },
+      "B.t1": {
+        "run": 3,
+        "not_applicable": 0
+      }
+    }
+  },
+  "findings": [
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.02126.",
+      "margin": 0.02125613539542237,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.06413 on log scale.",
+      "margin": 0.06413196992716585,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.24094,
+        "rho_printed": 0.91873,
+        "D": 75,
+        "D1": 23,
+        "D0": 52,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.0009192)",
+        "rho_arm_printed": 1.0802
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Primary endpoint / LVH+",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 0.96940 < required 0.98162.",
+      "margin": -0.012218833036240606,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.24094,
+        "rho_printed": 0.91873,
+        "D": 75,
+        "D1": 23,
+        "D0": 52,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.0009192)",
+        "rho_arm_printed": 1.0802
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.02222.",
+      "margin": 0.022223136784710218,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.24094,
+        "rho_printed": 0.91873,
+        "D": 75,
+        "D1": 23,
+        "D0": 52,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.0009192)",
+        "rho_arm_printed": 1.0802
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Primary endpoint / LVH+",
+      "message": "With D1=23, D0=52 and HR 0.45, a Wald p cannot be below 0.00122 (LR/score: 0.000455); printed 0.00097.",
+      "margin": -0.09863389040837374,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9187 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.24094,
+        "rho_printed": 0.91873,
+        "D": 75,
+        "D1": 23,
+        "D0": 52,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.0009192)",
+        "rho_arm_printed": 1.0802
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH+",
+      "message": "Reported p 0.00097 vs Wald p from HR/CI 0.000919",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.0009192036652110325,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00547.",
+      "margin": 0.005467251292005981,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.01237 on log scale.",
+      "margin": 0.012365839917478194,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      },
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.wald_width_arm",
+      "tier": "C",
+      "status": "flag",
+      "item": "Primary endpoint / LVH-",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 0.62643 < required 0.63446. [Wald only; standard LR interval not excluded]",
+      "margin": -0.008033105856968925,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval"
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.00618.",
+      "margin": 0.006182919958739097,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      },
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.method_dependent",
+      "tier": "C",
+      "status": "flag",
+      "item": "Primary endpoint / LVH-",
+      "message": "Fails under Wald but not under standard LR: incompatibility depends on the CI construction; check Methods/SMP for profile-likelihood CIs.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Primary endpoint / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.081 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Primary endpoint / LVH-",
+      "message": "With D1=61, D0=102 and HR 0.59, a Wald p cannot be below 0.000925 (LR/score: 0.00062); printed 0.00042.",
+      "margin": -0.33763749999141934,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0125 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.15568,
+        "rho_printed": 1.01251,
+        "D": 163,
+        "D1": 61,
+        "D0": 102,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0809
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH-",
+      "message": "Reported p 0.00042 vs Wald p from HR/CI 0.000701",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.000701007283072208,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Primary endpoint / LVH",
+      "message": "Q=0.89166 on 1 df (lower-tail p=0.655 at printed values); max-p over rounding cells = 0.7019 (Q <= 1.083)",
+      "p_value": 0.7019417301891248,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.8916635270132449,
+        "Q_sup": 1.0828616343567083,
+        "df": 1,
+        "p_printed": 0.6549730942971955
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01553.",
+      "margin": 0.015534851538788308,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.05782 on log scale.",
+      "margin": 0.0578211180869217,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44538,
+        "rho_printed": 0.96025,
+        "D": 21,
+        "D1": 8,
+        "D0": 13,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2831)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00716 on log scale.",
+      "margin": 0.007164921198793639,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44538,
+        "rho_printed": 0.96025,
+        "D": 21,
+        "D1": 8,
+        "D0": 13,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2831)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.01613.",
+      "margin": 0.016129381929883613,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44538,
+        "rho_printed": 0.96025,
+        "D": 21,
+        "D1": 8,
+        "D0": 13,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2831)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Stroke / LVH+",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.018 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44538,
+        "rho_printed": 0.96025,
+        "D": 21,
+        "D1": 8,
+        "D0": 13,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2831)",
+        "rho_arm_printed": 1.018
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "With D1=8, D0=13 and HR 0.62, a Wald p cannot be below 0.279 (LR/score: 0.265); printed 0.28097.",
+      "margin": 0.0025584550515322523,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9602 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44538,
+        "rho_printed": 0.96025,
+        "D": 21,
+        "D1": 8,
+        "D0": 13,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2831)",
+        "rho_arm_printed": 1.018
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Stroke / LVH+",
+      "message": "Reported p 0.28097 vs Wald p from HR/CI 0.283",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.2831248842751477,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01395.",
+      "margin": 0.013954838679447912,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.05771 on log scale.",
+      "margin": 0.057711825527128946,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29173,
+        "rho_printed": 0.93999,
+        "D": 50,
+        "D1": 17,
+        "D0": 33,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.02099)",
+        "rho_arm_printed": 1.0472
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Stroke / LVH-",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 1.16643 < required 1.17026.",
+      "margin": -0.003823221522660125,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29173,
+        "rho_printed": 0.93999,
+        "D": 50,
+        "D1": 17,
+        "D0": 33,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.02099)",
+        "rho_arm_printed": 1.0472
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01961.",
+      "margin": 0.019608471388376292,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29173,
+        "rho_printed": 0.93999,
+        "D": 50,
+        "D1": 17,
+        "D0": 33,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.02099)",
+        "rho_arm_printed": 1.0472
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Stroke / LVH-",
+      "message": "With D1=17, D0=33 and HR 0.51, a Wald p cannot be below 0.0221 (LR/score: 0.0157); printed 0.01904.",
+      "margin": -0.06482871285780506,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Stroke / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9400 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29173,
+        "rho_printed": 0.93999,
+        "D": 50,
+        "D1": 17,
+        "D0": 33,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.02099)",
+        "rho_arm_printed": 1.0472
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Stroke / LVH-",
+      "message": "Reported p 0.01904 vs Wald p from HR/CI 0.021",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.020993437808043414,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Stroke / LVH",
+      "message": "Q=0.13457 on 1 df (lower-tail p=0.2863 at printed values); max-p over rounding cells = 0.3156 (Q <= 0.1652)",
+      "p_value": 0.3156146022952324,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.1345670413261559,
+        "Q_sup": 0.16523102741420298,
+        "df": 1,
+        "p_printed": 0.2862570107578152
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01325.",
+      "margin": 0.013245807723488268,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.43102 on log scale.",
+      "margin": 0.4310214116055453,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      },
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.wald_width_arm",
+      "tier": "C",
+      "status": "flag",
+      "item": "Angina pectoris / LVH+",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 2.18407 < required 2.19131. [Wald only; standard LR interval not excluded]",
+      "margin": -0.00723985868274557,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval"
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.04001.",
+      "margin": 0.04000533461369926,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      },
+      "premise": "none"
+    },
+    {
+      "check": "C.hr_ci.method_dependent",
+      "tier": "C",
+      "status": "flag",
+      "item": "Angina pectoris / LVH+",
+      "message": "Fails under Wald but not under standard LR: incompatibility depends on the CI construction; check Methods/SMP for profile-likelihood CIs.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      },
+      "evidence": "soft"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Angina pectoris / LVH+",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.068 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "C.hr_ci.p_floor",
+      "tier": "C",
+      "status": "flag",
+      "item": "Angina pectoris / LVH+",
+      "message": "With D1=4, D0=16 and HR 0.25, a Wald p cannot be below 0.0119 (LR/score: 0.00166); printed 0.00782. [test not known to be Wald]",
+      "margin": -0.18092601987806156,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "evidence": "soft"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.6836 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.54089,
+        "rho_printed": 0.68361,
+        "D": 20,
+        "D1": 4,
+        "D0": 16,
+        "z": 1.959964,
+        "rho_arm_printed": 1.0681
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH+",
+      "message": "Reported p 0.00782 vs Wald p from HR/CI 0.0104",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.010378070471804612,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01161.",
+      "margin": 0.011611464063894628,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.02381 on log scale.",
+      "margin": 0.023814137985549655,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29628,
+        "rho_printed": 0.99057,
+        "D": 46,
+        "D1": 18,
+        "D0": 28,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.132)",
+        "rho_arm_printed": 1.0397
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Angina pectoris / LVH-",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 1.17974 < required 1.18425.",
+      "margin": -0.0045076424397543224,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29628,
+        "rho_printed": 0.99057,
+        "D": 46,
+        "D1": 18,
+        "D0": 28,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.132)",
+        "rho_arm_printed": 1.0397
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01563.",
+      "margin": 0.01562531790308086,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29628,
+        "rho_printed": 0.99057,
+        "D": 46,
+        "D1": 18,
+        "D0": 28,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.132)",
+        "rho_arm_printed": 1.0397
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Angina pectoris / LVH-",
+      "message": "With D1=18, D0=28 and HR 0.64, a Wald p cannot be below 0.133 (LR/score: 0.124); printed 0.12844.",
+      "margin": -0.014439784744282346,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9906 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.29628,
+        "rho_printed": 0.99057,
+        "D": 46,
+        "D1": 18,
+        "D0": 28,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.132)",
+        "rho_arm_printed": 1.0397
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH-",
+      "message": "Reported p 0.12844 vs Wald p from HR/CI 0.132",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.1319953463048238,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Angina pectoris / LVH",
+      "message": "Q=2.32316 on 1 df (lower-tail p=0.8725 at printed values); max-p over rounding cells = 0.8928 (Q <= 2.595)",
+      "p_value": 0.8927894564066537,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 2.3231582786545975,
+        "Q_sup": 2.594865453667537,
+        "df": 1,
+        "p_printed": 0.8725390004723093
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.05001.",
+      "margin": 0.05001042057466143,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 1.17092 on log scale.",
+      "margin": 1.1709184833975521,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 1.13781,
+        "rho_printed": 0.51495,
+        "D": 6,
+        "D1": 1,
+        "D0": 5,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1572)",
+        "rho_arm_printed": 0.9269
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.07746 on log scale.",
+      "margin": 0.07746032271324843,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 1.13781,
+        "rho_printed": 0.51495,
+        "D": 6,
+        "D1": 1,
+        "D0": 5,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1572)",
+        "rho_arm_printed": 0.9269
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.05001.",
+      "margin": 0.05001042057466143,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 1.13781,
+        "rho_printed": 0.51495,
+        "D": 6,
+        "D1": 1,
+        "D0": 5,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1572)",
+        "rho_arm_printed": 0.9269
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "With D1=1, D0=5 and HR 0.20, a Wald p cannot be below 0.136 (LR/score: 0.0453); printed 0.17069.",
+      "margin": 0.09991300432687636,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.5150 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 1.13781,
+        "rho_printed": 0.51495,
+        "D": 6,
+        "D1": 1,
+        "D0": 5,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1572)",
+        "rho_arm_printed": 0.9269
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH+",
+      "message": "Reported p 0.17069 vs Wald p from HR/CI 0.157",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.15721472544609938,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01010.",
+      "margin": 0.010101095986503897,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.01367 on log scale.",
+      "margin": 0.013665609984715221,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.57682,
+        "rho_printed": 1.00182,
+        "D": 12,
+        "D1": 6,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9861)",
+        "rho_arm_printed": 1.0018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.01367 on log scale.",
+      "margin": 0.013665609984715221,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.57682,
+        "rho_printed": 1.00182,
+        "D": 12,
+        "D1": 6,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9861)",
+        "rho_arm_printed": 1.0018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.00683.",
+      "margin": 0.006832804992357531,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.57682,
+        "rho_printed": 1.00182,
+        "D": 12,
+        "D1": 6,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9861)",
+        "rho_arm_printed": 1.0018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Acute MI / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.002 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.57682,
+        "rho_printed": 1.00182,
+        "D": 12,
+        "D1": 6,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9861)",
+        "rho_arm_printed": 1.0018
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "With D1=6, D0=6 and HR 0.99, a Wald p cannot be below 0.979 (LR/score: 0.979); printed 0.98608.",
+      "margin": 0.003080341802769494,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0018 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.57682,
+        "rho_printed": 1.00182,
+        "D": 12,
+        "D1": 6,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9861)",
+        "rho_arm_printed": 1.0018
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH-",
+      "message": "Reported p 0.98608 vs Wald p from HR/CI 0.986",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.9860987227656333,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Acute MI / LVH",
+      "message": "Q=1.57191 on 1 df (lower-tail p=0.7901 at printed values); max-p over rounding cells = 0.8175 (Q <= 1.777)",
+      "p_value": 0.8175204810177787,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 1.5719104711903138,
+        "Q_sup": 1.777313829154464,
+        "df": 1,
+        "p_printed": 0.7900702162207164
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.02174.",
+      "margin": 0.02173998663640586,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.16263 on log scale.",
+      "margin": 0.16262506678177524,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.53639,
+        "rho_printed": 0.86892,
+        "D": 16,
+        "D1": 5,
+        "D0": 11,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1477)",
+        "rho_arm_printed": 1.0111
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00834 on log scale.",
+      "margin": 0.008337133226129279,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.53639,
+        "rho_printed": 0.86892,
+        "D": 16,
+        "D1": 5,
+        "D0": 11,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1477)",
+        "rho_arm_printed": 1.0111
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.02174.",
+      "margin": 0.02173998663640586,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.53639,
+        "rho_printed": 0.86892,
+        "D": 16,
+        "D1": 5,
+        "D0": 11,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1477)",
+        "rho_arm_printed": 1.0111
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Heart failure / LVH+",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.011 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.53639,
+        "rho_printed": 0.86892,
+        "D": 16,
+        "D1": 5,
+        "D0": 11,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1477)",
+        "rho_arm_printed": 1.0111
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "With D1=5, D0=11 and HR 0.46, a Wald p cannot be below 0.144 (LR/score: 0.115); printed 0.14952.",
+      "margin": 0.01546573082932408,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8689 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.53639,
+        "rho_printed": 0.86892,
+        "D": 16,
+        "D1": 5,
+        "D0": 11,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1477)",
+        "rho_arm_printed": 1.0111
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH+",
+      "message": "Reported p 0.14952 vs Wald p from HR/CI 0.148",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.14770224087717976,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.07800 on log scale.",
+      "margin": 0.0779991021941766,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44063,
+        "rho_printed": 0.93648,
+        "D": 22,
+        "D1": 8,
+        "D0": 14,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2021)",
+        "rho_arm_printed": 1.0117
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.01214 on log scale.",
+      "margin": 0.012139618189153989,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44063,
+        "rho_printed": 0.93648,
+        "D": 22,
+        "D1": 8,
+        "D0": 14,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2021)",
+        "rho_arm_printed": 1.0117
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01754.",
+      "margin": 0.017544309650909473,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44063,
+        "rho_printed": 0.93648,
+        "D": 22,
+        "D1": 8,
+        "D0": 14,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2021)",
+        "rho_arm_printed": 1.0117
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Heart failure / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.012 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44063,
+        "rho_printed": 0.93648,
+        "D": 22,
+        "D1": 8,
+        "D0": 14,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2021)",
+        "rho_arm_printed": 1.0117
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "With D1=8, D0=14 and HR 0.57, a Wald p cannot be below 0.198 (LR/score: 0.181); printed 0.20277.",
+      "margin": 0.011052653060076353,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9365 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.44063,
+        "rho_printed": 0.93648,
+        "D": 22,
+        "D1": 8,
+        "D0": 14,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2021)",
+        "rho_arm_printed": 1.0117
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH-",
+      "message": "Reported p 0.20277 vs Wald p from HR/CI 0.202",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.20205137103766013,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Heart failure / LVH",
+      "message": "Q=0.09540 on 1 df (lower-tail p=0.2426 at printed values); max-p over rounding cells = 0.268 (Q <= 0.1173)",
+      "p_value": 0.26803207749950597,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.0954035094722486,
+        "Q_sup": 0.11731236920940546,
+        "df": 1,
+        "p_printed": 0.24258306989449877
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00803.",
+      "margin": 0.008029047012368735,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.00327 on log scale.",
+      "margin": 0.0032670900196194452,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.70858,
+        "rho_printed": 0.99585,
+        "D": 8,
+        "D1": 4,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9888)",
+        "rho_arm_printed": 0.9959
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00327 on log scale.",
+      "margin": 0.0032670900196194452,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.70858,
+        "rho_printed": 0.99585,
+        "D": 8,
+        "D1": 4,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9888)",
+        "rho_arm_printed": 0.9959
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.00163.",
+      "margin": 0.0016335450098099516,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.70858,
+        "rho_printed": 0.99585,
+        "D": 8,
+        "D1": 4,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9888)",
+        "rho_arm_printed": 0.9959
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "With D1=4, D0=4 and HR 1.01, a Wald p cannot be below 0.983 (LR/score: 0.983); printed 0.98886.",
+      "margin": 0.0024945876004553794,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9959 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.70858,
+        "rho_printed": 0.99585,
+        "D": 8,
+        "D1": 4,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.9888)",
+        "rho_arm_printed": 0.9959
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH+",
+      "message": "Reported p 0.98886 vs Wald p from HR/CI 0.989",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.9887959405621249,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00946.",
+      "margin": 0.009460365283577021,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.00432 on log scale.",
+      "margin": 0.0043237720087265785,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.51295,
+        "rho_printed": 1.01349,
+        "D": 15,
+        "D1": 7,
+        "D0": 8,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.786)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 2.02857 < required 2.02876.",
+      "margin": -0.0001895939043699002,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.51295,
+        "rho_printed": 1.01349,
+        "D": 15,
+        "D1": 7,
+        "D0": 8,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.786)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.00432.",
+      "margin": 0.0043237720087268006,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.51295,
+        "rho_printed": 1.01349,
+        "D": 15,
+        "D1": 7,
+        "D0": 8,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.786)",
+        "rho_arm_printed": 1.018
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "With D1=7, D0=8 and HR 0.87, a Wald p cannot be below 0.779 (LR/score: 0.779); printed 0.78492.",
+      "margin": 0.0031170906904832174,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0135 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.51295,
+        "rho_printed": 1.01349,
+        "D": 15,
+        "D1": 7,
+        "D0": 8,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.786)",
+        "rho_arm_printed": 1.018
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH-",
+      "message": "Reported p 0.78492 vs Wald p from HR/CI 0.786",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.7860123451399605,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction / LVH",
+      "message": "Q=0.02910 on 1 df (lower-tail p=0.1354 at printed values); max-p over rounding cells = 0.1462 (Q <= 0.03396)",
+      "p_value": 0.14620674778839363,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.02909605971038424,
+        "Q_sup": 0.03395937714154357,
+        "df": 1,
+        "p_printed": 0.1354425711389827
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01297.",
+      "margin": 0.012966377318418099,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.19262 on log scale.",
+      "margin": 0.19262080038643736,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.87235,
+        "rho_printed": 0.87605,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.4402)",
+        "rho_arm_printed": 0.9856
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 3.39323 < required 3.39476.",
+      "margin": -0.0015286176052042855,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.87235,
+        "rho_printed": 0.87605,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.4402)",
+        "rho_arm_printed": 0.9856
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.01961.",
+      "margin": 0.019608471388376292,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.87235,
+        "rho_printed": 0.87605,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.4402)",
+        "rho_arm_printed": 0.9856
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "With D1=2, D0=4 and HR 0.51, a Wald p cannot be below 0.43 (LR/score: 0.403); printed 0.44675.",
+      "margin": 0.01642162517085916,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.8760 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.87235,
+        "rho_printed": 0.87605,
+        "D": 6,
+        "D1": 2,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.4402)",
+        "rho_arm_printed": 0.9856
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH+",
+      "message": "Reported p 0.44675 vs Wald p from HR/CI 0.44",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.440188521497034,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00668.",
+      "margin": 0.006684804330839067,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.23259 on log scale.",
+      "margin": 0.23259363807380318,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.59985,
+        "rho_printed": 0.79404,
+        "D": 14,
+        "D1": 4,
+        "D0": 10,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1266)",
+        "rho_arm_printed": 0.9727
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00882 on log scale.",
+      "margin": 0.008822611612841147,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.59985,
+        "rho_printed": 0.79404,
+        "D": 14,
+        "D1": 4,
+        "D0": 10,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1266)",
+        "rho_arm_printed": 0.9727
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.02500.",
+      "margin": 0.025001302205417297,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.59985,
+        "rho_printed": 0.79404,
+        "D": 14,
+        "D1": 4,
+        "D0": 10,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1266)",
+        "rho_arm_printed": 0.9727
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "With D1=4, D0=10 and HR 0.40, a Wald p cannot be below 0.116 (LR/score: 0.0823); printed 0.13579.",
+      "margin": 0.06694042118133059,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7940 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.59985,
+        "rho_printed": 0.79404,
+        "D": 14,
+        "D1": 4,
+        "D0": 10,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1266)",
+        "rho_arm_printed": 0.9727
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH-",
+      "message": "Reported p 0.13579 vs Wald p from HR/CI 0.127",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.1266295456931772,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine / LVH",
+      "message": "Q=0.05266 on 1 df (lower-tail p=0.1815 at printed values); max-p over rounding cells = 0.2012 (Q <= 0.06501)",
+      "p_value": 0.20124940246986966,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.05266063304572458,
+        "Q_sup": 0.06500684385460148,
+        "df": 1,
+        "p_printed": 0.18150339584218175
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00731.",
+      "margin": 0.0073050301192877365,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.04009 on log scale.",
+      "margin": 0.04009246105438713,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.75816,
+        "rho_printed": 0.99413,
+        "D": 7,
+        "D1": 3,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6913)",
+        "rho_arm_printed": 1.0148
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00939 on log scale.",
+      "margin": 0.009385039675355866,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.75816,
+        "rho_printed": 0.99413,
+        "D": 7,
+        "D1": 3,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6913)",
+        "rho_arm_printed": 1.0148
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01351.",
+      "margin": 0.013513719166722837,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.75816,
+        "rho_printed": 0.99413,
+        "D": 7,
+        "D1": 3,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6913)",
+        "rho_arm_printed": 1.0148
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.015 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.75816,
+        "rho_printed": 0.99413,
+        "D": 7,
+        "D1": 3,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6913)",
+        "rho_arm_printed": 1.0148
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "With D1=3, D0=4 and HR 0.74, a Wald p cannot be below 0.687 (LR/score: 0.684); printed 0.68824.",
+      "margin": 0.0008729198529039571,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9941 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.75816,
+        "rho_printed": 0.99413,
+        "D": 7,
+        "D1": 3,
+        "D0": 4,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.6913)",
+        "rho_arm_printed": 1.0148
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm / LVH-",
+      "message": "Reported p 0.68824 vs Wald p from HR/CI 0.691",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.6912539721933748,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00931.",
+      "margin": 0.009313424103583934,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.38218 on log scale.",
+      "margin": 0.38217756830487093,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.39298,
+        "rho_printed": 0.6167,
+        "D": 42,
+        "D1": 10,
+        "D0": 32,
+        "z": 1.959964,
+        "rho_arm_printed": 0.8499
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.17176 on log scale.",
+      "margin": 0.17176477733656448,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.39298,
+        "rho_printed": 0.6167,
+        "D": 42,
+        "D1": 10,
+        "D0": 32,
+        "z": 1.959964,
+        "rho_arm_printed": 0.8499
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.04001.",
+      "margin": 0.04000533461369926,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.39298,
+        "rho_printed": 0.6167,
+        "D": 42,
+        "D1": 10,
+        "D0": 32,
+        "z": 1.959964,
+        "rho_arm_printed": 0.8499
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "With D1=10, D0=32 and HR 0.25, a Wald p cannot be below 0.000103 (LR/score: 5.17e-06); printed 0.00015.",
+      "margin": 0.17550552150420257,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.6167 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.39298,
+        "rho_printed": 0.6167,
+        "D": 42,
+        "D1": 10,
+        "D0": 32,
+        "z": 1.959964,
+        "rho_arm_printed": 0.8499
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH+",
+      "message": "Reported p 0.00015 vs Wald p from HR/CI 0.000419",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.0004192423936832945,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.01151.",
+      "margin": 0.01150531741893085,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.02872 on log scale.",
+      "margin": 0.028718355110988636,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.97025,
+        "D": 80,
+        "D1": 32,
+        "D0": 48,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1479)",
+        "rho_arm_printed": 1.0107
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.01064 on log scale.",
+      "margin": 0.01064382382899165,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.97025,
+        "D": 80,
+        "D1": 32,
+        "D0": 48,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1479)",
+        "rho_arm_printed": 1.0107
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01389.",
+      "margin": 0.013889112160667128,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.97025,
+        "D": 80,
+        "D1": 32,
+        "D0": 48,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1479)",
+        "rho_arm_printed": 1.0107
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Combined CV event / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.011 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.97025,
+        "D": 80,
+        "D1": 32,
+        "D0": 48,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1479)",
+        "rho_arm_printed": 1.0107
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Combined CV event / LVH-",
+      "message": "With D1=32, D0=48 and HR 0.72, a Wald p cannot be below 0.142 (LR/score: 0.134); printed 0.13601.",
+      "margin": -0.01738581662064357,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9703 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.22701,
+        "rho_printed": 0.97025,
+        "D": 80,
+        "D1": 32,
+        "D0": 48,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1479)",
+        "rho_arm_printed": 1.0107
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH-",
+      "message": "Reported p 0.13601 vs Wald p from HR/CI 0.148",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.14786906648538078,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Combined CV event / LVH",
+      "message": "Q=5.43259 on 1 df (lower-tail p=0.9802 at printed values); max-p over rounding cells = 0.9861 (Q <= 6.055)",
+      "p_value": 0.9861338542878564,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 5.432587023631079,
+        "Q_sup": 6.055105667854798,
+        "df": 1,
+        "p_printed": 0.9802356209001482
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00878.",
+      "margin": 0.008781689022713757,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.01012 on log scale.",
+      "margin": 0.01011506734999057,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.43778,
+        "rho_printed": 0.99389,
+        "D": 21,
+        "D1": 9,
+        "D0": 12,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.5307)",
+        "rho_arm_printed": 1.0146
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "All cause mortality / LVH+",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 1.72091 < required 1.72853.",
+      "margin": -0.007613870649312515,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.43778,
+        "rho_printed": 0.99389,
+        "D": 21,
+        "D1": 9,
+        "D0": 12,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.5307)",
+        "rho_arm_printed": 1.0146
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.00506.",
+      "margin": 0.005057533674995174,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.43778,
+        "rho_printed": 0.99389,
+        "D": 21,
+        "D1": 9,
+        "D0": 12,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.5307)",
+        "rho_arm_printed": 1.0146
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "With D1=9, D0=12 and HR 0.76, a Wald p cannot be below 0.524 (LR/score: 0.52); printed 0.53404.",
+      "margin": 0.008322970206796818,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9939 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.43778,
+        "rho_printed": 0.99389,
+        "D": 21,
+        "D1": 9,
+        "D0": 12,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.5307)",
+        "rho_arm_printed": 1.0146
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH+",
+      "message": "Reported p 0.53404 vs Wald p from HR/CI 0.531",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.5307315117738616,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00580.",
+      "margin": 0.0057952614359153,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.02929 on log scale.",
+      "margin": 0.029287569930442237,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.35564,
+        "rho_printed": 0.95836,
+        "D": 33,
+        "D1": 13,
+        "D0": 20,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2258)",
+        "rho_arm_printed": 1.0035
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "All cause mortality / LVH-",
+      "message": "CI too narrow for the reported events (arm bound): max feasible log-width 1.39403 < required 1.39652.",
+      "margin": -0.0024926176588246918,
+      "assumptions": [
+        "95% interval with z=1.95996",
+        "unweighted, unpenalized Cox fit; model-based variance",
+        "closed two-sided rounding cells of the printed digits",
+        "log-Wald interval",
+        "PREMISE INFERRED, not stated: CI method taken as Wald because it is symmetric on the log scale and the printed p equals the Wald p implied by the CI. Under a profile-likelihood CI this row is not excluded."
+      ],
+      "alternative_explanations": [
+        "fewer events than printed in the analysis",
+        "robust or other variance estimator",
+        "transcription error in CI or counts"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.35564,
+        "rho_printed": 0.95836,
+        "D": 33,
+        "D1": 13,
+        "D0": 20,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2258)",
+        "rho_arm_printed": 1.0035
+      },
+      "premise": "inferred",
+      "evidence": "T1c-inferred"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.01464.",
+      "margin": 0.01464378496522123,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.35564,
+        "rho_printed": 0.95836,
+        "D": 33,
+        "D1": 13,
+        "D0": 20,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2258)",
+        "rho_arm_printed": 1.0035
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "With D1=13, D0=20 and HR 0.65, a Wald p cannot be below 0.218 (LR/score: 0.208); printed 0.23347.",
+      "margin": 0.02902764237495433,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.9584 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.35564,
+        "rho_printed": 0.95836,
+        "D": 33,
+        "D1": 13,
+        "D0": 20,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.2258)",
+        "rho_arm_printed": 1.0035
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH-",
+      "message": "Reported p 0.23347 vs Wald p from HR/CI 0.226",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.2257823353702899,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "All cause mortality / LVH",
+      "message": "Q=0.07684 on 1 df (lower-tail p=0.2184 at printed values); max-p over rounding cells = 0.2405 (Q <= 0.09374)",
+      "p_value": 0.24052831064104713,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.07683781960835166,
+        "Q_sup": 0.09374290277452435,
+        "df": 1,
+        "p_printed": 0.21837066222842547
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.02941.",
+      "margin": 0.02941388520629329,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "Wald width bound (total) satisfiable; slack 0.43509 on log scale.",
+      "margin": 0.4350920924796,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.80769,
+        "rho_printed": 0.76645,
+        "D": 8,
+        "D1": 2,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1817)",
+        "rho_arm_printed": 1.0219
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00629 on log scale.",
+      "margin": 0.0062919569420825106,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.80769,
+        "rho_printed": 0.76645,
+        "D": 8,
+        "D1": 2,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1817)",
+        "rho_arm_printed": 1.0219
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "LR one-sided width bound satisfiable; slack 0.02941.",
+      "margin": 0.02941388520629329,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.80769,
+        "rho_printed": 0.76645,
+        "D": 8,
+        "D1": 2,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1817)",
+        "rho_arm_printed": 1.0219
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Cardiovascular death / LVH+",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.022 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.80769,
+        "rho_printed": 0.76645,
+        "D": 8,
+        "D1": 2,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1817)",
+        "rho_arm_printed": 1.0219
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "With D1=2, D0=6 and HR 0.34, a Wald p cannot be below 0.18 (LR/score: 0.122); printed 0.20062.",
+      "margin": 0.046059902907160236,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 0.7664 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.80769,
+        "rho_printed": 0.76645,
+        "D": 8,
+        "D1": 2,
+        "D0": 6,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.1817)",
+        "rho_arm_printed": 1.0219
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH+",
+      "message": "Reported p 0.20062 vs Wald p from HR/CI 0.182",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.18165496499658262,
+        "p_test": null
+      }
+    },
+    {
+      "check": "A.hr_ci.wald_symmetry",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "Wald symmetry satisfiable within rounding; slack 0.00984.",
+      "margin": 0.009842837535515209,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_total",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "Wald width bound (total) satisfiable; slack 0.00712 on log scale.",
+      "margin": 0.007122347803310447,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.55157,
+        "rho_printed": 1.01136,
+        "D": 13,
+        "D1": 6,
+        "D0": 7,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.7683)",
+        "rho_arm_printed": 1.0174
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.wald_width_arm",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "Wald width bound (arm) satisfiable; slack 0.00066 on log scale.",
+      "margin": 0.000660565909536448,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.55157,
+        "rho_printed": 1.01136,
+        "D": 13,
+        "D1": 6,
+        "D0": 7,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.7683)",
+        "rho_arm_printed": 1.0174
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.hr_ci.lr_onesided",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "LR one-sided width bound satisfiable; slack 0.00712.",
+      "margin": 0.007122347803309892,
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.55157,
+        "rho_printed": 1.01136,
+        "D": 13,
+        "D1": 6,
+        "D0": 7,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.7683)",
+        "rho_arm_printed": 1.0174
+      },
+      "premise": "none"
+    },
+    {
+      "check": "info.hr_ci.rounding_rescued",
+      "tier": "info",
+      "status": "flag",
+      "item": "Cardiovascular death / LVH-",
+      "message": "At the printed digits the CI is narrower than the arm-specific information bound (ratio 1.017 > 1); only rounding of the printed endpoints reconciles it. Seen in 5 rows of the clean NIAGARA forest plot: recorded for calibration only.",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.55157,
+        "rho_printed": 1.01136,
+        "D": 13,
+        "D1": 6,
+        "D0": 7,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.7683)",
+        "rho_arm_printed": 1.0174
+      },
+      "evidence": "info"
+    },
+    {
+      "check": "A.hr_ci.p_floor",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "With D1=6, D0=7 and HR 0.85, a Wald p cannot be below 0.762 (LR/score: 0.761); printed 0.76707.",
+      "margin": 0.0028246300538735617,
+      "assumptions": [
+        "Wald-type test from an unweighted Cox fit, model-based variance",
+        "PREMISE INFERRED: test taken as Wald or LR (not a score/log-rank test), which the paper does not state"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "premise": "inferred"
+    },
+    {
+      "check": "info.hr_ci.rho",
+      "tier": "info",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "Printed-width information ratio rho = 4/(D s^2) = 1.0114 (values near 1 are normal for balanced trials; not evidence by itself).",
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "s_printed": 0.55157,
+        "rho_printed": 1.01136,
+        "D": 13,
+        "D1": 6,
+        "D0": 7,
+        "z": 1.959964,
+        "ci_method_inferred": "wald (log-symmetric CI; printed p matches CI-implied Wald p 0.7683)",
+        "rho_arm_printed": 1.0174
+      }
+    },
+    {
+      "check": "C.hr_ci.p_consistency",
+      "tier": "C",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH-",
+      "message": "Reported p 0.76707 vs Wald p from HR/CI 0.768",
+      "assumptions": [
+        "reported p may come from a stratified log-rank test"
+      ],
+      "source": "Circ J 2011;75:806 Fig 5",
+      "details": {
+        "p_wald": 0.7682648195995188,
+        "p_test": null
+      }
+    },
+    {
+      "check": "B.subgroup_underdispersion",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Cardiovascular death / LVH",
+      "message": "Q=0.87769 on 1 df (lower-tail p=0.6512 at printed values); max-p over rounding cells = 0.6709 (Q <= 0.9523)",
+      "p_value": 0.6708595833958866,
+      "assumptions": [
+        "approximately normal log-HR estimates",
+        "independent disjoint subgroups",
+        "SE from printed CI width; max-p over the rounding cells of HR and CI"
+      ],
+      "details": {
+        "Q": 0.8776854034217365,
+        "Q_sup": 0.9522768677864373,
+        "df": 1,
+        "p_printed": 0.6511635866735421
+      }
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint LVH+ valsartan",
+      "message": "23/399 = 5.764% matches 5.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint LVH+ non-ARB",
+      "message": "52/404 = 12.871% matches 12.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint LVH- valsartan",
+      "message": "61/1118 = 5.456% matches 5.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint LVH- non-ARB",
+      "message": "102/1110 = 9.189% matches 9.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke LVH+ valsartan",
+      "message": "8/399 = 2.005% matches 2.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke LVH+ non-ARB",
+      "message": "13/404 = 3.218% matches 3.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke LVH- valsartan",
+      "message": "17/1118 = 1.521% matches 1.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Stroke LVH- non-ARB",
+      "message": "33/1110 = 2.973% matches 3.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris LVH+ valsartan",
+      "message": "4/399 = 1.003% matches 1.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris LVH+ non-ARB",
+      "message": "16/404 = 3.960% matches 4.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris LVH- valsartan",
+      "message": "18/1118 = 1.610% matches 1.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Angina pectoris LVH- non-ARB",
+      "message": "28/1110 = 2.523% matches 2.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI LVH+ valsartan",
+      "message": "1/399 = 0.251% matches 0.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI LVH+ non-ARB",
+      "message": "5/404 = 1.238% matches 1.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI LVH- valsartan",
+      "message": "6/1118 = 0.537% matches 0.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Acute MI LVH- non-ARB",
+      "message": "6/1110 = 0.541% matches 0.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure LVH+ valsartan",
+      "message": "5/399 = 1.253% matches 1.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure LVH+ non-ARB",
+      "message": "11/404 = 2.723% matches 2.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure LVH- valsartan",
+      "message": "8/1118 = 0.716% matches 0.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Heart failure LVH- non-ARB",
+      "message": "14/1110 = 1.261% matches 1.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction LVH+ valsartan",
+      "message": "4/399 = 1.003% matches 1.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction LVH+ non-ARB",
+      "message": "4/404 = 0.990% matches 1.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction LVH- valsartan",
+      "message": "7/1118 = 0.626% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Lower limb arterial obstruction LVH- non-ARB",
+      "message": "8/1110 = 0.721% matches 0.7%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine LVH+ valsartan",
+      "message": "2/399 = 0.501% matches 0.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine LVH+ non-ARB",
+      "message": "4/404 = 0.990% matches 1.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine LVH- valsartan",
+      "message": "4/1118 = 0.358% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dialysis or doubling creatinine LVH- non-ARB",
+      "message": "10/1110 = 0.901% matches 0.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm LVH- valsartan",
+      "message": "3/1118 = 0.268% matches 0.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Dissecting aneurysm LVH- non-ARB",
+      "message": "4/1110 = 0.360% matches 0.4%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event LVH+ valsartan",
+      "message": "10/399 = 2.506% matches 2.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event LVH+ non-ARB",
+      "message": "32/404 = 7.921% matches 7.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event LVH- valsartan",
+      "message": "32/1118 = 2.862% matches 2.9%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Combined CV event LVH- non-ARB",
+      "message": "48/1110 = 4.324% matches 4.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality LVH+ valsartan",
+      "message": "9/399 = 2.256% matches 2.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality LVH+ non-ARB",
+      "message": "12/404 = 2.970% matches 3.0%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality LVH- valsartan",
+      "message": "13/1118 = 1.163% matches 1.2%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All cause mortality LVH- non-ARB",
+      "message": "20/1110 = 1.802% matches 1.8%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death LVH+ valsartan",
+      "message": "2/399 = 0.501% matches 0.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death LVH+ non-ARB",
+      "message": "6/404 = 1.485% matches 1.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death LVH- valsartan",
+      "message": "6/1118 = 0.537% matches 0.5%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Cardiovascular death LVH- non-ARB",
+      "message": "7/1110 = 0.631% matches 0.6%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary LVH+ 75/803",
+      "message": "75/803 = 9.340% matches 9.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.pct",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary LVH- 163/2228",
+      "message": "163/2228 = 7.316% matches 7.3%.",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint events LVH+ (Fig 1 vs Fig 5)",
+      "message": "Subgroup events sum to overall (75).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Primary endpoint events LVH- (Fig 1 vs Fig 5)",
+      "message": "Subgroup events sum to overall (163).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "LVH+ n",
+      "message": "Subgroup n sum to overall (803).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "LVH- n",
+      "message": "Subgroup n sum to overall (2228).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.partition",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "All n",
+      "message": "Subgroup n sum to overall (3031).",
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Age LVH+",
+      "message": "Printed p 0.6312 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.2183,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Age LVH-",
+      "message": "Printed p 0.5099 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.02469,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 SBP LVH+",
+      "message": "Printed p 0.0825 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0026,
+          0.34727
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 SBP LVH-",
+      "message": "Printed p 0.6835 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.08057,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 DBP LVH+",
+      "message": "Printed p 0.5533 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.2183,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 DBP LVH-",
+      "message": "Printed p 0.2570 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          1e-05,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Heart rate LVH+",
+      "message": "Printed p 0.3059 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.05933,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Heart rate LVH-",
+      "message": "Printed p 0.5756 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.16542,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 BMI LVH+",
+      "message": "Printed p 0.0644 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 BMI LVH-",
+      "message": "Printed p 0.2698 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Waist LVH+",
+      "message": "Printed p 0.4852 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.00294,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Waist LVH-",
+      "message": "Printed p 0.3428 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.01848,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 CTR LVH+",
+      "message": "Printed p 0.2302 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.01017,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 CTR LVH-",
+      "message": "Printed p 0.3072 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 ECG SV1+RV5 LVH+",
+      "message": "Printed p 1.0000 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.07762,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 ECG SV1+RV5 LVH-",
+      "message": "Printed p 0.3368 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          2e-05,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 EF LVH+",
+      "message": "Printed p 0.8874 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.13625,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 EF LVH-",
+      "message": "Printed p 0.7702 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.01305,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 IVS LVH+",
+      "message": "Printed p 0.8021 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.20825,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 IVS LVH-",
+      "message": "Printed p 0.5512 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.21452,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 LVPW LVH+",
+      "message": "Printed p 0.5501 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.18789,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 LVPW LVH-",
+      "message": "Printed p 0.8790 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.00704,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 LDL LVH+",
+      "message": "Printed p 0.3762 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.17773,
+          0.66308
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 LDL LVH-",
+      "message": "Printed p 0.8987 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.57195,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 HDL LVH+",
+      "message": "Printed p 1.0000 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.34554,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 HDL LVH-",
+      "message": "Printed p 1.0000 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.11602,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 TG LVH+",
+      "message": "Printed p 0.2548 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.19892,
+          0.32244
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 TG LVH-",
+      "message": "Printed p 0.8786 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.60894,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 HbA1c LVH+",
+      "message": "Printed p 0.2774 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.02404,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 HbA1c LVH-",
+      "message": "Printed p 0.5045 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.02296,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 FPG LVH+",
+      "message": "Printed p 0.6147 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.46813,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 FPG LVH-",
+      "message": "Printed p 0.8603 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.61944,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Creatinine LVH+",
+      "message": "Printed p 0.9190 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Creatinine LVH-",
+      "message": "Printed p 0.2534 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Sodium LVH+",
+      "message": "Printed p 0.4005 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Sodium LVH-",
+      "message": "Printed p 0.6584 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Potassium LVH+",
+      "message": "Printed p 0.2636 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          6e-05,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1 Potassium LVH-",
+      "message": "Printed p 0.8568 attainable (pooled t (rounding range)).",
+      "details": {
+        "pooled t (rounding range)": [
+          0.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Male LVH+",
+      "message": "Printed p 0.0927 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.09268,
+          0.09268
+        ],
+        "Yates": [
+          0.10793,
+          0.10793
+        ],
+        "Fisher exact": [
+          0.1041,
+          0.1041
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Male LVH-",
+      "message": "Printed p 0.5054 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.5054,
+          0.5054
+        ],
+        "Yates": [
+          0.53296,
+          0.53296
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Current smokers LVH+",
+      "message": "Printed p 0.9153 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.9153,
+          0.9153
+        ],
+        "Yates": [
+          0.97883,
+          0.97883
+        ],
+        "Fisher exact": [
+          0.93648,
+          0.93648
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Current smokers LVH-",
+      "message": "Printed p 0.5210 not attainable from the printed data: {'Pearson': [0.70015, 0.70015], 'Yates': [0.73934, 0.73934]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.70015,
+          0.70015
+        ],
+        "Yates": [
+          0.73934,
+          0.73934
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Obesity LVH+",
+      "message": "Printed p 0.1952 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.19519,
+          0.19519
+        ],
+        "Yates": [
+          0.22224,
+          0.22224
+        ],
+        "Fisher exact": [
+          0.20424,
+          0.20424
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Obesity LVH-",
+      "message": "Printed p 0.7002 not attainable from the printed data: {'Pearson': [0.28613, 0.28613], 'Yates': [0.30605, 0.30605]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.28613,
+          0.28613
+        ],
+        "Yates": [
+          0.30605,
+          0.30605
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Diabetes LVH+",
+      "message": "Printed p 0.5550 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.555,
+          0.555
+        ],
+        "Yates": [
+          0.61079,
+          0.61079
+        ],
+        "Fisher exact": [
+          0.5699,
+          0.5699
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Diabetes LVH-",
+      "message": "Printed p 0.2861 not attainable from the printed data: {'Pearson': [0.53036, 0.53036], 'Yates': [0.56203, 0.56203]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.53036,
+          0.53036
+        ],
+        "Yates": [
+          0.56203,
+          0.56203
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Dyslipidemia LVH+",
+      "message": "Printed p 0.8615 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.8615,
+          0.8615
+        ],
+        "Yates": [
+          0.92064,
+          0.92064
+        ],
+        "Fisher exact": [
+          0.88119,
+          0.88119
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Dyslipidemia LVH-",
+      "message": "Printed p 0.5304 not attainable from the printed data: {'Pearson': [0.37448, 0.37448], 'Yates': [0.40045, 0.40045]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.37448,
+          0.37448
+        ],
+        "Yates": [
+          0.40045,
+          0.40045
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 CHD LVH+",
+      "message": "Printed p 0.6615 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.66153,
+          0.66153
+        ],
+        "Yates": [
+          0.72556,
+          0.72556
+        ],
+        "Fisher exact": [
+          0.66558,
+          0.66558
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 CHD LVH-",
+      "message": "Printed p 0.8845 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.88454,
+          0.88454
+        ],
+        "Yates": [
+          0.92372,
+          0.92372
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Cerebrovascular LVH+",
+      "message": "Printed p 0.1399 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.1399,
+          0.1399
+        ],
+        "Yates": [
+          0.19093,
+          0.19093
+        ],
+        "Fisher exact": [
+          0.17774,
+          0.17774
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Cerebrovascular LVH-",
+      "message": "Printed p 0.8525 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.85245,
+          0.85245
+        ],
+        "Yates": [
+          0.93941,
+          0.93941
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Heart failure LVH+",
+      "message": "Printed p 0.1858 not attainable from the printed data: {'Pearson': [0.18643, 0.18643], 'Yates': [0.23229, 0.23229], 'Fisher exact': [0.20588, 0.20588]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.18643,
+          0.18643
+        ],
+        "Yates": [
+          0.23229,
+          0.23229
+        ],
+        "Fisher exact": [
+          0.20588,
+          0.20588
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Heart failure LVH-",
+      "message": "Printed p 0.0010 not attainable from the printed data: {'Pearson': [0.0011, 0.0011], 'Yates': [0.00152, 0.00152]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.0011,
+          0.0011
+        ],
+        "Yates": [
+          0.00152,
+          0.00152
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 CCB LVH+",
+      "message": "Printed p 0.5054 not attainable from the printed data: {'Pearson': [0.24801, 0.24801], 'Yates': [0.27817, 0.27817], 'Fisher exact': [0.25818, 0.25818]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.24801,
+          0.24801
+        ],
+        "Yates": [
+          0.27817,
+          0.27817
+        ],
+        "Fisher exact": [
+          0.25818,
+          0.25818
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 CCB LVH-",
+      "message": "Printed p 0.7464 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.74645,
+          0.74645
+        ],
+        "Yates": [
+          0.77892,
+          0.77892
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 ACE inhibitor LVH+",
+      "message": "Printed p 0.2480 not attainable from the printed data: {'Pearson': [0.42351, 0.42351], 'Yates': [0.47672, 0.47672], 'Fisher exact': [0.42617, 0.42617]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.42351,
+          0.42351
+        ],
+        "Yates": [
+          0.47672,
+          0.47672
+        ],
+        "Fisher exact": [
+          0.42617,
+          0.42617
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 ACE inhibitor LVH-",
+      "message": "Printed p 0.1630 not attainable from the printed data: {'Pearson': [0.68621, 0.68621], 'Yates': [0.72588, 0.72588]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.68621,
+          0.68621
+        ],
+        "Yates": [
+          0.72588,
+          0.72588
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Beta-blocker LVH+",
+      "message": "Printed p 0.4235 not attainable from the printed data: {'Pearson': [0.72245, 0.72245], 'Yates': [0.79076, 0.79076], 'Fisher exact': [0.78756, 0.78756]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.72245,
+          0.72245
+        ],
+        "Yates": [
+          0.79076,
+          0.79076
+        ],
+        "Fisher exact": [
+          0.78756,
+          0.78756
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Beta-blocker LVH-",
+      "message": "Printed p 0.9440 not attainable from the printed data: {'Pearson': [0.33122, 0.33122], 'Yates': [0.35977, 0.35977]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.33122,
+          0.33122
+        ],
+        "Yates": [
+          0.35977,
+          0.35977
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Alpha-blocker LVH+",
+      "message": "Printed p 0.7225 not attainable from the printed data: {'Pearson': [0.97425, 0.97425], 'Yates': [1.0, 1.0], 'Fisher exact': [1.0, 1.0]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.97425,
+          0.97425
+        ],
+        "Yates": [
+          1.0,
+          1.0
+        ],
+        "Fisher exact": [
+          1.0,
+          1.0
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Alpha-blocker LVH-",
+      "message": "Printed p 0.4477 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.44773,
+          0.44773
+        ],
+        "Yates": [
+          0.52363,
+          0.52363
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Thiazide LVH+",
+      "message": "Printed p 0.9743 not attainable from the printed data: {'Pearson': [0.52139, 0.52139], 'Yates': [0.66138, 0.66138], 'Fisher exact': [0.54873, 0.54873]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.52139,
+          0.52139
+        ],
+        "Yates": [
+          0.66138,
+          0.66138
+        ],
+        "Fisher exact": [
+          0.54873,
+          0.54873
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Thiazide LVH-",
+      "message": "Printed p 0.6540 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.65398,
+          0.65398
+        ],
+        "Yates": [
+          0.74258,
+          0.74258
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Anti-aldosterone LVH+",
+      "message": "Printed p 0.5214 not attainable from the printed data: {'Pearson': [0.16547, 0.16547], 'Yates': [0.24587, 0.24587], 'Fisher exact': [0.18133, 0.18133]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.16547,
+          0.16547
+        ],
+        "Yates": [
+          0.24587,
+          0.24587
+        ],
+        "Fisher exact": [
+          0.18133,
+          0.18133
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Anti-aldosterone LVH-",
+      "message": "Printed p 0.8510 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.85103,
+          0.85103
+        ],
+        "Yates": [
+          0.98243,
+          0.98243
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Other diuretics LVH+",
+      "message": "Printed p 0.5210 not attainable from the printed data: {'Pearson': [0.51509, 0.51509], 'Yates': [0.61773, 0.61773], 'Fisher exact': [0.5463, 0.5463]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.51509,
+          0.51509
+        ],
+        "Yates": [
+          0.61773,
+          0.61773
+        ],
+        "Fisher exact": [
+          0.5463,
+          0.5463
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Other diuretics LVH-",
+      "message": "Printed p 0.1692 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.16919,
+          0.16919
+        ],
+        "Yates": [
+          0.20074,
+          0.20074
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Statin LVH+",
+      "message": "Printed p 0.5415 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.54146,
+          0.54146
+        ],
+        "Yates": [
+          0.59549,
+          0.59549
+        ],
+        "Fisher exact": [
+          0.57711,
+          0.57711
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Statin LVH-",
+      "message": "Printed p 0.7968 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.79675,
+          0.79675
+        ],
+        "Yates": [
+          0.83123,
+          0.83123
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Fibrate LVH+",
+      "message": "Printed p 0.1690 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.16897,
+          0.16897
+        ],
+        "Yates": [
+          0.27313,
+          0.27313
+        ],
+        "Fisher exact": [
+          0.26303,
+          0.26303
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "infeasible",
+      "item": "Table 1/2 Fibrate LVH-",
+      "message": "Printed p 0.1672 not attainable from the printed data: {'Pearson': [0.1685, 0.1685], 'Yates': [0.2162, 0.2162]}.",
+      "alternative_explanations": [
+        "different test (e.g. Fisher exact, Welch, nonparametric)",
+        "different denominators",
+        "typo in the p value"
+      ],
+      "source": "Tables 1-2",
+      "details": {
+        "Pearson": [
+          0.1685,
+          0.1685
+        ],
+        "Yates": [
+          0.2162,
+          0.2162
+        ]
+      },
+      "premise": "none",
+      "evidence": "T1"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Other anti-hyperlipidemic LVH+",
+      "message": "Printed p 0.2359 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.23595,
+          0.23595
+        ],
+        "Yates": [
+          0.37115,
+          0.37115
+        ],
+        "Fisher exact": [
+          0.26058,
+          0.26058
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Other anti-hyperlipidemic LVH-",
+      "message": "Printed p 0.1293 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.12927,
+          0.12927
+        ],
+        "Yates": [
+          0.16508,
+          0.16508
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Sulfonylurea LVH+",
+      "message": "Printed p 0.9553 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.95533,
+          0.95533
+        ],
+        "Yates": [
+          1.0,
+          1.0
+        ],
+        "Fisher exact": [
+          1.0,
+          1.0
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Sulfonylurea LVH-",
+      "message": "Printed p 0.9450 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.94502,
+          0.94502
+        ],
+        "Yates": [
+          0.99728,
+          0.99728
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Other oral hypoglycemic LVH+",
+      "message": "Printed p 0.2458 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.2458,
+          0.2458
+        ],
+        "Yates": [
+          0.29934,
+          0.29934
+        ],
+        "Fisher exact": [
+          0.27021,
+          0.27021
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Other oral hypoglycemic LVH-",
+      "message": "Printed p 0.3949 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.39493,
+          0.39493
+        ],
+        "Yates": [
+          0.43635,
+          0.43635
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Insulin LVH+",
+      "message": "Printed p 0.7756 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.77565,
+          0.77565
+        ],
+        "Yates": [
+          0.98058,
+          0.98058
+        ],
+        "Fisher exact": [
+          0.80069,
+          0.80069
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "A.cons.test_p",
+      "tier": "A",
+      "status": "not_excluded",
+      "item": "Table 1/2 Insulin LVH-",
+      "message": "Printed p 0.3691 attainable (Pearson).",
+      "details": {
+        "Pearson": [
+          0.36908,
+          0.36908
+        ],
+        "Yates": [
+          0.43885,
+          0.43885
+        ]
+      },
+      "premise": "none"
+    },
+    {
+      "check": "B.cons.p_equals_one",
+      "tier": "B",
+      "status": "implausible",
+      "item": "3 of 38 continuous comparisons",
+      "message": "3 of 38 four-decimal p values for continuous variables are printed as 1.0000; P = 1.1e-09 if they were computed from raw data.",
+      "p_value": 1.0531167049521173e-09,
+      "alternative_explanations": [
+        "p values computed from rounded summary statistics",
+        "identical means are real (e.g. integer scales)"
+      ],
+      "details": {
+        "items": [
+          "Table 1 ECG SV1+RV5 LVH+",
+          "Table 1 HDL LVH+",
+          "Table 1 HDL LVH-"
+        ]
+      },
+      "evidence": "T3"
+    },
+    {
+      "check": "B.t1.carlisle",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1",
+      "message": "Stouffer over 19 variables: p(too similar)=1, p(too different)=1",
+      "p_value": 1.0,
+      "assumptions": [
+        "simple randomisation; stratification variables excluded",
+        "independent variables (correlation inflates both tails)",
+        "max-p over rounding cells (each tail uses its least favourable per-variable p)"
+      ],
+      "alternative_explanations": [
+        "correlated variables",
+        "minimisation/stratified blocks",
+        "SD/SEM mislabelled",
+        "subset denominators"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Age",
+            "anova",
+            [
+              0.2183,
+              1.0
+            ]
+          ],
+          [
+            "SBP",
+            "anova",
+            [
+              0.0026,
+              0.34727
+            ]
+          ],
+          [
+            "DBP",
+            "anova",
+            [
+              0.2183,
+              1.0
+            ]
+          ],
+          [
+            "Heart rate",
+            "anova",
+            [
+              0.05933,
+              1.0
+            ]
+          ],
+          [
+            "BMI",
+            "anova",
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          [
+            "Waist",
+            "anova",
+            [
+              0.00294,
+              1.0
+            ]
+          ],
+          [
+            "CTR",
+            "anova",
+            [
+              0.01017,
+              1.0
+            ]
+          ],
+          [
+            "ECG SV1+RV5",
+            "anova",
+            [
+              0.07762,
+              1.0
+            ]
+          ],
+          [
+            "EF",
+            "anova",
+            [
+              0.13625,
+              1.0
+            ]
+          ],
+          [
+            "IVS",
+            "anova",
+            [
+              0.20825,
+              1.0
+            ]
+          ],
+          [
+            "LVPW",
+            "anova",
+            [
+              0.18789,
+              1.0
+            ]
+          ],
+          [
+            "LDL",
+            "anova",
+            [
+              0.17773,
+              0.66308
+            ]
+          ],
+          [
+            "HDL",
+            "anova",
+            [
+              0.34554,
+              1.0
+            ]
+          ],
+          [
+            "TG",
+            "anova",
+            [
+              0.19892,
+              0.32244
+            ]
+          ],
+          [
+            "HbA1c",
+            "anova",
+            [
+              0.02404,
+              1.0
+            ]
+          ],
+          [
+            "FPG",
+            "anova",
+            [
+              0.46813,
+              1.0
+            ]
+          ],
+          [
+            "Creatinine",
+            "anova",
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          [
+            "Sodium",
+            "anova",
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          [
+            "Potassium",
+            "anova",
+            [
+              6e-05,
+              1.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_similar",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Exact conditional similarity over 21 binary variables: Fisher p(too similar) = 0.879; 1 variable(s) with p < 0.1",
+      "p_value": 0.8787841123647785,
+      "assumptions": [
+        "simple randomisation (not stratified on these variables)",
+        "independent variables",
+        "exact hypergeometric p, conditional on margins (super-uniform)"
+      ],
+      "alternative_explanations": [
+        "stratified / minimised allocation on these variables",
+        "correlated variables"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Male",
+            0.9103
+          ],
+          [
+            "Current smokers",
+            0.1268
+          ],
+          [
+            "Obesity",
+            0.8216
+          ],
+          [
+            "Diabetes",
+            0.4846
+          ],
+          [
+            "Dyslipidemia",
+            0.1776
+          ],
+          [
+            "CHD",
+            0.3972
+          ],
+          [
+            "Cerebrovascular",
+            0.868
+          ],
+          [
+            "Heart failure",
+            0.8366
+          ],
+          [
+            "CCB",
+            0.7708
+          ],
+          [
+            "ACE inhibitor",
+            0.6253
+          ],
+          [
+            "Beta-blocker",
+            0.2797
+          ],
+          [
+            "Alpha-blocker",
+            0.1575
+          ],
+          [
+            "Thiazide",
+            0.5828
+          ],
+          [
+            "Anti-aldosterone",
+            0.8891
+          ],
+          [
+            "Other diuretics",
+            0.5515
+          ],
+          [
+            "Statin",
+            0.4756
+          ],
+          [
+            "Fibrate",
+            0.8263
+          ],
+          [
+            "Other anti-hyperlipidemic",
+            0.8569
+          ],
+          [
+            "Sulfonylurea",
+            0.0921
+          ],
+          [
+            "Other oral hypoglycemic",
+            0.7799
+          ],
+          [
+            "Insulin",
+            0.3961
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B.t1.categorical_different",
+      "tier": "B",
+      "status": "not_excluded",
+      "item": "Table 1 (categorical)",
+      "message": "Bonferroni over 21 categorical variables: p(any too different) = 1",
+      "p_value": 1.0,
+      "assumptions": [
+        "Pearson chi-square approximation",
+        "similarity tail not tested for categorical (TODO: exact/mid-p)"
+      ],
+      "details": {
+        "per_variable": [
+          [
+            "Male",
+            0.09268
+          ],
+          [
+            "Current smokers",
+            0.9153
+          ],
+          [
+            "Obesity",
+            0.19519
+          ],
+          [
+            "Diabetes",
+            0.555
+          ],
+          [
+            "Dyslipidemia",
+            0.8615
+          ],
+          [
+            "CHD",
+            0.66153
+          ],
+          [
+            "Cerebrovascular",
+            0.1399
+          ],
+          [
+            "Heart failure",
+            0.18643
+          ],
+          [
+            "CCB",
+            0.24801
+          ],
+          [
+            "ACE inhibitor",
+            0.42351
+          ],
+          [
+            "Beta-blocker",
+            0.72245
+          ],
+          [
+            "Alpha-blocker",
+            0.97425
+          ],
+          [
+            "Thiazide",
+            0.52139
+          ],
+          [
+            "Anti-aldosterone",
+            0.16547
+          ],
+          [
+            "Other diuretics",
+            0.51509
+          ],
+          [
+            "Statin",
+            0.54146
+          ],
+          [
+            "Fibrate",
+            0.16897
+          ],
+          [
+            "Other anti-hyperlipidemic",
+            0.23595
+          ],
+          [
+            "Sulfonylurea",
+            0.95533
+          ],
+          [
+            "Other oral hypoglycemic",
+            0.2458
+          ],
+          [
+            "Insulin",
+            0.77565
+          ]
+        ]
+      }
+    }
+  ]
+}

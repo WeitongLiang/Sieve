@@ -1,0 +1,210 @@
+{
+ "paper": {
+  "id": "checkmate816",
+  "citation": "Forde PM et al. N Engl J Med 2022;386:1973-85 (CheckMate 816)",
+  "status": "published"
+ },
+ "expected": {
+  "level": 0,
+  "note": "non-95% CIs (97.38%, 99.67%) must be parsed; event counts not printed in main text so width checks not applicable"
+ },
+ "endpoints": [
+  {
+   "name": "EFS",
+   "hr_rows": [
+    {
+     "label": "EFS / Overall",
+     "partition": "Overall",
+     "hr": "0.63",
+     "lo": "0.43",
+     "hi": "0.91",
+     "level": 97.38,
+     "ci_method": "unknown",
+     "stratified": true,
+     "p_value": "0.005",
+     "source": "abstract"
+    },
+    {
+     "label": "EFS / adjusted for adjuvant therapy",
+     "hr": "0.65",
+     "lo": "0.47",
+     "hi": "0.90",
+     "level": 95,
+     "ci_method": "unknown",
+     "source": "p5"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Nivolumab+chemo",
+     "n_randomized": 179,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42
+      ],
+      "at_risk": [
+       179,
+       151,
+       136,
+       124,
+       118,
+       107,
+       102,
+       87,
+       74,
+       41,
+       34,
+       13,
+       11,
+       3,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "76.1"
+      },
+      {
+       "t": 24,
+       "S": "63.8"
+      }
+     ],
+     "median": {
+      "value": "31.6",
+      "lo": "30.2",
+      "hi": "NR"
+     },
+     "source": "Fig 1A"
+    },
+    {
+     "arm": "Chemo",
+     "n_randomized": 179,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42
+      ],
+      "at_risk": [
+       179,
+       144,
+       126,
+       109,
+       94,
+       83,
+       75,
+       61,
+       52,
+       26,
+       24,
+       13,
+       6,
+       4,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "63.4"
+      },
+      {
+       "t": 24,
+       "S": "45.3"
+      }
+     ],
+     "median": {
+      "value": "20.8",
+      "lo": "14.0",
+      "hi": "26.7"
+     },
+     "source": "Fig 1A"
+    }
+   ]
+  },
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS / Overall",
+     "hr": "0.57",
+     "lo": "0.30",
+     "hi": "1.07",
+     "level": 99.67,
+     "ci_method": "unknown",
+     "stratified": true,
+     "p_value": "0.008",
+     "alt_cis": [
+      {
+       "level": 95,
+       "lo": "0.38",
+       "hi": "0.87"
+      }
+     ],
+     "source": "p7 and Fig 3 legend"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "pCR nivo+chemo",
+    "num": 43,
+    "den": 179,
+    "pct": "24.0"
+   },
+   {
+    "label": "pCR chemo",
+    "num": 4,
+    "den": 179,
+    "pct": "2.2"
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "EFS",
+   "sample_size": {
+    "hr": 0.65,
+    "alpha_two_sided": 0.05,
+    "power": 0.82,
+    "planned_events": 185
+   },
+   "spending": {
+    "total_alpha_two_sided": 0.05,
+    "function": "obf",
+    "ci_level": 97.38,
+    "look": 1,
+    "planned_events": 185
+   }
+  }
+ ]
+}

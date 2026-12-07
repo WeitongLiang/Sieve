@@ -1,0 +1,5902 @@
+{
+ "paper": {
+  "id": "retracted_jikei_sex_jhh2010",
+  "citation": "Yoshida H et al. J Hypertens 2010;28:1150 (retracted)",
+  "set": "retracted"
+ },
+ "endpoints": [
+  {
+   "name": "Primary endpoint by sex",
+   "hr_rows": [
+    {
+     "label": "Primary, women",
+     "hr": "0.64",
+     "lo": "0.39",
+     "hi": "1.06",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Text/Fig 3",
+     "p_value": "0.075",
+     "events_arm1": 25,
+     "events_arm0": 40,
+     "events_total": 65,
+     "n_arm1": 521,
+     "n_arm0": 517
+    },
+    {
+     "label": "Primary, men",
+     "hr": "0.61",
+     "lo": "0.44",
+     "hi": "0.82",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Text/Fig 3",
+     "p_value": "0.001",
+     "events_arm1": 67,
+     "events_arm0": 109,
+     "events_total": 176,
+     "n_arm1": 1020,
+     "n_arm0": 1023
+    },
+    {
+     "label": "Primary, men vs women",
+     "hr": "1.374",
+     "lo": "1.022",
+     "hi": "1.847",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 2 legend",
+     "events_arm1": 176,
+     "events_arm0": 65,
+     "events_total": 241,
+     "n_arm1": 2043,
+     "n_arm0": 1038
+    },
+    {
+     "label": "Primary, men vs women (Fig 2 label)",
+     "hr": "1.37",
+     "lo": "1.02",
+     "hi": "1.85",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 2",
+     "p_value": "0.035",
+     "events_arm1": 176,
+     "events_arm0": 65,
+     "events_total": 241,
+     "n_arm1": 2043,
+     "n_arm0": 1038
+    },
+    {
+     "label": "Stroke, men",
+     "hr": "0.49",
+     "lo": "0.27",
+     "hi": "0.89",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Text",
+     "events_arm1": 17,
+     "events_arm0": 35,
+     "events_total": 52,
+     "n_arm1": 1020,
+     "n_arm0": 1023
+    },
+    {
+     "label": "Angina, men",
+     "hr": "0.36",
+     "lo": "0.20",
+     "hi": "0.66",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Text",
+     "events_arm1": 14,
+     "events_arm0": 39,
+     "events_total": 53,
+     "n_arm1": 1020,
+     "n_arm0": 1023
+    },
+    {
+     "label": "Angina, women",
+     "hr": "0.35",
+     "lo": "0.13",
+     "hi": "0.98",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Text",
+     "events_arm1": 5,
+     "events_arm0": 14,
+     "events_total": 19,
+     "n_arm1": 521,
+     "n_arm0": 517
+    },
+    {
+     "label": "Primary, women >=55",
+     "hr": "0.60",
+     "lo": "0.36",
+     "hi": "0.99",
+     "level": 95,
+     "ci_method": "unknown",
+     "covariates": true,
+     "source": "Fig 4",
+     "events_arm1": 23,
+     "events_arm0": 38,
+     "events_total": 61,
+     "n_arm1": 478,
+     "n_arm0": 476
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "Current smoker women overall",
+    "num": 53,
+    "den": 1038,
+    "pct": "5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker women valsartan",
+    "num": 23,
+    "den": 521,
+    "pct": "4",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker women non-ARB",
+    "num": 30,
+    "den": 517,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker men overall",
+    "num": 468,
+    "den": 2043,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker men valsartan",
+    "num": 236,
+    "den": 1020,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker men non-ARB",
+    "num": 232,
+    "den": 1023,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes women overall",
+    "num": 172,
+    "den": 1038,
+    "pct": "16",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes women valsartan",
+    "num": 78,
+    "den": 521,
+    "pct": "15",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes women non-ARB",
+    "num": 94,
+    "den": 517,
+    "pct": "18",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes men overall",
+    "num": 457,
+    "den": 2043,
+    "pct": "22",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes men valsartan",
+    "num": 237,
+    "den": 1020,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes men non-ARB",
+    "num": 220,
+    "den": 1023,
+    "pct": "22",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia women overall",
+    "num": 596,
+    "den": 1038,
+    "pct": "57",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia women valsartan",
+    "num": 295,
+    "den": 521,
+    "pct": "57",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia women non-ARB",
+    "num": 301,
+    "den": 517,
+    "pct": "58",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia men overall",
+    "num": 1029,
+    "den": 2043,
+    "pct": "50",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia men valsartan",
+    "num": 517,
+    "den": 1020,
+    "pct": "51",
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia men non-ARB",
+    "num": 512,
+    "den": 1023,
+    "pct": "50",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD women overall",
+    "num": 236,
+    "den": 1038,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD women valsartan",
+    "num": 117,
+    "den": 521,
+    "pct": "22",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD women non-ARB",
+    "num": 119,
+    "den": 517,
+    "pct": "23",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD men overall",
+    "num": 800,
+    "den": 2043,
+    "pct": "39",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD men valsartan",
+    "num": 397,
+    "den": 1020,
+    "pct": "39",
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD men non-ARB",
+    "num": 403,
+    "den": 1023,
+    "pct": "40",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure women overall",
+    "num": 105,
+    "den": 1038,
+    "pct": "10",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure women valsartan",
+    "num": 53,
+    "den": 521,
+    "pct": "10",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure women non-ARB",
+    "num": 52,
+    "den": 517,
+    "pct": "10",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure men overall",
+    "num": 245,
+    "den": 2043,
+    "pct": "12",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure men valsartan",
+    "num": 123,
+    "den": 1020,
+    "pct": "12",
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure men non-ARB",
+    "num": 122,
+    "den": 1023,
+    "pct": "12",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation women overall",
+    "num": 57,
+    "den": 1038,
+    "pct": "5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation women valsartan",
+    "num": 33,
+    "den": 521,
+    "pct": "6",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation women non-ARB",
+    "num": 24,
+    "den": 517,
+    "pct": "5",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation men overall",
+    "num": 160,
+    "den": 2043,
+    "pct": "8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation men valsartan",
+    "num": 82,
+    "den": 1020,
+    "pct": "8",
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation men non-ARB",
+    "num": 78,
+    "den": 1023,
+    "pct": "8",
+    "source": "Table 1"
+   },
+   {
+    "label": "CCB women overall",
+    "num": 743,
+    "den": 1038,
+    "pct": "72",
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB women valsartan",
+    "num": 374,
+    "den": 521,
+    "pct": "72",
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB women non-ARB",
+    "num": 369,
+    "den": 517,
+    "pct": "71",
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB men overall",
+    "num": 1309,
+    "den": 2043,
+    "pct": "64",
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB men valsartan",
+    "num": 667,
+    "den": 1020,
+    "pct": "65",
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB men non-ARB",
+    "num": 642,
+    "den": 1023,
+    "pct": "63",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI women overall",
+    "num": 338,
+    "den": 1038,
+    "pct": "33",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI women valsartan",
+    "num": 177,
+    "den": 521,
+    "pct": "34",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI women non-ARB",
+    "num": 161,
+    "den": 517,
+    "pct": "31",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI men overall",
+    "num": 735,
+    "den": 2043,
+    "pct": "36",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI men valsartan",
+    "num": 371,
+    "den": 1020,
+    "pct": "36",
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI men non-ARB",
+    "num": 364,
+    "den": 1023,
+    "pct": "36",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker women overall",
+    "num": 300,
+    "den": 1038,
+    "pct": "29",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker women valsartan",
+    "num": 156,
+    "den": 521,
+    "pct": "30",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker women non-ARB",
+    "num": 144,
+    "den": 517,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker men overall",
+    "num": 688,
+    "den": 2043,
+    "pct": "34",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker men valsartan",
+    "num": 330,
+    "den": 1020,
+    "pct": "32",
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker men non-ARB",
+    "num": 358,
+    "den": 1023,
+    "pct": "35",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker women overall",
+    "num": 57,
+    "den": 1038,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker women valsartan",
+    "num": 26,
+    "den": 521,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker women non-ARB",
+    "num": 31,
+    "den": 517,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker men overall",
+    "num": 110,
+    "den": 2043,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker men valsartan",
+    "num": 48,
+    "den": 1020,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker men non-ARB",
+    "num": 62,
+    "den": 1023,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide women overall",
+    "num": 31,
+    "den": 1038,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide women valsartan",
+    "num": 13,
+    "den": 521,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide women non-ARB",
+    "num": 18,
+    "den": 517,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide men overall",
+    "num": 37,
+    "den": 2043,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide men valsartan",
+    "num": 16,
+    "den": 1020,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide men non-ARB",
+    "num": 21,
+    "den": 1023,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics women overall",
+    "num": 89,
+    "den": 1038,
+    "pct": "9",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics women valsartan",
+    "num": 41,
+    "den": 521,
+    "pct": "8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics women non-ARB",
+    "num": 48,
+    "den": 517,
+    "pct": "9",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics men overall",
+    "num": 154,
+    "den": 2043,
+    "pct": "8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics men valsartan",
+    "num": 76,
+    "den": 1020,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics men non-ARB",
+    "num": 78,
+    "den": 1023,
+    "pct": "8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone women overall",
+    "num": 40,
+    "den": 1038,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone women valsartan",
+    "num": 16,
+    "den": 521,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone women non-ARB",
+    "num": 24,
+    "den": 517,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone men overall",
+    "num": 76,
+    "den": 2043,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone men valsartan",
+    "num": 36,
+    "den": 1020,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone men non-ARB",
+    "num": 40,
+    "den": 1023,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic women overall",
+    "num": 50,
+    "den": 1038,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic women valsartan",
+    "num": 32,
+    "den": 521,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic women non-ARB",
+    "num": 18,
+    "den": 517,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic men overall",
+    "num": 108,
+    "den": 2043,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic men valsartan",
+    "num": 48,
+    "den": 1020,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic men non-ARB",
+    "num": 60,
+    "den": 1023,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil women overall",
+    "num": 48,
+    "den": 1038,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil women valsartan",
+    "num": 22,
+    "den": 521,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil women non-ARB",
+    "num": 26,
+    "den": 517,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil men overall",
+    "num": 137,
+    "den": 2043,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil men valsartan",
+    "num": 71,
+    "den": 1020,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil men non-ARB",
+    "num": 66,
+    "den": 1023,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant women overall",
+    "num": 29,
+    "den": 1038,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant women valsartan",
+    "num": 13,
+    "den": 521,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant women non-ARB",
+    "num": 16,
+    "den": 517,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant men overall",
+    "num": 93,
+    "den": 2043,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant men valsartan",
+    "num": 42,
+    "den": 1020,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant men non-ARB",
+    "num": 51,
+    "den": 1023,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet women overall",
+    "num": 157,
+    "den": 1038,
+    "pct": "15",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet women valsartan",
+    "num": 72,
+    "den": 521,
+    "pct": "14",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet women non-ARB",
+    "num": 85,
+    "den": 517,
+    "pct": "16",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet men overall",
+    "num": 690,
+    "den": 2043,
+    "pct": "34",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet men valsartan",
+    "num": 348,
+    "den": 1020,
+    "pct": "34",
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet men non-ARB",
+    "num": 342,
+    "den": 1023,
+    "pct": "33",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate women overall",
+    "num": 139,
+    "den": 1038,
+    "pct": "13",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate women valsartan",
+    "num": 64,
+    "den": 521,
+    "pct": "12",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate women non-ARB",
+    "num": 75,
+    "den": 517,
+    "pct": "15",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate men overall",
+    "num": 451,
+    "den": 2043,
+    "pct": "22",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate men valsartan",
+    "num": 246,
+    "den": 1020,
+    "pct": "24",
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate men non-ARB",
+    "num": 205,
+    "den": 1023,
+    "pct": "20",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic women overall",
+    "num": 6,
+    "den": 1038,
+    "pct": "0.6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic women valsartan",
+    "num": 2,
+    "den": 521,
+    "pct": "0.4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic women non-ARB",
+    "num": 4,
+    "den": 517,
+    "pct": "0.8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic men overall",
+    "num": 11,
+    "den": 2043,
+    "pct": "0.5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic men valsartan",
+    "num": 6,
+    "den": 1020,
+    "pct": "0.6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic men non-ARB",
+    "num": 5,
+    "den": 1023,
+    "pct": "0.5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin women overall",
+    "num": 36,
+    "den": 1038,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin women valsartan",
+    "num": 20,
+    "den": 521,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin women non-ARB",
+    "num": 16,
+    "den": 517,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin men overall",
+    "num": 90,
+    "den": 2043,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin men valsartan",
+    "num": 51,
+    "den": 1020,
+    "pct": "5",
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin men non-ARB",
+    "num": 39,
+    "den": 1023,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin women overall",
+    "num": 372,
+    "den": 1038,
+    "pct": "36",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin women valsartan",
+    "num": 180,
+    "den": 521,
+    "pct": "35",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin women non-ARB",
+    "num": 192,
+    "den": 517,
+    "pct": "37",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin men overall",
+    "num": 579,
+    "den": 2043,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin men valsartan",
+    "num": 281,
+    "den": 1020,
+    "pct": "28",
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin men non-ARB",
+    "num": 298,
+    "den": 1023,
+    "pct": "29",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate women overall",
+    "num": 18,
+    "den": 1038,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate women valsartan",
+    "num": 7,
+    "den": 521,
+    "pct": "1.3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate women non-ARB",
+    "num": 11,
+    "den": 517,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate men overall",
+    "num": 61,
+    "den": 2043,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate men valsartan",
+    "num": 35,
+    "den": 1020,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate men non-ARB",
+    "num": 26,
+    "den": 1023,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid women overall",
+    "num": 21,
+    "den": 1038,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid women valsartan",
+    "num": 12,
+    "den": 521,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid women non-ARB",
+    "num": 9,
+    "den": 517,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid men overall",
+    "num": 59,
+    "den": 2043,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid men valsartan",
+    "num": 34,
+    "den": 1020,
+    "pct": "3",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid men non-ARB",
+    "num": 25,
+    "den": 1023,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU women overall",
+    "num": 67,
+    "den": 1038,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU women valsartan",
+    "num": 31,
+    "den": 521,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU women non-ARB",
+    "num": 36,
+    "den": 517,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU men overall",
+    "num": 140,
+    "den": 2043,
+    "pct": "7",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU men valsartan",
+    "num": 81,
+    "den": 1020,
+    "pct": "8",
+    "source": "Table 2"
+   },
+   {
+    "label": "SU men non-ARB",
+    "num": 59,
+    "den": 1023,
+    "pct": "6",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic women overall",
+    "num": 44,
+    "den": 1038,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic women valsartan",
+    "num": 21,
+    "den": 521,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic women non-ARB",
+    "num": 23,
+    "den": 517,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic men overall",
+    "num": 80,
+    "den": 2043,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic men valsartan",
+    "num": 43,
+    "den": 1020,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic men non-ARB",
+    "num": 37,
+    "den": 1023,
+    "pct": "4",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin women overall",
+    "num": 9,
+    "den": 1038,
+    "pct": "0.9",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin women valsartan",
+    "num": 4,
+    "den": 521,
+    "pct": "0.8",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin women non-ARB",
+    "num": 5,
+    "den": 517,
+    "pct": "1.0",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin men overall",
+    "num": 37,
+    "den": 2043,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin men valsartan",
+    "num": 19,
+    "den": 1020,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin men non-ARB",
+    "num": 18,
+    "den": 1023,
+    "pct": "2",
+    "source": "Table 2"
+   },
+   {
+    "label": "Primary women overall",
+    "num": 65,
+    "den": 1038,
+    "pct": "6.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary women valsartan",
+    "num": 25,
+    "den": 521,
+    "pct": "4.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary women non-ARB",
+    "num": 40,
+    "den": 517,
+    "pct": "7.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary men overall",
+    "num": 176,
+    "den": 2043,
+    "pct": "8.6",
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary men valsartan",
+    "num": 67,
+    "den": 1020,
+    "pct": "6.6",
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary men non-ARB",
+    "num": 109,
+    "den": 1023,
+    "pct": "11",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke women overall",
+    "num": 25,
+    "den": 1038,
+    "pct": "2.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke women valsartan",
+    "num": 12,
+    "den": 521,
+    "pct": "2.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke women non-ARB",
+    "num": 13,
+    "den": 517,
+    "pct": "2.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke men overall",
+    "num": 52,
+    "den": 2043,
+    "pct": "2.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke men valsartan",
+    "num": 17,
+    "den": 1020,
+    "pct": "1.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke men non-ARB",
+    "num": 35,
+    "den": 1023,
+    "pct": "3.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI women overall",
+    "num": 9,
+    "den": 1038,
+    "pct": "0.9",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI women valsartan",
+    "num": 2,
+    "den": 521,
+    "pct": "0.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI women non-ARB",
+    "num": 7,
+    "den": 517,
+    "pct": "1.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI men overall",
+    "num": 27,
+    "den": 2043,
+    "pct": "1.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI men valsartan",
+    "num": 15,
+    "den": 1020,
+    "pct": "1.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI men non-ARB",
+    "num": 12,
+    "den": 1023,
+    "pct": "1.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina women overall",
+    "num": 19,
+    "den": 1038,
+    "pct": "1.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina women valsartan",
+    "num": 5,
+    "den": 521,
+    "pct": "1.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina women non-ARB",
+    "num": 14,
+    "den": 517,
+    "pct": "2.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina men overall",
+    "num": 53,
+    "den": 2043,
+    "pct": "2.6",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina men valsartan",
+    "num": 14,
+    "den": 1020,
+    "pct": "1.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina men non-ARB",
+    "num": 39,
+    "den": 1023,
+    "pct": "3.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF women overall",
+    "num": 18,
+    "den": 1038,
+    "pct": "1.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF women valsartan",
+    "num": 5,
+    "den": 521,
+    "pct": "1.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF women non-ARB",
+    "num": 13,
+    "den": 517,
+    "pct": "2.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF men overall",
+    "num": 37,
+    "den": 2043,
+    "pct": "1.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF men valsartan",
+    "num": 14,
+    "den": 1020,
+    "pct": "1.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF men non-ARB",
+    "num": 23,
+    "den": 1023,
+    "pct": "2.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection women overall",
+    "num": 1,
+    "den": 1038,
+    "pct": "0.1",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection women valsartan",
+    "num": 0,
+    "den": 521,
+    "pct": "0.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection women non-ARB",
+    "num": 1,
+    "den": 517,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection men overall",
+    "num": 11,
+    "den": 2043,
+    "pct": "0.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection men valsartan",
+    "num": 2,
+    "den": 1020,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection men non-ARB",
+    "num": 9,
+    "den": 1023,
+    "pct": "0.9",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine women overall",
+    "num": 3,
+    "den": 1038,
+    "pct": "0.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine women valsartan",
+    "num": 2,
+    "den": 521,
+    "pct": "0.4",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine women non-ARB",
+    "num": 1,
+    "den": 517,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine men overall",
+    "num": 12,
+    "den": 2043,
+    "pct": "0.6",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine men valsartan",
+    "num": 5,
+    "den": 1020,
+    "pct": "0.5",
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine men non-ARB",
+    "num": 7,
+    "den": 1023,
+    "pct": "0.7",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death women overall",
+    "num": 10,
+    "den": 1038,
+    "pct": "1.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death women valsartan",
+    "num": 5,
+    "den": 521,
+    "pct": "1.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death women non-ARB",
+    "num": 5,
+    "den": 517,
+    "pct": "1.0",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death men overall",
+    "num": 45,
+    "den": 2043,
+    "pct": "2.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death men valsartan",
+    "num": 23,
+    "den": 1020,
+    "pct": "2.3",
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death men non-ARB",
+    "num": 22,
+    "den": 1023,
+    "pct": "2.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death women overall",
+    "num": 2,
+    "den": 1038,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death women valsartan",
+    "num": 1,
+    "den": 521,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death women non-ARB",
+    "num": 1,
+    "den": 517,
+    "pct": "0.2",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death men overall",
+    "num": 16,
+    "den": 2043,
+    "pct": "0.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death men valsartan",
+    "num": 8,
+    "den": 1020,
+    "pct": "0.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death men non-ARB",
+    "num": 8,
+    "den": 1023,
+    "pct": "0.8",
+    "source": "Table 3"
+   },
+   {
+    "label": "Women aged >=55 share of women (Fig 4 N vs text '67%')",
+    "num": 954,
+    "den": 1038,
+    "pct": "67",
+    "source": "Fig 4 N; Results text"
+   },
+   {
+    "label": "Fig 4 valsartan women>=55 primary",
+    "num": 23,
+    "den": 478,
+    "pct": "4.8",
+    "source": "Fig 4"
+   },
+   {
+    "label": "Fig 4 non-ARB women>=55 primary",
+    "num": 38,
+    "den": 476,
+    "pct": "8.0",
+    "source": "Fig 4"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "Current smoker women overall = arms",
+    "overall": {
+     "n": 53
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 23
+     },
+     {
+      "sub": "non",
+      "n": 30
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Current smoker men overall = arms",
+    "overall": {
+     "n": 468
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 236
+     },
+     {
+      "sub": "non",
+      "n": 232
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes women overall = arms",
+    "overall": {
+     "n": 172
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 78
+     },
+     {
+      "sub": "non",
+      "n": 94
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Diabetes men overall = arms",
+    "overall": {
+     "n": 457
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 237
+     },
+     {
+      "sub": "non",
+      "n": 220
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia women overall = arms",
+    "overall": {
+     "n": 596
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 295
+     },
+     {
+      "sub": "non",
+      "n": 301
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Hyperlipidaemia men overall = arms",
+    "overall": {
+     "n": 1029
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 517
+     },
+     {
+      "sub": "non",
+      "n": 512
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD women overall = arms",
+    "overall": {
+     "n": 236
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 117
+     },
+     {
+      "sub": "non",
+      "n": 119
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "CHD men overall = arms",
+    "overall": {
+     "n": 800
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 397
+     },
+     {
+      "sub": "non",
+      "n": 403
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure women overall = arms",
+    "overall": {
+     "n": 105
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 53
+     },
+     {
+      "sub": "non",
+      "n": 52
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Heart failure men overall = arms",
+    "overall": {
+     "n": 245
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 123
+     },
+     {
+      "sub": "non",
+      "n": 122
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation women overall = arms",
+    "overall": {
+     "n": 57
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 33
+     },
+     {
+      "sub": "non",
+      "n": 24
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "Atrial fibrillation men overall = arms",
+    "overall": {
+     "n": 160
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 82
+     },
+     {
+      "sub": "non",
+      "n": 78
+     }
+    ],
+    "source": "Table 1"
+   },
+   {
+    "label": "CCB women overall = arms",
+    "overall": {
+     "n": 743
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 374
+     },
+     {
+      "sub": "non",
+      "n": 369
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "CCB men overall = arms",
+    "overall": {
+     "n": 1309
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 667
+     },
+     {
+      "sub": "non",
+      "n": 642
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI women overall = arms",
+    "overall": {
+     "n": 338
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 177
+     },
+     {
+      "sub": "non",
+      "n": 161
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "ACEI men overall = arms",
+    "overall": {
+     "n": 735
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 371
+     },
+     {
+      "sub": "non",
+      "n": 364
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker women overall = arms",
+    "overall": {
+     "n": 300
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 156
+     },
+     {
+      "sub": "non",
+      "n": 144
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Beta-blocker men overall = arms",
+    "overall": {
+     "n": 688
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 330
+     },
+     {
+      "sub": "non",
+      "n": 358
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker women overall = arms",
+    "overall": {
+     "n": 57
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 26
+     },
+     {
+      "sub": "non",
+      "n": 31
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Alpha-blocker men overall = arms",
+    "overall": {
+     "n": 110
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 48
+     },
+     {
+      "sub": "non",
+      "n": 62
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide women overall = arms",
+    "overall": {
+     "n": 31
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 13
+     },
+     {
+      "sub": "non",
+      "n": 18
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Thiazide men overall = arms",
+    "overall": {
+     "n": 37
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 16
+     },
+     {
+      "sub": "non",
+      "n": 21
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics women overall = arms",
+    "overall": {
+     "n": 89
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 41
+     },
+     {
+      "sub": "non",
+      "n": 48
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other diuretics men overall = arms",
+    "overall": {
+     "n": 154
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 76
+     },
+     {
+      "sub": "non",
+      "n": 78
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone women overall = arms",
+    "overall": {
+     "n": 40
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 16
+     },
+     {
+      "sub": "non",
+      "n": 24
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antialdosterone men overall = arms",
+    "overall": {
+     "n": 76
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 36
+     },
+     {
+      "sub": "non",
+      "n": 40
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic women overall = arms",
+    "overall": {
+     "n": 50
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 32
+     },
+     {
+      "sub": "non",
+      "n": 18
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiarrhythmic men overall = arms",
+    "overall": {
+     "n": 108
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 48
+     },
+     {
+      "sub": "non",
+      "n": 60
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil women overall = arms",
+    "overall": {
+     "n": 48
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 22
+     },
+     {
+      "sub": "non",
+      "n": 26
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Nicorandil men overall = arms",
+    "overall": {
+     "n": 137
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 71
+     },
+     {
+      "sub": "non",
+      "n": 66
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant women overall = arms",
+    "overall": {
+     "n": 29
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 13
+     },
+     {
+      "sub": "non",
+      "n": 16
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Anticoagulant men overall = arms",
+    "overall": {
+     "n": 93
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 42
+     },
+     {
+      "sub": "non",
+      "n": 51
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet women overall = arms",
+    "overall": {
+     "n": 157
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 72
+     },
+     {
+      "sub": "non",
+      "n": 85
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Antiplatelet men overall = arms",
+    "overall": {
+     "n": 690
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 348
+     },
+     {
+      "sub": "non",
+      "n": 342
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate women overall = arms",
+    "overall": {
+     "n": 139
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 64
+     },
+     {
+      "sub": "non",
+      "n": 75
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Nitrate men overall = arms",
+    "overall": {
+     "n": 451
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 246
+     },
+     {
+      "sub": "non",
+      "n": 205
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic women overall = arms",
+    "overall": {
+     "n": 6
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 2
+     },
+     {
+      "sub": "non",
+      "n": 4
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Inotropic men overall = arms",
+    "overall": {
+     "n": 11
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 6
+     },
+     {
+      "sub": "non",
+      "n": 5
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin women overall = arms",
+    "overall": {
+     "n": 36
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 20
+     },
+     {
+      "sub": "non",
+      "n": 16
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Digoxin men overall = arms",
+    "overall": {
+     "n": 90
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 51
+     },
+     {
+      "sub": "non",
+      "n": 39
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin women overall = arms",
+    "overall": {
+     "n": 372
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 180
+     },
+     {
+      "sub": "non",
+      "n": 192
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Statin men overall = arms",
+    "overall": {
+     "n": 579
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 281
+     },
+     {
+      "sub": "non",
+      "n": 298
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate women overall = arms",
+    "overall": {
+     "n": 18
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 7
+     },
+     {
+      "sub": "non",
+      "n": 11
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Fibrate men overall = arms",
+    "overall": {
+     "n": 61
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 35
+     },
+     {
+      "sub": "non",
+      "n": 26
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid women overall = arms",
+    "overall": {
+     "n": 21
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 12
+     },
+     {
+      "sub": "non",
+      "n": 9
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other lipid men overall = arms",
+    "overall": {
+     "n": 59
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 34
+     },
+     {
+      "sub": "non",
+      "n": 25
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "SU women overall = arms",
+    "overall": {
+     "n": 67
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 31
+     },
+     {
+      "sub": "non",
+      "n": 36
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "SU men overall = arms",
+    "overall": {
+     "n": 140
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 81
+     },
+     {
+      "sub": "non",
+      "n": 59
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic women overall = arms",
+    "overall": {
+     "n": 44
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 21
+     },
+     {
+      "sub": "non",
+      "n": 23
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Other hypoglycaemic men overall = arms",
+    "overall": {
+     "n": 80
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 43
+     },
+     {
+      "sub": "non",
+      "n": 37
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin women overall = arms",
+    "overall": {
+     "n": 9
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 4
+     },
+     {
+      "sub": "non",
+      "n": 5
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Insulin men overall = arms",
+    "overall": {
+     "n": 37
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 19
+     },
+     {
+      "sub": "non",
+      "n": 18
+     }
+    ],
+    "source": "Table 2"
+   },
+   {
+    "label": "Primary women overall = arms",
+    "overall": {
+     "n": 65
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 25
+     },
+     {
+      "sub": "non",
+      "n": 40
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary men overall = arms",
+    "overall": {
+     "n": 176
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 67
+     },
+     {
+      "sub": "non",
+      "n": 109
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke women overall = arms",
+    "overall": {
+     "n": 25
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 12
+     },
+     {
+      "sub": "non",
+      "n": 13
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Stroke men overall = arms",
+    "overall": {
+     "n": 52
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 17
+     },
+     {
+      "sub": "non",
+      "n": 35
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI women overall = arms",
+    "overall": {
+     "n": 9
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 2
+     },
+     {
+      "sub": "non",
+      "n": 7
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "AMI men overall = arms",
+    "overall": {
+     "n": 27
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 15
+     },
+     {
+      "sub": "non",
+      "n": 12
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina women overall = arms",
+    "overall": {
+     "n": 19
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 5
+     },
+     {
+      "sub": "non",
+      "n": 14
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Angina men overall = arms",
+    "overall": {
+     "n": 53
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 14
+     },
+     {
+      "sub": "non",
+      "n": 39
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF women overall = arms",
+    "overall": {
+     "n": 18
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 5
+     },
+     {
+      "sub": "non",
+      "n": 13
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "CHF men overall = arms",
+    "overall": {
+     "n": 37
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 14
+     },
+     {
+      "sub": "non",
+      "n": 23
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection women overall = arms",
+    "overall": {
+     "n": 1
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 0
+     },
+     {
+      "sub": "non",
+      "n": 1
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Aortic dissection men overall = arms",
+    "overall": {
+     "n": 11
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 2
+     },
+     {
+      "sub": "non",
+      "n": 9
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine women overall = arms",
+    "overall": {
+     "n": 3
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 2
+     },
+     {
+      "sub": "non",
+      "n": 1
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Limb/dialysis/creatinine men overall = arms",
+    "overall": {
+     "n": 12
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 5
+     },
+     {
+      "sub": "non",
+      "n": 7
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death women overall = arms",
+    "overall": {
+     "n": 10
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 5
+     },
+     {
+      "sub": "non",
+      "n": 5
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "All-cause death men overall = arms",
+    "overall": {
+     "n": 45
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 23
+     },
+     {
+      "sub": "non",
+      "n": 22
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death women overall = arms",
+    "overall": {
+     "n": 2
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 1
+     },
+     {
+      "sub": "non",
+      "n": 1
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "CV death men overall = arms",
+    "overall": {
+     "n": 16
+    },
+    "rows": [
+     {
+      "sub": "val",
+      "n": 8
+     },
+     {
+      "sub": "non",
+      "n": 8
+     }
+    ],
+    "source": "Table 3"
+   },
+   {
+    "label": "Primary valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 92
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 25
+     },
+     {
+      "sub": "men",
+      "n": 67
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Primary non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 149
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 40
+     },
+     {
+      "sub": "men",
+      "n": 109
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Stroke valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 29
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 12
+     },
+     {
+      "sub": "men",
+      "n": 17
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Stroke non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 48
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 13
+     },
+     {
+      "sub": "men",
+      "n": 35
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "AMI valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 17
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 2
+     },
+     {
+      "sub": "men",
+      "n": 15
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "AMI non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 19
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 7
+     },
+     {
+      "sub": "men",
+      "n": 12
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Angina valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 19
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 5
+     },
+     {
+      "sub": "men",
+      "n": 14
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Angina non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 53
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 14
+     },
+     {
+      "sub": "men",
+      "n": 39
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CHF valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 19
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 5
+     },
+     {
+      "sub": "men",
+      "n": 14
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CHF non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 36
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 13
+     },
+     {
+      "sub": "men",
+      "n": 23
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Aortic dissection valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 2
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 0
+     },
+     {
+      "sub": "men",
+      "n": 2
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Aortic dissection non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 10
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 1
+     },
+     {
+      "sub": "men",
+      "n": 9
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Current smoker valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 259
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 23
+     },
+     {
+      "sub": "men",
+      "n": 236
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Current smoker non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 262
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 30
+     },
+     {
+      "sub": "men",
+      "n": 232
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CHD valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 514
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 117
+     },
+     {
+      "sub": "men",
+      "n": 397
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CHD non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 522
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 119
+     },
+     {
+      "sub": "men",
+      "n": 403
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Heart failure valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 176
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 53
+     },
+     {
+      "sub": "men",
+      "n": 123
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Heart failure non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 174
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 52
+     },
+     {
+      "sub": "men",
+      "n": 122
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Hyperlipidaemia valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 812
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 295
+     },
+     {
+      "sub": "men",
+      "n": 517
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Hyperlipidaemia non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 813
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 301
+     },
+     {
+      "sub": "men",
+      "n": 512
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Diabetes valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 315
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 78
+     },
+     {
+      "sub": "men",
+      "n": 237
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "Diabetes non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 314
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 94
+     },
+     {
+      "sub": "men",
+      "n": 220
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CCB valsartan: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 1041
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 374
+     },
+     {
+      "sub": "men",
+      "n": 667
+     }
+    ],
+    "source": "cross-paper"
+   },
+   {
+    "label": "CCB non-ARB: Lancet 2007 = women + men (this paper)",
+    "overall": {
+     "n": 1011
+    },
+    "rows": [
+     {
+      "sub": "women",
+      "n": 369
+     },
+     {
+      "sub": "men",
+      "n": 642
+     }
+    ],
+    "source": "cross-paper"
+   }
+  ],
+  "pooled_moments": [
+   {
+    "label": "Age women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "67",
+      "sd": "8"
+     },
+     {
+      "n": 517,
+      "mean": "67",
+      "sd": "9"
+     }
+    ],
+    "overall": {
+     "mean": "67",
+     "sd": "8"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Age men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "64",
+      "sd": "10"
+     },
+     {
+      "n": 1023,
+      "mean": "64",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "64",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "SBP women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "141",
+      "sd": "11"
+     },
+     {
+      "n": 517,
+      "mean": "140",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "140",
+     "sd": "11"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "SBP men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "139",
+      "sd": "11"
+     },
+     {
+      "n": 1023,
+      "mean": "139",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "139",
+     "sd": "11"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "DBP women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "81",
+      "sd": "10"
+     },
+     {
+      "n": 517,
+      "mean": "80",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "80",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "DBP men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "82",
+      "sd": "10"
+     },
+     {
+      "n": 1023,
+      "mean": "82",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "82",
+     "sd": "11"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Heart rate women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "72",
+      "sd": "10"
+     },
+     {
+      "n": 517,
+      "mean": "72",
+      "sd": "9"
+     }
+    ],
+    "overall": {
+     "mean": "72",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Heart rate men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "71",
+      "sd": "11"
+     },
+     {
+      "n": 1023,
+      "mean": "71",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "71",
+     "sd": "11"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "BMI women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "24",
+      "sd": "4"
+     },
+     {
+      "n": 517,
+      "mean": "24",
+      "sd": "4"
+     }
+    ],
+    "overall": {
+     "mean": "24",
+     "sd": "4"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "BMI men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "24",
+      "sd": "3"
+     },
+     {
+      "n": 1023,
+      "mean": "24",
+      "sd": "3"
+     }
+    ],
+    "overall": {
+     "mean": "24",
+     "sd": "3"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "CTR women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "52",
+      "sd": "5"
+     },
+     {
+      "n": 517,
+      "mean": "52",
+      "sd": "5"
+     }
+    ],
+    "overall": {
+     "mean": "52",
+     "sd": "5"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "CTR men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "50",
+      "sd": "5"
+     },
+     {
+      "n": 1023,
+      "mean": "50",
+      "sd": "5"
+     }
+    ],
+    "overall": {
+     "mean": "50",
+     "sd": "5"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "ECG SV1+RV5 women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "29",
+      "sd": "10"
+     },
+     {
+      "n": 517,
+      "mean": "27",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "28",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "ECG SV1+RV5 men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "30",
+      "sd": "11"
+     },
+     {
+      "n": 1023,
+      "mean": "30",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "30",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "EF women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "64",
+      "sd": "10"
+     },
+     {
+      "n": 517,
+      "mean": "64",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "64",
+     "sd": "10"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "EF men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "60",
+      "sd": "11"
+     },
+     {
+      "n": 1023,
+      "mean": "60",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "60",
+     "sd": "11"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "FS women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "40",
+      "sd": "8"
+     },
+     {
+      "n": 517,
+      "mean": "40",
+      "sd": "8"
+     }
+    ],
+    "overall": {
+     "mean": "40",
+     "sd": "8"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "FS men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "37",
+      "sd": "8"
+     },
+     {
+      "n": 1023,
+      "mean": "36",
+      "sd": "8"
+     }
+    ],
+    "overall": {
+     "mean": "37",
+     "sd": "8"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "LVMI women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "135",
+      "sd": "42"
+     },
+     {
+      "n": 517,
+      "mean": "133",
+      "sd": "39"
+     }
+    ],
+    "overall": {
+     "mean": "134",
+     "sd": "41"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "LVMI men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "140",
+      "sd": "39"
+     },
+     {
+      "n": 1023,
+      "mean": "142",
+      "sd": "42"
+     }
+    ],
+    "overall": {
+     "mean": "141",
+     "sd": "41"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "TC mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "217",
+      "sd": "35"
+     },
+     {
+      "n": 517,
+      "mean": "216",
+      "sd": "34"
+     }
+    ],
+    "overall": {
+     "mean": "216",
+     "sd": "34"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "TC mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "201",
+      "sd": "32"
+     },
+     {
+      "n": 1023,
+      "mean": "201",
+      "sd": "33"
+     }
+    ],
+    "overall": {
+     "mean": "201",
+     "sd": "33"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "LDL mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "130",
+      "sd": "32"
+     },
+     {
+      "n": 517,
+      "mean": "128",
+      "sd": "31"
+     }
+    ],
+    "overall": {
+     "mean": "129",
+     "sd": "31"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "LDL mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "118",
+      "sd": "30"
+     },
+     {
+      "n": 1023,
+      "mean": "118",
+      "sd": "30"
+     }
+    ],
+    "overall": {
+     "mean": "118",
+     "sd": "30"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "HDL mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "59",
+      "sd": "15"
+     },
+     {
+      "n": 517,
+      "mean": "59",
+      "sd": "16"
+     }
+    ],
+    "overall": {
+     "mean": "59",
+     "sd": "15"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "HDL mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "52",
+      "sd": "14"
+     },
+     {
+      "n": 1023,
+      "mean": "53",
+      "sd": "14"
+     }
+    ],
+    "overall": {
+     "mean": "52",
+     "sd": "14"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "TG mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "140",
+      "sd": "73"
+     },
+     {
+      "n": 517,
+      "mean": "142",
+      "sd": "86"
+     }
+    ],
+    "overall": {
+     "mean": "141",
+     "sd": "79"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "TG mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "157",
+      "sd": "89"
+     },
+     {
+      "n": 1023,
+      "mean": "150",
+      "sd": "85"
+     }
+    ],
+    "overall": {
+     "mean": "153",
+     "sd": "87"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "HbA1c women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "5.5",
+      "sd": "0.9"
+     },
+     {
+      "n": 517,
+      "mean": "5.6",
+      "sd": "1.0"
+     }
+    ],
+    "overall": {
+     "mean": "5.6",
+     "sd": "1.0"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "HbA1c men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "5.7",
+      "sd": "1.0"
+     },
+     {
+      "n": 1023,
+      "mean": "5.6",
+      "sd": "0.9"
+     }
+    ],
+    "overall": {
+     "mean": "5.6",
+     "sd": "1.0"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "FPG mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "110",
+      "sd": "30"
+     },
+     {
+      "n": 517,
+      "mean": "114",
+      "sd": "37"
+     }
+    ],
+    "overall": {
+     "mean": "113",
+     "sd": "34"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "FPG mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "119",
+      "sd": "37"
+     },
+     {
+      "n": 1023,
+      "mean": "120",
+      "sd": "39"
+     }
+    ],
+    "overall": {
+     "mean": "120",
+     "sd": "38"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Creatinine mg/dl women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "0.7",
+      "sd": "0.2"
+     },
+     {
+      "n": 517,
+      "mean": "0.7",
+      "sd": "0.2"
+     }
+    ],
+    "overall": {
+     "mean": "0.7",
+     "sd": "0.2"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Creatinine mg/dl men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "0.9",
+      "sd": "0.2"
+     },
+     {
+      "n": 1023,
+      "mean": "0.9",
+      "sd": "0.2"
+     }
+    ],
+    "overall": {
+     "mean": "0.9",
+     "sd": "0.2"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Sodium women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "142",
+      "sd": "2"
+     },
+     {
+      "n": 517,
+      "mean": "142",
+      "sd": "3"
+     }
+    ],
+    "overall": {
+     "mean": "142",
+     "sd": "3"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Sodium men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "141",
+      "sd": "3"
+     },
+     {
+      "n": 1023,
+      "mean": "141",
+      "sd": "2"
+     }
+    ],
+    "overall": {
+     "mean": "141",
+     "sd": "3"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Potassium women: overall vs arms",
+    "components": [
+     {
+      "n": 521,
+      "mean": "4.1",
+      "sd": "0.4"
+     },
+     {
+      "n": 517,
+      "mean": "4.2",
+      "sd": "1.4"
+     }
+    ],
+    "overall": {
+     "mean": "4.2",
+     "sd": "1.1"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Potassium men: overall vs arms",
+    "components": [
+     {
+      "n": 1020,
+      "mean": "4.2",
+      "sd": "0.4"
+     },
+     {
+      "n": 1023,
+      "mean": "4.2",
+      "sd": "0.4"
+     }
+    ],
+    "overall": {
+     "mean": "4.2",
+     "sd": "0.4"
+    },
+    "source": "Table 1",
+    "union_stated": true
+   },
+   {
+    "label": "Age valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "67",
+      "sd": "8"
+     },
+     {
+      "n": 1020,
+      "mean": "64",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "65",
+     "sd": "10"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "Age non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "67",
+      "sd": "9"
+     },
+     {
+      "n": 1023,
+      "mean": "64",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "65",
+     "sd": "10"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "SBP valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "141",
+      "sd": "11"
+     },
+     {
+      "n": 1020,
+      "mean": "139",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "139.2",
+     "sd": "11.4"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "SBP non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "140",
+      "sd": "11"
+     },
+     {
+      "n": 1023,
+      "mean": "139",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "138.8",
+     "sd": "10.6"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "DBP valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "81",
+      "sd": "10"
+     },
+     {
+      "n": 1020,
+      "mean": "82",
+      "sd": "10"
+     }
+    ],
+    "overall": {
+     "mean": "81.4",
+     "sd": "10.5"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "DBP non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "80",
+      "sd": "10"
+     },
+     {
+      "n": 1023,
+      "mean": "82",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "81.4",
+     "sd": "10.8"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "Heart rate valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "72",
+      "sd": "10"
+     },
+     {
+      "n": 1020,
+      "mean": "71",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "71",
+     "sd": "11"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "Heart rate non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "72",
+      "sd": "9"
+     },
+     {
+      "n": 1023,
+      "mean": "71",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "72",
+     "sd": "11"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "BMI valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "24",
+      "sd": "4"
+     },
+     {
+      "n": 1020,
+      "mean": "24",
+      "sd": "3"
+     }
+    ],
+    "overall": {
+     "mean": "24",
+     "sd": "3"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "BMI non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "24",
+      "sd": "4"
+     },
+     {
+      "n": 1023,
+      "mean": "24",
+      "sd": "3"
+     }
+    ],
+    "overall": {
+     "mean": "24",
+     "sd": "3"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "ECG SV1+RV5 valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "29",
+      "sd": "10"
+     },
+     {
+      "n": 1020,
+      "mean": "30",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "29",
+     "sd": "11"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "ECG SV1+RV5 non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "27",
+      "sd": "10"
+     },
+     {
+      "n": 1023,
+      "mean": "30",
+      "sd": "11"
+     }
+    ],
+    "overall": {
+     "mean": "28",
+     "sd": "11"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "HbA1c valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "5.5",
+      "sd": "0.9"
+     },
+     {
+      "n": 1020,
+      "mean": "5.7",
+      "sd": "1.0"
+     }
+    ],
+    "overall": {
+     "mean": "5.6",
+     "sd": "1.0"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "HbA1c non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "5.6",
+      "sd": "1.0"
+     },
+     {
+      "n": 1023,
+      "mean": "5.6",
+      "sd": "0.9"
+     }
+    ],
+    "overall": {
+     "mean": "5.6",
+     "sd": "1.0"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "Potassium valsartan: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 521,
+      "mean": "4.1",
+      "sd": "0.4"
+     },
+     {
+      "n": 1020,
+      "mean": "4.2",
+      "sd": "0.4"
+     }
+    ],
+    "overall": {
+     "mean": "4.2",
+     "sd": "0.4"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   },
+   {
+    "label": "Potassium non-ARB: Lancet 2007 Table 1 vs women+men (this paper)",
+    "components": [
+     {
+      "n": 517,
+      "mean": "4.2",
+      "sd": "1.4"
+     },
+     {
+      "n": 1023,
+      "mean": "4.2",
+      "sd": "0.4"
+     }
+    ],
+    "overall": {
+     "mean": "4.2",
+     "sd": "0.9"
+    },
+    "source": "cross-paper",
+    "union_stated": false
+   }
+  ]
+ },
+ "baselines": [
+  {
+   "label": "Women",
+   "arms": [
+    "Valsartan",
+    "Non-ARB"
+   ],
+   "n": [
+    521,
+    517
+   ],
+   "variables": [
+    {
+     "name": "Age",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "67",
+       "sd": "8"
+      },
+      {
+       "mean": "67",
+       "sd": "9"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "SBP",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "141",
+       "sd": "11"
+      },
+      {
+       "mean": "140",
+       "sd": "11"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "DBP",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "81",
+       "sd": "10"
+      },
+      {
+       "mean": "80",
+       "sd": "10"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Heart rate",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "72",
+       "sd": "10"
+      },
+      {
+       "mean": "72",
+       "sd": "9"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "BMI",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "24",
+       "sd": "4"
+      },
+      {
+       "mean": "24",
+       "sd": "4"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CTR",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "52",
+       "sd": "5"
+      },
+      {
+       "mean": "52",
+       "sd": "5"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "ECG SV1+RV5",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "29",
+       "sd": "10"
+      },
+      {
+       "mean": "27",
+       "sd": "10"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "EF",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "64",
+       "sd": "10"
+      },
+      {
+       "mean": "64",
+       "sd": "10"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "FS",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "40",
+       "sd": "8"
+      },
+      {
+       "mean": "40",
+       "sd": "8"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "LVMI",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "135",
+       "sd": "42"
+      },
+      {
+       "mean": "133",
+       "sd": "39"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "TC mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "217",
+       "sd": "35"
+      },
+      {
+       "mean": "216",
+       "sd": "34"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "LDL mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "130",
+       "sd": "32"
+      },
+      {
+       "mean": "128",
+       "sd": "31"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "HDL mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "59",
+       "sd": "15"
+      },
+      {
+       "mean": "59",
+       "sd": "16"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "TG mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "140",
+       "sd": "73"
+      },
+      {
+       "mean": "142",
+       "sd": "86"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "HbA1c",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "5.5",
+       "sd": "0.9"
+      },
+      {
+       "mean": "5.6",
+       "sd": "1.0"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "FPG mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "110",
+       "sd": "30"
+      },
+      {
+       "mean": "114",
+       "sd": "37"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Creatinine mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "0.7",
+       "sd": "0.2"
+      },
+      {
+       "mean": "0.7",
+       "sd": "0.2"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Sodium",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "142",
+       "sd": "2"
+      },
+      {
+       "mean": "142",
+       "sd": "3"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Potassium",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "4.1",
+       "sd": "0.4"
+      },
+      {
+       "mean": "4.2",
+       "sd": "1.4"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Current smoker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Current smoker",
+       "counts": [
+        23,
+        30
+       ],
+       "pcts": [
+        "4",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Diabetes",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Diabetes",
+       "counts": [
+        78,
+        94
+       ],
+       "pcts": [
+        "15",
+        "18"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Hyperlipidaemia",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Hyperlipidaemia",
+       "counts": [
+        295,
+        301
+       ],
+       "pcts": [
+        "57",
+        "58"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CHD",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "CHD",
+       "counts": [
+        117,
+        119
+       ],
+       "pcts": [
+        "22",
+        "23"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Heart failure",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Heart failure",
+       "counts": [
+        53,
+        52
+       ],
+       "pcts": [
+        "10",
+        "10"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Atrial fibrillation",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Atrial fibrillation",
+       "counts": [
+        33,
+        24
+       ],
+       "pcts": [
+        "6",
+        "5"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CCB",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "CCB",
+       "counts": [
+        374,
+        369
+       ],
+       "pcts": [
+        "72",
+        "71"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "ACEI",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "ACEI",
+       "counts": [
+        177,
+        161
+       ],
+       "pcts": [
+        "34",
+        "31"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Beta-blocker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Beta-blocker",
+       "counts": [
+        156,
+        144
+       ],
+       "pcts": [
+        "30",
+        "28"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Alpha-blocker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Alpha-blocker",
+       "counts": [
+        26,
+        31
+       ],
+       "pcts": [
+        "5",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Thiazide",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Thiazide",
+       "counts": [
+        13,
+        18
+       ],
+       "pcts": [
+        "2",
+        "3"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other diuretics",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other diuretics",
+       "counts": [
+        41,
+        48
+       ],
+       "pcts": [
+        "8",
+        "9"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antialdosterone",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antialdosterone",
+       "counts": [
+        16,
+        24
+       ],
+       "pcts": [
+        "3",
+        "5"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antiarrhythmic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antiarrhythmic",
+       "counts": [
+        32,
+        18
+       ],
+       "pcts": [
+        "6",
+        "3"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Nicorandil",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Nicorandil",
+       "counts": [
+        22,
+        26
+       ],
+       "pcts": [
+        "4",
+        "5"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Anticoagulant",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Anticoagulant",
+       "counts": [
+        13,
+        16
+       ],
+       "pcts": [
+        "2",
+        "3"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antiplatelet",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antiplatelet",
+       "counts": [
+        72,
+        85
+       ],
+       "pcts": [
+        "14",
+        "16"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Nitrate",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Nitrate",
+       "counts": [
+        64,
+        75
+       ],
+       "pcts": [
+        "12",
+        "15"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Inotropic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Inotropic",
+       "counts": [
+        2,
+        4
+       ],
+       "pcts": [
+        "0.4",
+        "0.8"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Digoxin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Digoxin",
+       "counts": [
+        20,
+        16
+       ],
+       "pcts": [
+        "4",
+        "3"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Statin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Statin",
+       "counts": [
+        180,
+        192
+       ],
+       "pcts": [
+        "35",
+        "37"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Fibrate",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Fibrate",
+       "counts": [
+        7,
+        11
+       ],
+       "pcts": [
+        "1.3",
+        "2"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other lipid",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other lipid",
+       "counts": [
+        12,
+        9
+       ],
+       "pcts": [
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "SU",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "SU",
+       "counts": [
+        31,
+        36
+       ],
+       "pcts": [
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other hypoglycaemic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other hypoglycaemic",
+       "counts": [
+        21,
+        23
+       ],
+       "pcts": [
+        "4",
+        "4"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Insulin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Insulin",
+       "counts": [
+        4,
+        5
+       ],
+       "pcts": [
+        "0.8",
+        "1.0"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  },
+  {
+   "label": "Men",
+   "arms": [
+    "Valsartan",
+    "Non-ARB"
+   ],
+   "n": [
+    1020,
+    1023
+   ],
+   "variables": [
+    {
+     "name": "Age",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "64",
+       "sd": "10"
+      },
+      {
+       "mean": "64",
+       "sd": "10"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "SBP",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "139",
+       "sd": "11"
+      },
+      {
+       "mean": "139",
+       "sd": "10"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "DBP",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "82",
+       "sd": "10"
+      },
+      {
+       "mean": "82",
+       "sd": "11"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Heart rate",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "71",
+       "sd": "11"
+      },
+      {
+       "mean": "71",
+       "sd": "11"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "BMI",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "24",
+       "sd": "3"
+      },
+      {
+       "mean": "24",
+       "sd": "3"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CTR",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "50",
+       "sd": "5"
+      },
+      {
+       "mean": "50",
+       "sd": "5"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "ECG SV1+RV5",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "30",
+       "sd": "11"
+      },
+      {
+       "mean": "30",
+       "sd": "11"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "EF",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "60",
+       "sd": "11"
+      },
+      {
+       "mean": "60",
+       "sd": "11"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "FS",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "37",
+       "sd": "8"
+      },
+      {
+       "mean": "36",
+       "sd": "8"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "LVMI",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "140",
+       "sd": "39"
+      },
+      {
+       "mean": "142",
+       "sd": "42"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "TC mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "201",
+       "sd": "32"
+      },
+      {
+       "mean": "201",
+       "sd": "33"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "LDL mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "118",
+       "sd": "30"
+      },
+      {
+       "mean": "118",
+       "sd": "30"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "HDL mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "52",
+       "sd": "14"
+      },
+      {
+       "mean": "53",
+       "sd": "14"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "TG mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "157",
+       "sd": "89"
+      },
+      {
+       "mean": "150",
+       "sd": "85"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "HbA1c",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "5.7",
+       "sd": "1.0"
+      },
+      {
+       "mean": "5.6",
+       "sd": "0.9"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "FPG mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "119",
+       "sd": "37"
+      },
+      {
+       "mean": "120",
+       "sd": "39"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Creatinine mg/dl",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "0.9",
+       "sd": "0.2"
+      },
+      {
+       "mean": "0.9",
+       "sd": "0.2"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Sodium",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "141",
+       "sd": "3"
+      },
+      {
+       "mean": "141",
+       "sd": "2"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Potassium",
+     "type": "continuous",
+     "values": [
+      {
+       "mean": "4.2",
+       "sd": "0.4"
+      },
+      {
+       "mean": "4.2",
+       "sd": "0.4"
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Current smoker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Current smoker",
+       "counts": [
+        236,
+        232
+       ],
+       "pcts": [
+        "23",
+        "23"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Diabetes",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Diabetes",
+       "counts": [
+        237,
+        220
+       ],
+       "pcts": [
+        "23",
+        "22"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Hyperlipidaemia",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Hyperlipidaemia",
+       "counts": [
+        517,
+        512
+       ],
+       "pcts": [
+        "51",
+        "50"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CHD",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "CHD",
+       "counts": [
+        397,
+        403
+       ],
+       "pcts": [
+        "39",
+        "40"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Heart failure",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Heart failure",
+       "counts": [
+        123,
+        122
+       ],
+       "pcts": [
+        "12",
+        "12"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "Atrial fibrillation",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Atrial fibrillation",
+       "counts": [
+        82,
+        78
+       ],
+       "pcts": [
+        "8",
+        "8"
+       ]
+      }
+     ],
+     "source": "Table 1"
+    },
+    {
+     "name": "CCB",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "CCB",
+       "counts": [
+        667,
+        642
+       ],
+       "pcts": [
+        "65",
+        "63"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "ACEI",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "ACEI",
+       "counts": [
+        371,
+        364
+       ],
+       "pcts": [
+        "36",
+        "36"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Beta-blocker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Beta-blocker",
+       "counts": [
+        330,
+        358
+       ],
+       "pcts": [
+        "32",
+        "35"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Alpha-blocker",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Alpha-blocker",
+       "counts": [
+        48,
+        62
+       ],
+       "pcts": [
+        "5",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Thiazide",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Thiazide",
+       "counts": [
+        16,
+        21
+       ],
+       "pcts": [
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other diuretics",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other diuretics",
+       "counts": [
+        76,
+        78
+       ],
+       "pcts": [
+        "7",
+        "8"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antialdosterone",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antialdosterone",
+       "counts": [
+        36,
+        40
+       ],
+       "pcts": [
+        "4",
+        "4"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antiarrhythmic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antiarrhythmic",
+       "counts": [
+        48,
+        60
+       ],
+       "pcts": [
+        "5",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Nicorandil",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Nicorandil",
+       "counts": [
+        71,
+        66
+       ],
+       "pcts": [
+        "7",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Anticoagulant",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Anticoagulant",
+       "counts": [
+        42,
+        51
+       ],
+       "pcts": [
+        "4",
+        "5"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Antiplatelet",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Antiplatelet",
+       "counts": [
+        348,
+        342
+       ],
+       "pcts": [
+        "34",
+        "33"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Nitrate",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Nitrate",
+       "counts": [
+        246,
+        205
+       ],
+       "pcts": [
+        "24",
+        "20"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Inotropic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Inotropic",
+       "counts": [
+        6,
+        5
+       ],
+       "pcts": [
+        "0.6",
+        "0.5"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Digoxin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Digoxin",
+       "counts": [
+        51,
+        39
+       ],
+       "pcts": [
+        "5",
+        "4"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Statin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Statin",
+       "counts": [
+        281,
+        298
+       ],
+       "pcts": [
+        "28",
+        "29"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Fibrate",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Fibrate",
+       "counts": [
+        35,
+        26
+       ],
+       "pcts": [
+        "3",
+        "3"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other lipid",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other lipid",
+       "counts": [
+        34,
+        25
+       ],
+       "pcts": [
+        "3",
+        "2"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "SU",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "SU",
+       "counts": [
+        81,
+        59
+       ],
+       "pcts": [
+        "8",
+        "6"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Other hypoglycaemic",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Other hypoglycaemic",
+       "counts": [
+        43,
+        37
+       ],
+       "pcts": [
+        "4",
+        "4"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    },
+    {
+     "name": "Insulin",
+     "type": "categorical",
+     "levels": [
+      {
+       "level": "Insulin",
+       "counts": [
+        19,
+        18
+       ],
+       "pcts": [
+        "2",
+        "2"
+       ]
+      }
+     ],
+     "source": "Table 2"
+    }
+   ]
+  }
+ ]
+}

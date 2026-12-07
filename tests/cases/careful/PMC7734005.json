@@ -1,0 +1,334 @@
+{
+ "paper": {
+  "id": "PMC7734005",
+  "citation": "KEYNOTE-024 Japan subset, Cancer Sci 2020;111:4480",
+  "status": "retracted",
+  "extraction": "careful (AI, JATS text/tables); KM risk tables in Fig 2 not available"
+ },
+ "endpoints": [
+  {
+   "name": "PFS",
+   "hr_rows": [
+    {
+     "label": "PFS / Overall",
+     "partition": "Overall",
+     "hr": "0.27",
+     "lo": "0.11",
+     "hi": "0.65",
+     "level": 95,
+     "events_arm1": 10,
+     "events_arm0": 17,
+     "n_total": 40,
+     "ci_method": "unknown",
+     "stratified": false,
+     "source": "Results p.4482"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "n_randomized": 21,
+     "events": 10,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "64",
+       "lo": "39",
+       "hi": "81"
+      }
+     ],
+     "median": {
+      "value": "41.4",
+      "lo": "4.2",
+      "hi": "42.5"
+     }
+    },
+    {
+     "arm": "Chemotherapy",
+     "n_randomized": 19,
+     "events": 17,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "25",
+       "lo": "9",
+       "hi": "46"
+      }
+     ],
+     "median": {
+      "value": "4.1",
+      "lo": "2.8",
+      "hi": "8.3"
+     }
+    }
+   ]
+  },
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS / Overall",
+     "partition": "Overall",
+     "hr": "0.39",
+     "lo": "0.17",
+     "hi": "0.91",
+     "level": 95,
+     "events_arm1": 9,
+     "events_arm0": 14,
+     "n_total": 40,
+     "ci_method": "unknown",
+     "stratified": false,
+     "source": "Results"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Pembrolizumab",
+     "n_randomized": 21,
+     "events": 9,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "86",
+       "lo": "62",
+       "hi": "95"
+      },
+      {
+       "t": 24,
+       "S": "71",
+       "lo": "47",
+       "hi": "86"
+      },
+      {
+       "t": 36,
+       "S": "67",
+       "lo": "43",
+       "hi": "83"
+      }
+     ],
+     "median": {
+      "value": "NR"
+     }
+    },
+    {
+     "arm": "Chemotherapy",
+     "n_randomized": 19,
+     "events": 14,
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "63",
+       "lo": "38",
+       "hi": "80"
+      },
+      {
+       "t": 24,
+       "S": "37",
+       "lo": "17",
+       "hi": "58"
+      },
+      {
+       "t": 36,
+       "S": "26",
+       "lo": "10",
+       "hi": "47"
+      }
+     ],
+     "median": {
+      "value": "21.5",
+      "lo": "5.2",
+      "hi": "35.0"
+     }
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "ORR pembro",
+    "num": 13,
+    "den": 21,
+    "pct": "62"
+   },
+   {
+    "label": "ORR chemo",
+    "num": 5,
+    "den": 19,
+    "pct": "26"
+   },
+   {
+    "label": "TRAE grade 3-5 pembro",
+    "num": 8,
+    "den": 21,
+    "pct": "38"
+   },
+   {
+    "label": "TRAE grade 3-5 chemo",
+    "num": 9,
+    "den": 19,
+    "pct": "47"
+   },
+   {
+    "label": "imAE pembro",
+    "num": 11,
+    "den": 21,
+    "pct": "52"
+   },
+   {
+    "label": "imAE chemo",
+    "num": 4,
+    "den": 19,
+    "pct": "21"
+   }
+  ]
+ },
+ "baseline": {
+  "arms": [
+   "Pembrolizumab",
+   "Chemotherapy"
+  ],
+  "n": [
+   21,
+   19
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "median",
+    "values": [
+     {
+      "median": "66",
+      "lo": "40",
+      "hi": "80"
+     },
+     {
+      "median": "67",
+      "lo": "53",
+      "hi": "77"
+     }
+    ]
+   },
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       16,
+       18
+      ],
+      "pcts": [
+       "76",
+       "95"
+      ]
+     },
+     {
+      "level": "Female",
+      "counts": [
+       5,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "name": "ECOG",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "0",
+      "counts": [
+       7,
+       8
+      ],
+      "pcts": [
+       "33",
+       "42"
+      ]
+     },
+     {
+      "level": "1",
+      "counts": [
+       14,
+       11
+      ],
+      "pcts": [
+       "67",
+       "58"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Smoking",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Former/current",
+      "counts": [
+       20,
+       19
+      ],
+      "pcts": [
+       "95",
+       "100"
+      ]
+     },
+     {
+      "level": "Never",
+      "counts": [
+       1,
+       0
+      ],
+      "pcts": [
+       "5",
+       "0"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Histology",
+    "type": "categorical",
+    "complete": true,
+    "stratified": false,
+    "source": "Table 1",
+    "levels": [
+     {
+      "level": "Squamous",
+      "counts": [
+       3,
+       1
+      ],
+      "pcts": [
+       "14",
+       "5"
+      ]
+     },
+     {
+      "level": "Nonsquamous",
+      "counts": [
+       18,
+       18
+      ],
+      "pcts": [
+       "86",
+       "95"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

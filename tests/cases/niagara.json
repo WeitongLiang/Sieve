@@ -1,0 +1,1345 @@
+{
+ "paper": {
+  "id": "niagara",
+  "citation": "Powles T et al. N Engl J Med 2024;391:1773-86 (NIAGARA)",
+  "status": "published"
+ },
+ "expected": {
+  "level": 1,
+  "note": "one typo: Fig 3A prints 136/553 (25.5); 136/533=25.5%. Real large trials sit near the information bound (EFS s/arm-bound ~1.003)."
+ },
+ "endpoints": [
+  {
+   "name": "EFS",
+   "hr_rows": [
+    {
+     "label": "EFS / Overall",
+     "partition": "Overall",
+     "events_arm1": 187,
+     "events_arm0": 246,
+     "n_total": 1063,
+     "hr": "0.68",
+     "lo": "0.56",
+     "hi": "0.82",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": true,
+     "ties": "efron",
+     "p_value": "<0.001",
+     "source": "abstract; p7"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Durvalumab",
+     "n_randomized": 533,
+     "events": 187,
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "67.8",
+       "lo": "63.6",
+       "hi": "71.7"
+      }
+     ],
+     "median": {
+      "value": "NR"
+     },
+     "source": "p7, Fig 2A"
+    },
+    {
+     "arm": "Comparison",
+     "n_randomized": 530,
+     "events": 246,
+     "landmarks": [
+      {
+       "t": 24,
+       "S": "59.8",
+       "lo": "55.4",
+       "hi": "64.0"
+      }
+     ],
+     "median": {
+      "value": "46.1",
+      "lo": "32.2",
+      "hi": "NR"
+     },
+     "source": "p7, Fig 2A"
+    }
+   ]
+  },
+  {
+   "name": "OS",
+   "hr_rows": [
+    {
+     "label": "OS / All patients / Overall",
+     "partition": "Overall",
+     "subgroup": "Overall",
+     "events_arm1": 136,
+     "events_arm0": 169,
+     "n_total": 1063,
+     "hr": "0.75",
+     "lo": "0.59",
+     "hi": "0.93",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": true,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "p_value": "0.01",
+     "p_test": "stratified log-rank"
+    },
+    {
+     "label": "OS / Age / <65 yr",
+     "partition": "Age",
+     "subgroup": "<65 yr",
+     "events_arm1": 58,
+     "events_arm0": 73,
+     "n_total": 499,
+     "hr": "0.70",
+     "lo": "0.49",
+     "hi": "0.98",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Age / >=65 yr",
+     "partition": "Age",
+     "subgroup": ">=65 yr",
+     "events_arm1": 78,
+     "events_arm0": 96,
+     "n_total": 564,
+     "hr": "0.80",
+     "lo": "0.59",
+     "hi": "1.07",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Sex / Male",
+     "partition": "Sex",
+     "subgroup": "Male",
+     "events_arm1": 114,
+     "events_arm0": 133,
+     "n_total": 870,
+     "hr": "0.80",
+     "lo": "0.62",
+     "hi": "1.02",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Sex / Female",
+     "partition": "Sex",
+     "subgroup": "Female",
+     "events_arm1": 22,
+     "events_arm0": 36,
+     "n_total": 193,
+     "hr": "0.56",
+     "lo": "0.32",
+     "hi": "0.94",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Race / White",
+     "partition": "Race",
+     "subgroup": "White",
+     "events_arm1": 97,
+     "events_arm0": 130,
+     "n_total": 712,
+     "hr": "0.70",
+     "lo": "0.53",
+     "hi": "0.90",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Race / Non-White",
+     "partition": "Race",
+     "subgroup": "Non-White",
+     "events_arm1": 37,
+     "events_arm0": 34,
+     "n_total": 315,
+     "hr": "0.94",
+     "lo": "0.59",
+     "hi": "1.51",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Region / Asia",
+     "partition": "Region",
+     "subgroup": "Asia",
+     "events_arm1": 34,
+     "events_arm0": 32,
+     "n_total": 294,
+     "hr": "0.98",
+     "lo": "0.60",
+     "hi": "1.60",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Region / Europe",
+     "partition": "Region",
+     "subgroup": "Europe",
+     "events_arm1": 76,
+     "events_arm0": 96,
+     "n_total": 552,
+     "hr": "0.79",
+     "lo": "0.58",
+     "hi": "1.07",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Region / North America and Australia",
+     "partition": "Region",
+     "subgroup": "North America and Australia",
+     "events_arm1": 11,
+     "events_arm0": 20,
+     "n_total": 128,
+     "hr": "0.51",
+     "lo": "0.23",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Region / South America",
+     "partition": "Region",
+     "subgroup": "South America",
+     "events_arm1": 15,
+     "events_arm0": 21,
+     "n_total": 89,
+     "hr": "0.43",
+     "lo": "0.22",
+     "hi": "0.84",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Histology / Urothelial carcinoma",
+     "partition": "Histology",
+     "subgroup": "Urothelial carcinoma",
+     "events_arm1": 117,
+     "events_arm0": 130,
+     "n_total": 898,
+     "hr": "0.81",
+     "lo": "0.63",
+     "hi": "1.04",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Histology / Divergent/subtypes",
+     "partition": "Histology",
+     "subgroup": "Divergent/subtypes",
+     "events_arm1": 19,
+     "events_arm0": 39,
+     "n_total": 165,
+     "hr": "0.53",
+     "lo": "0.30",
+     "hi": "0.90",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Previous BCG / Yes",
+     "partition": "Previous BCG",
+     "subgroup": "Yes",
+     "events_arm1": 7,
+     "events_arm0": 8,
+     "n_total": 57,
+     "hr": "NC",
+     "lo": "NC",
+     "hi": "NC",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Previous BCG / No",
+     "partition": "Previous BCG",
+     "subgroup": "No",
+     "events_arm1": 129,
+     "events_arm0": 161,
+     "n_total": 1006,
+     "hr": "0.75",
+     "lo": "0.60",
+     "hi": "0.95",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Node stage / N0",
+     "partition": "Node stage",
+     "subgroup": "N0",
+     "events_arm1": 130,
+     "events_arm0": 160,
+     "n_total": 1005,
+     "hr": "0.75",
+     "lo": "0.59",
+     "hi": "0.94",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Node stage / N1",
+     "partition": "Node stage",
+     "subgroup": "N1",
+     "events_arm1": 6,
+     "events_arm0": 9,
+     "n_total": 58,
+     "hr": "NC",
+     "lo": "NC",
+     "hi": "NC",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Tumor stage / T2N0",
+     "partition": "Tumor stage",
+     "subgroup": "T2N0",
+     "events_arm1": 56,
+     "events_arm0": 60,
+     "n_total": 428,
+     "hr": "0.89",
+     "lo": "0.61",
+     "hi": "1.28",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / Tumor stage / >T2N0",
+     "partition": "Tumor stage",
+     "subgroup": ">T2N0",
+     "events_arm1": 80,
+     "events_arm0": 109,
+     "n_total": 635,
+     "hr": "0.67",
+     "lo": "0.50",
+     "hi": "0.89",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / CrCl / >=60",
+     "partition": "CrCl",
+     "subgroup": ">=60",
+     "events_arm1": 99,
+     "events_arm0": 131,
+     "n_total": 862,
+     "hr": "0.70",
+     "lo": "0.54",
+     "hi": "0.91",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / CrCl / 40-<60",
+     "partition": "CrCl",
+     "subgroup": "40-<60",
+     "events_arm1": 37,
+     "events_arm0": 38,
+     "n_total": 201,
+     "hr": "0.89",
+     "lo": "0.56",
+     "hi": "1.40",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / PD-L1 / High",
+     "partition": "PD-L1",
+     "subgroup": "High",
+     "events_arm1": 99,
+     "events_arm0": 112,
+     "n_total": 777,
+     "hr": "0.83",
+     "lo": "0.63",
+     "hi": "1.09",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    },
+    {
+     "label": "OS / PD-L1 / Low or none",
+     "partition": "PD-L1",
+     "subgroup": "Low or none",
+     "events_arm1": 37,
+     "events_arm0": 57,
+     "n_total": 286,
+     "hr": "0.58",
+     "lo": "0.38",
+     "hi": "0.88",
+     "level": 95,
+     "ci_method": "unknown",
+     "stratified": false,
+     "ties": "efron",
+     "source": "Powles 2024 NEJM Fig 3B p1782"
+    }
+   ],
+   "arms": [
+    {
+     "arm": "Durvalumab",
+     "n_randomized": 533,
+     "events": 136,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57,
+       60
+      ],
+      "at_risk": [
+       533,
+       517,
+       492,
+       468,
+       446,
+       434,
+       423,
+       410,
+       400,
+       349,
+       295,
+       238,
+       182,
+       125,
+       96,
+       68,
+       34,
+       21,
+       7,
+       1,
+       0
+      ],
+      "times_note": "times inferred from column layout (every 3 mo); verify"
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "89.5"
+      },
+      {
+       "t": 24,
+       "S": "82.2",
+       "lo": "78.7",
+       "hi": "85.2"
+      }
+     ],
+     "source": "Fig 3A p1782",
+     "role": "experimental"
+    },
+    {
+     "arm": "Comparison",
+     "n_randomized": 530,
+     "events": 169,
+     "risk_table": {
+      "times": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57,
+       60
+      ],
+      "at_risk": [
+       530,
+       507,
+       467,
+       438,
+       413,
+       392,
+       378,
+       368,
+       358,
+       311,
+       259,
+       215,
+       174,
+       113,
+       90,
+       60,
+       38,
+       21,
+       10,
+       2,
+       0
+      ]
+     },
+     "landmarks": [
+      {
+       "t": 12,
+       "S": "86.5"
+      },
+      {
+       "t": 24,
+       "S": "75.2",
+       "lo": "71.3",
+       "hi": "78.8"
+      }
+     ],
+     "source": "Fig 3A p1782",
+     "role": "control"
+    }
+   ]
+  }
+ ],
+ "consistency": {
+  "counts": [
+   {
+    "label": "OS deaths durvalumab (Fig 3A)",
+    "num": 136,
+    "den": 553,
+    "pct": "25.5",
+    "candidate_dens": [
+     533
+    ],
+    "source": "Fig 3A"
+   },
+   {
+    "label": "OS deaths comparison (Fig 3A)",
+    "num": 169,
+    "den": 530,
+    "pct": "31.9"
+   },
+   {
+    "label": "OS deaths durvalumab (text p7)",
+    "num": 136,
+    "den": 533,
+    "pct": "25.5"
+   },
+   {
+    "label": "EFS events durvalumab",
+    "num": 187,
+    "den": 533,
+    "pct": "35.1"
+   },
+   {
+    "label": "EFS events comparison",
+    "num": 246,
+    "den": 530,
+    "pct": "46.4"
+   },
+   {
+    "label": "pCR durvalumab primary",
+    "num": 180,
+    "den": 533,
+    "pct": "33.8"
+   },
+   {
+    "label": "pCR comparison primary",
+    "num": 137,
+    "den": 530,
+    "pct": "25.8"
+   },
+   {
+    "label": "pCR durvalumab reanalysis",
+    "num": 199,
+    "den": 533,
+    "pct": "37.3"
+   },
+   {
+    "label": "pCR comparison reanalysis",
+    "num": 146,
+    "den": 530,
+    "pct": "27.5"
+   },
+   {
+    "label": "Radical cystectomy durvalumab",
+    "num": 469,
+    "den": 533,
+    "pct": "88.0"
+   },
+   {
+    "label": "Radical cystectomy comparison",
+    "num": 441,
+    "den": 530,
+    "pct": "83.2"
+   }
+  ],
+  "partitions": [
+   {
+    "label": "OS / Age",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "<65 yr",
+      "events": 131,
+      "n": 499
+     },
+     {
+      "sub": ">=65 yr",
+      "events": 174,
+      "n": 564
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Sex",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "Male",
+      "events": 247,
+      "n": 870
+     },
+     {
+      "sub": "Female",
+      "events": 58,
+      "n": 193
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Race",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "White",
+      "events": 227,
+      "n": 712
+     },
+     {
+      "sub": "Non-White",
+      "events": 71,
+      "n": 315
+     }
+    ],
+    "exhaustive": false
+   },
+   {
+    "label": "OS / Region",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "Asia",
+      "events": 66,
+      "n": 294
+     },
+     {
+      "sub": "Europe",
+      "events": 172,
+      "n": 552
+     },
+     {
+      "sub": "North America and Australia",
+      "events": 31,
+      "n": 128
+     },
+     {
+      "sub": "South America",
+      "events": 36,
+      "n": 89
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Histology",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "Urothelial carcinoma",
+      "events": 247,
+      "n": 898
+     },
+     {
+      "sub": "Divergent/subtypes",
+      "events": 58,
+      "n": 165
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Previous BCG",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "Yes",
+      "events": 15,
+      "n": 57
+     },
+     {
+      "sub": "No",
+      "events": 290,
+      "n": 1006
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Node stage",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "N0",
+      "events": 290,
+      "n": 1005
+     },
+     {
+      "sub": "N1",
+      "events": 15,
+      "n": 58
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / Tumor stage",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "T2N0",
+      "events": 116,
+      "n": 428
+     },
+     {
+      "sub": ">T2N0",
+      "events": 189,
+      "n": 635
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / CrCl",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": ">=60",
+      "events": 230,
+      "n": 862
+     },
+     {
+      "sub": "40-<60",
+      "events": 75,
+      "n": 201
+     }
+    ],
+    "exhaustive": true
+   },
+   {
+    "label": "OS / PD-L1",
+    "overall": {
+     "events": 305,
+     "n": 1063
+    },
+    "rows": [
+     {
+      "sub": "High",
+      "events": 211,
+      "n": 777
+     },
+     {
+      "sub": "Low or none",
+      "events": 94,
+      "n": 286
+     }
+    ],
+    "exhaustive": true
+   }
+  ]
+ },
+ "design": [
+  {
+   "label": "EFS",
+   "sample_size": {
+    "hr": 0.73,
+    "alpha_two_sided": 0.049,
+    "power": 0.9,
+    "planned_events": 451
+   },
+   "interim": {
+    "planned_events": 410,
+    "reported_events": 433,
+    "critical_hr": 0.81,
+    "observed_hr": 0.68,
+    "declared_significant": true
+   }
+  }
+ ],
+ "baseline": {
+  "arms": [
+   "Durvalumab",
+   "Comparison"
+  ],
+  "n": [
+   533,
+   530
+  ],
+  "variables": [
+   {
+    "name": "Age",
+    "type": "median",
+    "values": [
+     {
+      "median": "65",
+      "lo": "34",
+      "hi": "84"
+     },
+     {
+      "median": "66",
+      "lo": "32",
+      "hi": "83"
+     }
+    ]
+   },
+   {
+    "name": "Age >=75",
+    "type": "categorical",
+    "stratified": false,
+    "complete": false,
+    "levels": [
+     {
+      "level": "Age >=75",
+      "counts": [
+       58,
+       63
+      ],
+      "pcts": [
+       "10.9",
+       "11.9"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Sex",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "Male",
+      "counts": [
+       437,
+       433
+      ],
+      "pcts": [
+       "82.0",
+       "81.7"
+      ]
+     },
+     {
+      "level": "Female",
+      "counts": [
+       96,
+       97
+      ],
+      "pcts": [
+       "18.0",
+       "18.3"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Race",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "White",
+      "counts": [
+       354,
+       358
+      ],
+      "pcts": [
+       "66.4",
+       "67.5"
+      ]
+     },
+     {
+      "level": "Asian",
+      "counts": [
+       152,
+       145
+      ],
+      "pcts": [
+       "28.5",
+       "27.4"
+      ]
+     },
+     {
+      "level": "Black",
+      "counts": [
+       6,
+       4
+      ],
+      "pcts": [
+       "1.1",
+       "0.8"
+      ]
+     },
+     {
+      "level": "Other",
+      "counts": [
+       7,
+       1
+      ],
+      "pcts": [
+       "1.3",
+       "0.2"
+      ]
+     },
+     {
+      "level": "Missing",
+      "counts": [
+       14,
+       22
+      ],
+      "pcts": [
+       "2.6",
+       "4.2"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Region",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "Europe",
+      "counts": [
+       265,
+       287
+      ],
+      "pcts": [
+       "49.7",
+       "54.2"
+      ]
+     },
+     {
+      "level": "Asia",
+      "counts": [
+       151,
+       143
+      ],
+      "pcts": [
+       "28.3",
+       "27.0"
+      ]
+     },
+     {
+      "level": "North America and Australia",
+      "counts": [
+       66,
+       62
+      ],
+      "pcts": [
+       "12.4",
+       "11.7"
+      ]
+     },
+     {
+      "level": "South America",
+      "counts": [
+       51,
+       38
+      ],
+      "pcts": [
+       "9.6",
+       "7.2"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "ECOG",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "0",
+      "counts": [
+       418,
+       415
+      ],
+      "pcts": [
+       "78.4",
+       "78.3"
+      ]
+     },
+     {
+      "level": "1",
+      "counts": [
+       115,
+       115
+      ],
+      "pcts": [
+       "21.6",
+       "21.7"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Smoking",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "Current",
+      "counts": [
+       122,
+       130
+      ],
+      "pcts": [
+       "22.9",
+       "24.5"
+      ]
+     },
+     {
+      "level": "Former",
+      "counts": [
+       255,
+       269
+      ],
+      "pcts": [
+       "47.8",
+       "50.8"
+      ]
+     },
+     {
+      "level": "Never",
+      "counts": [
+       144,
+       120
+      ],
+      "pcts": [
+       "27.0",
+       "22.6"
+      ]
+     },
+     {
+      "level": "Missing",
+      "counts": [
+       12,
+       11
+      ],
+      "pcts": [
+       "2.3",
+       "2.1"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Histology",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "UC NOS",
+      "counts": [
+       457,
+       441
+      ],
+      "pcts": [
+       "85.7",
+       "83.2"
+      ]
+     },
+     {
+      "level": "Squamous diff",
+      "counts": [
+       38,
+       49
+      ],
+      "pcts": [
+       "7.1",
+       "9.2"
+      ]
+     },
+     {
+      "level": "Glandular diff",
+      "counts": [
+       10,
+       15
+      ],
+      "pcts": [
+       "1.9",
+       "2.8"
+      ]
+     },
+     {
+      "level": "Other subtype",
+      "counts": [
+       28,
+       25
+      ],
+      "pcts": [
+       "5.3",
+       "4.7"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Tumor stage",
+    "type": "categorical",
+    "stratified": true,
+    "complete": true,
+    "levels": [
+     {
+      "level": "T2N0",
+      "counts": [
+       215,
+       213
+      ],
+      "pcts": [
+       "40.3",
+       "40.2"
+      ]
+     },
+     {
+      "level": ">T2N0",
+      "counts": [
+       318,
+       317
+      ],
+      "pcts": [
+       "59.7",
+       "59.8"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "Node stage",
+    "type": "categorical",
+    "stratified": false,
+    "complete": true,
+    "levels": [
+     {
+      "level": "N0",
+      "counts": [
+       505,
+       500
+      ],
+      "pcts": [
+       "94.7",
+       "94.3"
+      ]
+     },
+     {
+      "level": "N1",
+      "counts": [
+       28,
+       30
+      ],
+      "pcts": [
+       "5.3",
+       "5.7"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "CrCl",
+    "type": "categorical",
+    "stratified": true,
+    "complete": true,
+    "levels": [
+     {
+      "level": ">=60",
+      "counts": [
+       432,
+       430
+      ],
+      "pcts": [
+       "81.1",
+       "81.1"
+      ]
+     },
+     {
+      "level": "40-<60",
+      "counts": [
+       101,
+       100
+      ],
+      "pcts": [
+       "18.9",
+       "18.9"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   },
+   {
+    "name": "PD-L1",
+    "type": "categorical",
+    "stratified": true,
+    "complete": true,
+    "levels": [
+     {
+      "level": "High",
+      "counts": [
+       389,
+       388
+      ],
+      "pcts": [
+       "73.0",
+       "73.2"
+      ]
+     },
+     {
+      "level": "Low/none",
+      "counts": [
+       144,
+       142
+      ],
+      "pcts": [
+       "27.0",
+       "26.8"
+      ]
+     }
+    ],
+    "source": "Table 1 p4-5"
+   }
+  ]
+ }
+}
