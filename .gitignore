@@ -5,3 +5,8 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# 运行生成的结果（每次可重新生成）
+*.findings.json
+*.report.md
+tests/results/

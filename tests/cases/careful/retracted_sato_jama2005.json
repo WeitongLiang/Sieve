@@ -2,7 +2,8 @@
  "paper": {
   "id": "retracted_sato_jama2005",
   "citation": "Sato Y et al. Effect of folate and mecobalamin on hip fractures in patients with stroke. JAMA 2005;293:1082 (retracted 2016)",
-  "set": "retracted"
+  "set": "retracted",
+  "hr_model_stated": "adjusted ... by Cox proportional hazards regression model analysis"
  },
  "endpoints": [
   {
@@ -19,7 +20,8 @@
      "events_arm1": 6,
      "events_arm0": 27,
      "events_total": 33,
-     "source": "Results p1085"
+     "source": "Results p1085",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -114,7 +116,8 @@
      "events_arm1": 8,
      "events_arm0": 32,
      "events_total": 40,
-     "source": "Results p1085"
+     "source": "Results p1085",
+     "hr_model": "cox"
     }
    ],
    "arms": [

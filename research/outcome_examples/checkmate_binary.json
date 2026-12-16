@@ -1,0 +1,29 @@
+{
+  "paper": {
+    "id": "checkmate_binary"
+  },
+  "consistency": {
+    "binary_partitions": [
+      {
+        "label": "CheckMate 816, pathological complete response by sex",
+        "strata": [
+          {
+            "label": "Male",
+            "a": 29,
+            "n1": 128,
+            "b": 3,
+            "n0": 127
+          },
+          {
+            "label": "Female",
+            "a": 14,
+            "n1": 51,
+            "b": 1,
+            "n0": 52
+          }
+        ],
+        "source": "Forde et al. Table 1 and Figure 2B"
+      }
+    ]
+  }
+}

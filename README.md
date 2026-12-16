@@ -1,56 +1,161 @@
-# outcome-audit（v0.4.1）
+# Sieve
 
-> **定位：初筛，不是鉴定。** 目标是把需要人工核验的论文排到前面（L2/L3），而不是查出每一个问题。
-> 等级只表示人工核查的优先级，阈值尚未校准；任何发现都只说明“与文中声明的分析约定不相容”，
-> 不能据此认定错误、不端或造假。当前测试结果见 `tests/cases/careful/SUMMARY.md` 与 `tests/cases/round2/SUMMARY.md`。
+Sieve helps researchers decide which results in a published randomized trial deserve a second look. It works with the numbers a reader can see in the paper, including baseline tables, confidence intervals, event counts and the numbers at risk below a survival curve. It requires no individual patient records.
 
-给 AI 初筛生物医学论文结局指标（生存结局、计数结局）用的 skill。AI 负责抽取、选择检验、解释和分级；所有数学判定由 `scripts/` 完成。只用 Python 标准库，Windows 上直接 `python` 即可运行。
+Consider a trial that reports 40 deaths and a hazard ratio of 0.75 with a 95% confidence interval of 0.60 to 0.94. The hazard ratio lies inside its interval. The harder question is whether 40 deaths could give a conventional Cox estimate that precise. Sieve checks the interval against the information available from the deaths and points the reviewer back to the relevant figure.
 
-## 目录
+A researcher, a PDF extraction pipeline or an AI assistant can prepare the data. The Python scripts perform the calculations and assign a review priority. The reviewer then checks the original pages, analysis population and statistical methods before interpreting a finding.
 
-- `SKILL.md`：给 AI 的主指令（流程、SMP/SAP 优先、A/B/C 证据分层、暂定分级、措辞规则、模块状态）
-- `schema/extraction.schema.json`：一篇论文的抽取格式
-- `scripts/`
-  - `hr_ci_check.py`：HR/CI 舍入感知检验（Wald 对称、信息量宽度界、LR 单侧界、Jensen 包络、多水平 CI、p 值一致性）
-  - `risk_table_info_bound.py`：**新**，用 risk table 给 Cox 信息量的对偶上界（memo 第 8 节），仅适用于非分层 HR
-  - `km_summary_check.py`：risk table、删失界、landmark 与中位数、Greenwood 下界（v0.4）
-  - `count_outcome_check.py`：**v0.4 新增**，计数结局（急性加重、癫痫发作等）：均值与发生比例、精确方差上下界、中位数与零的比例、联合整数可行性、率 × 人年、Poisson 精度下界、欠离散（Tier 3，max-p）
-  - `consistency_check.py`：百分比/计数、亚组求和、跨处引用
-  - `baseline_table_check.py`：**新**，Table 1 算术检查 + 连续变量 Carlisle（精确 F、舍入感知）+ 分类变量"差异过大"尾
-  - `rarity_tests.py`：亚组欠离散（max-p）、罕见计数
-  - `design_check.py`：Schoenfeld、interim、**新** alpha spending 推出的信息比例、**新** SMP/SAP 计划 vs 实际
-  - `run_audit.py`：一键运行 + 各维度 + 暂定分级 + 报告；`--variants` 对有歧义的读法取并集
-  - `fetch_samples.py`：**新**，下载测试样本（对照 RCT、撤稿 RCT、Zenodo 已确认错误登记表）
-  - `auto_extract.py`：**新**，从 JATS XML 用正则做抽取草稿（只用于校准）
-  - `calibrate.py`：**新**，在整个样本库上跑审查，输出每项检验在各组中的基础发生率
-- `references/`：分析约定对照表、审查清单（推导 / supplement + SMP / KM 外观）、roadmap
-- `tests/`：用例、回归测试、两个模拟验证脚本
+**If you already extract data from PDFs**, start with [the JSON input guide](INPUT.md) and [a complete one-row example](examples/one_hr.json). You can use the Python tools directly without an AI assistant.
 
-## 下载样本并校准（在你的电脑上运行）
+[Quick start](#quick-start) · [Statistical checks](#what-gets-checked) · [Example output](#example-output) · [Review levels](#how-papers-are-graded) · [Repository guide](#repository-guide)
 
+## How Sieve evaluates a result
+
+Sieve distinguishes three kinds of evidence. The distinction matters because a small probability, a violated bound and a transcription discrepancy call for different follow-up.
+
+| Finding | What Sieve establishes | What to check in the paper |
+| --- | --- | --- |
+| Constraint violation | The reported quantities cannot all hold under the assumptions of the calculation. | Do the counts and interval come from the same analysis? Did the authors use a different variance estimator? |
+| Statistical test | A pattern is unusual under a specified model of randomization, sampling or follow-up. | Could the study design explain the pattern? How many other comparisons were examined? |
+| Consistency item | Two printed numbers disagree, or the reported calculation could not be reproduced. | Check the denominator, units, reference group and table footnotes. |
+
+The [grading code](scripts/grading.py) assigns each finding a category. Use the `category` field in the output when processing results. The first letter of a check ID reflects older naming conventions and does not reliably identify its current role.
+
+## What gets checked
+
+### 1. Baseline characteristics
+
+A randomized trial will generally have some differences between groups at enrollment. If almost every mean in Table 1 is unusually close to its counterpart, the pattern may be more informative than any single row.
+
+For continuous measurements, Sieve uses the arm sizes, means and standard deviations to compare each row and to measure agreement across the table. The joint check uses the [Proschan–Shaw method](https://doi.org/10.1371/journal.pone.0239121), extended to several arms. It adds the squared contrast scores and examines the lower tail of the sum. The reference calculation assumes a common correlation of 0.75 between measurements. Other correlations and the earlier Stouffer calculation are shown for comparison only. The assumed correlation matters because several lab values measured on the same patients can move together.
+
+For categorical characteristics in two arms, Sieve holds the category totals fixed and calculates how often random allocation would produce proportions at least this close. Variables used to balance treatment assignment should be marked in the input. Derived and repeated measurements should also be identified so that the joint test can exclude them.
+
+### 2. Survival outcomes
+
+A hazard ratio and its confidence interval give an estimate of precision. The event count limits how much precision is available. With a total of *D* events, the reference information bound is *D*/4. When the paper specifies a Cox model and provides both arm counts, Sieve uses the sharper bound $D_1D_0/(D_1+D_0)$.
+
+Several other checks become possible as more of the figure is extracted.
+
+- **Arm sizes and event counts** let Sieve simulate the ordering of events and censoring in eligible treatment-only analyses. It compares the reported interval with intervals obtained under administrative and random censoring, retaining the larger tail probability.
+- **Subgroup estimates** let Sieve compare the spread of log hazard ratios with their reported uncertainty. Each comparison uses disjoint groups from one baseline characteristic, such as age. An overall estimate would reuse the same patients.
+- **Numbers at risk and Kaplan–Meier estimates at matching times** help distinguish exits due to events from exits due to censoring. Sieve bounds the number censored and can compare censoring patterns between arms. A few reported landmarks can suffice. There is no need to digitize an entire curve.
+
+### 3. Binary outcomes
+
+For an outcome such as survival at 30 days, the useful entries are the number alive and the number assessed in each arm. They determine a crude odds ratio or risk ratio. Adjustment can change the point estimate, so Sieve skips crude reconstruction for an adjusted effect. When the authors specify an ordinary logistic model, the four cell counts still give a lower bound on the standard error of the log odds ratio.
+
+If the report gives the same counts separately for two disjoint baseline subgroups, Sieve also checks how responses are distributed between them. Conditioning on the response totals removes the unknown common odds ratio. The resulting exact calculation can identify unusually similar subgroup results as well as heterogeneity.
+
+### 4. Recurrent events
+
+A table might report 327 falls among 186 patients, of whom 104 fell at least once. All three numbers matter. The total counts falls, while the last number counts people. The distinction is lost if both are exported as a generic event count.
+
+Sieve checks whether the reported mean, standard deviation, maximum and number affected could come from one set of nonnegative integer counts. It also checks rate-ratio precision against the event totals. A separate test asks whether the events reached unusually many different patients. It allows individual Poisson rates to differ and requires only the number observed, the total events and the number affected. It does not apply when observation stops at the first event.
+
+### 5. Consistency across tables and figures
+
+Sieve recomputes percentages, checks that exhaustive subgroups add to the reported total, and compares event rates with person-time. It can also reproduce selected tests from the underlying table or group summaries. These checks often help locate a wrong denominator or a value copied from the wrong column. By themselves they can raise a paper only to Level 1.
+
+## Example output
+
+The [fictional survival example](examples/one_hr.json) contains the 40 deaths from the opening paragraph, split 18 and 22 between arms. The following is a condensed reading of its report.
+
+| Item | Result |
+| --- | --- |
+| Overall survival | HR 0.75, 95% CI 0.60–0.94 |
+| Information implied by the printed interval | 76.24 |
+| Information after allowing for the widest compatible interval | 71.80 |
+| Maximum under the stated Cox model | 18 × 22 / 40 = 9.90 |
+| Finding | Strong constraint violation, `A.cox.information` |
+| Review priority | Level 3 |
+
+The report says **zero statistical tests** ran. That is expected. The event counts alone establish a bound, so this finding needs no p-value. A reviewer should first check whether the deaths and the interval refer to the same endpoint and cutoff.
+
+## How papers are graded
+
+The highest applicable level determines the paper's place in the review queue.
+
+| Level | Trigger |
+| --- | --- |
+| 3 | A strong constraint violation or any test with p < 0.001 |
+| 2 | A weak constraint violation or any test with 0.001 ≤ p < 0.01 |
+| 1 | A consistency discrepancy or any test with 0.01 ≤ p < 0.05 |
+| 0 | No finding raised the level. Check coverage because all relevant checks may have been skipped. |
+| Unrated | No usable input section, an unchecked draft, uncertain transcription or an unresolved alternative reading |
+
+The current program uses **individual test p-values without adjustment across the paper**. The Cox simulation and the censoring comparison both count as tests. A paper with many reported comparisons has more opportunities for a small p-value. Read `tests_run`, `tests_below_0.05` and the skipped checks alongside the level. The thresholds are provisional. A level measures review priority and cannot establish an error or misconduct.
+
+## Quick start
+
+Use Python 3.10 or later. Run these commands from the directory containing this README.
+
+```sh
+python -m pip install numpy
+python scripts/validate_input.py examples/one_hr.json
+python scripts/run_audit.py examples/one_hr.json --out demo.findings.json --report demo.md
 ```
-cd outcome-audit
-python scripts/fetch_samples.py --set control   --n 300 --email 你的邮箱
-python scripts/fetch_samples.py --set retracted --n 200 --email 你的邮箱
-python scripts/fetch_samples.py --set zenodo    --email 你的邮箱
-python scripts/calibrate.py
+
+Open `demo.md` to review the result above. The Markdown report shows up to 15 tests ordered by p-value. The JSON file contains the full findings, including assumptions and details for downstream analysis.
+
+### Input for the Python scripts
+
+Supply **one UTF-8 JSON object per paper**. Include `paper.id` and whichever sections the paper supports. A paper with Table 1 alone is a useful input. Keep counts as integers and printed decimals as strings so that `"0.60"` keeps both digits.
+
+| PDF content | Destination in the extraction |
+| --- | --- |
+| Baseline characteristics | `baseline.variables[]` or several tables in `baselines[]` |
+| Hazard ratios and forest plots | `endpoints[].hr_rows[]` |
+| Kaplan–Meier landmarks and risk tables | `endpoints[].arms[]` |
+| Binary effects and subgroup counts | `consistency.ratios[]` and `consistency.binary_partitions[]` |
+| Repeated events and incidence rate ratios | `count_outcomes[]` |
+| Percentages, totals, reported tests and rates | `consistency` |
+
+The [input guide](INPUT.md) maps printed entries to fields and explains missing values, treatment order and method flags. The [multi-section example](examples/minimal.json) shows how the sections fit together. Raw page text and table coordinates need to be mapped to this format before auditing.
+
+### Run a batch
+
+```sh
+python scripts/validate_input.py examples/
+python scripts/run_audit.py examples/ --out results/
 ```
 
-样本存到 `Survival_Outcome/samples/`（含 `manifest.csv`），校准表存到 `Survival_Outcome/calibration/`。只下载开放获取全文；非开放获取的条目只保存元数据，需要手动获取。加 `--no-pdf` 只下 XML（自动检验只需要 XML）。
+Replace `examples/` with your own input directory. Sieve reads the JSON files directly in that directory, skips `*.findings.json` and writes a report and findings file for each successful input. Start with `results/levels.csv`. Rows marked `error` identify files that failed processing. An `unrated` row means the file was processed but the program withheld a level.
 
-## 验证
+### Working from a PDF
 
-- `python tests/run_tests.py`：全部回归测试（含计数结局的暴力枚举验证）
-- `python tests/sim_validate_info_bound.py 400`：risk-table 信息上界在 400 次模拟中从未被违反
-- `python tests/sim_validate_baseline.py 1500`：Table 1 检验在零假设下不会过度报警
+If you need page text or images, install the optional PDF tools.
 
-## 判定方式（v0.4 起，借鉴 survival/count 方法手册）
+```sh
+python -m pip install pypdfium2 Pillow
+python scripts/pdf_to_text.py paper.pdf --png
+```
 
-- 判定只有三种：infeasible（不可能）、not_excluded（未排除）、cannot_determine（无法判断），不说"通过"。
-- 每个 Tier A 结论注明前提：none（任何标准约定下都不可能，记 T1）、stated（依赖论文写明的约定，记 T1c）、inferred（依赖我们推断的约定，记 T1c-inferred，分级时低于 Tier 1）。
-- 只允许放大可行集：舍入区间取闭区间；约定不明时对所有可能约定取并集；整数类检验用精确有理数运算；浮点结果离边界小于 1e-9 时记 cannot_determine。
-- Tier B 用 max-p：在所有与印出数字一致的真实值中取最大的 p 值，保证检验水平。
+The output helps a reader or extraction tool locate the numbers. Use [SKILL.md](SKILL.md) for the AI-assisted workflow. Teams with their own PDF parser can skip this step.
 
-## 分级
+## Repository guide
 
-分级目前是暂定的（`calibrated: false`），表示人工复核的优先级，不代表造假概率。笔误类错误单独计数，单独出现时最多只到 Level 1。阈值要等 `calibrate.py` 在大量论文上跑出基础发生率后再定。
+| Location | Purpose |
+| --- | --- |
+| [INPUT.md](INPUT.md), [schema](schema/extraction.schema.json), [examples](examples/) | Field definitions and runnable inputs for collaborators |
+| [validate_input.py](scripts/validate_input.py), [run_audit.py](scripts/run_audit.py), [grading.py](scripts/grading.py) | Check the extraction, run the audit and assign review priority |
+| [baseline_table_check.py](scripts/baseline_table_check.py) | Baseline arithmetic and balance |
+| [cox_gap.py](scripts/cox_gap.py), [forest_local.py](scripts/forest_local.py), [censor_grid.py](scripts/censor_grid.py) | Survival precision, subgroup comparisons and censoring |
+| [hr_checks.py](scripts/hr_checks.py), [km_checks.py](scripts/km_checks.py) | Additional checks on hazard ratios and survival summaries |
+| [outcome_models.py](scripts/outcome_models.py), [count_outcome_check.py](scripts/count_outcome_check.py), [consistency_check.py](scripts/consistency_check.py) | Binary outcomes, repeated events and reconstruction of reported statistics |
+| [tests/](tests/), [research/](research/), [references/](references/) | Regression cases, method development and background notes |
+
+## Tests and research data
+
+Run the regression suite with `python tests/run_tests.py`. The published examples and synthetic cases exercise different parts of the program. Their results alone cannot establish a false-positive rate for a new collection of trials.
+
+For research on a larger sample, the following optional commands fetch open-access XML where available and summarize the checks by article and sample. Replace the email address with your contact address.
+
+```sh
+python scripts/fetch_samples.py --set control --n 300 --email you@example.org --no-pdf --out samples
+python scripts/fetch_samples.py --set retracted --n 200 --email you@example.org --no-pdf --out samples
+python scripts/calibrate.py --samples samples --out calibration
+```
+
+These commands are independent of the JSON audit workflow. Automatic XML extractions are drafts and need review before individual papers receive a priority level.

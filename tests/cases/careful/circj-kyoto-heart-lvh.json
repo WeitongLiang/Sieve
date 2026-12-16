@@ -5,7 +5,8 @@
   "citation": "Shiraishi J et al. Circ J 2011;75:806 (KYOTO HEART sub-analysis)",
   "status": "retracted",
   "extraction": "careful (AI, from PDF text; Table 1, Table 2, Fig 1, Fig 5)",
-  "notes": "Forest-plot HRs adjusted for 9 covariates (width bounds still apply, memo 2.3); LVH subgroups are post-randomisation-free baseline strata."
+  "notes": "Forest-plot HRs adjusted for 9 covariates (width bounds still apply, memo 2.3); LVH subgroups are post-randomisation-free baseline strata.",
+  "hr_model_stated": "Cox's proportional hazard regression analysis (adjusted)"
  },
  "endpoints": [
   {
@@ -26,7 +27,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.00097",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Primary endpoint / LVH-",
@@ -43,7 +45,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.00042",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -65,7 +68,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.28097",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Stroke / LVH-",
@@ -82,7 +86,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.01904",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -104,7 +109,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.00782",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Angina pectoris / LVH-",
@@ -121,7 +127,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.12844",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -143,7 +150,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.17069",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Acute MI / LVH-",
@@ -160,7 +168,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.98608",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -182,7 +191,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.14952",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Heart failure / LVH-",
@@ -199,7 +209,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.20277",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -221,7 +232,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.98886",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Lower limb arterial obstruction / LVH-",
@@ -238,7 +250,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.78492",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -260,7 +273,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.44675",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Dialysis or doubling creatinine / LVH-",
@@ -277,7 +291,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.13579",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -299,7 +314,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.68824",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -321,7 +337,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.00015",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Combined CV event / LVH-",
@@ -338,7 +355,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.13601",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -360,7 +378,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.53404",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "All cause mortality / LVH-",
@@ -377,7 +396,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.23347",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   },
@@ -399,7 +419,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.20062",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     },
     {
      "label": "Cardiovascular death / LVH-",
@@ -416,7 +437,8 @@
      "stratified": false,
      "covariates": true,
      "p_value": "0.76707",
-     "source": "Circ J 2011;75:806 Fig 5"
+     "source": "Circ J 2011;75:806 Fig 5",
+     "hr_model": "cox"
     }
    ]
   }

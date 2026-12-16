@@ -1,0 +1,21 @@
+﻿record,endpoint,partitions,tested,count_mismatches,matches,status
+careful/circj-kyoto-heart-lvh.json,Primary endpoint,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Stroke,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Angina pectoris,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Acute MI,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Heart failure,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Lower limb arterial obstruction,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Dialysis or doubling creatinine,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Dissecting aneurysm,1,0,0,0,review
+careful/circj-kyoto-heart-lvh.json,Combined CV event,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,All cause mortality,1,1,0,0,local
+careful/circj-kyoto-heart-lvh.json,Cardiovascular death,1,1,0,0,local
+niagara.json,OS,10,8,0,0,local
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,6,5,0,1,local
+round2/control_keynote826_jamaoncol2026.json,OS ITT,6,6,0,0,local
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,6,6,0,0,local
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,6,6,0,0,local
+round2/retracted_lungtime_natmed2025.json,PFS,13,13,1,0,local
+round2/retracted_lungtime_natmed2025.json,OS,13,13,0,0,local
+round2/retracted_sbrt_lancetoncol2021.json,OS,6,5,0,0,local
+round2/retracted_sbrt_lancetoncol2021.json,PFS,6,5,0,0,local

@@ -1,0 +1,84 @@
+﻿record,endpoint,partition,k,Q,p_marginal,skip,n_sum,n_overall,events_sum,events_overall,count_mismatch
+careful/circj-kyoto-heart-lvh.json,Primary endpoint,LVH,2,0.8916635270132448,0.6549730942971954,,,,,,
+careful/circj-kyoto-heart-lvh.json,Stroke,LVH,2,0.1345670413261559,0.2862570107578152,,,,,,
+careful/circj-kyoto-heart-lvh.json,Angina pectoris,LVH,2,2.323158278654596,0.8725390004723088,,,,,,
+careful/circj-kyoto-heart-lvh.json,Acute MI,LVH,2,1.5719104711903136,0.7900702162207163,,,,,,
+careful/circj-kyoto-heart-lvh.json,Heart failure,LVH,2,0.0954035094722486,0.24258306989449877,,,,,,
+careful/circj-kyoto-heart-lvh.json,Lower limb arterial obstruction,LVH,2,0.029096059710384235,0.1354425711389827,,,,,,
+careful/circj-kyoto-heart-lvh.json,Dialysis or doubling creatinine,LVH,2,0.05266063304572458,0.18150339584218175,,,,,,
+careful/circj-kyoto-heart-lvh.json,Dissecting aneurysm,LVH,1,,,single,,,,,
+careful/circj-kyoto-heart-lvh.json,Combined CV event,LVH,2,5.432587023631078,0.9802356209001482,,,,,,
+careful/circj-kyoto-heart-lvh.json,All cause mortality,LVH,2,0.07683781960835165,0.21837066222842547,,,,,,
+careful/circj-kyoto-heart-lvh.json,Cardiovascular death,LVH,2,0.8776854034217365,0.6511635866735421,,,,,,
+niagara.json,OS,Age,2,0.3281916747738869,0.43327415941598796,,1063,1063,305,305,False
+niagara.json,OS,Sex,2,1.3873872765136457,0.7611531779710352,,1063,1063,305,305,False
+niagara.json,OS,Race,2,1.147734906981143,0.7159761846673388,,1027,1063,,,
+niagara.json,OS,Region,4,4.893391469735696,0.8202279268767553,,1063,1063,305,305,False
+niagara.json,OS,Histology,2,1.895792722354876,0.8314499957486551,,1063,1063,305,305,False
+niagara.json,OS,Previous BCG,2,,,unavailable estimate,1063,1063,305,305,False
+niagara.json,OS,Node stage,2,,,unavailable estimate,1063,1063,305,305,False
+niagara.json,OS,Tumor stage,2,1.4049238505446715,0.7640991058473622,,1063,1063,305,305,False
+niagara.json,OS,CrCl,2,0.7969055590603723,0.6279798301403077,,1063,1063,305,305,False
+niagara.json,OS,PD-L1,2,1.962500483036307,0.8387538513991609,,1063,1063,305,305,False
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,Age,2,0.28370579463984463,0.40571746894871014,,548,548,385,385,False
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,Race,2,0.6850416655209088,0.5921439680000731,,514,548,,,
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,ECOG,2,0.19560539138532135,0.34170832109348087,,546,548,,,
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,Bev,2,2.7269512393187395e-31,,printed match,548,548,385,385,False
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,Metastatic,2,4.674185284441826,0.9693807771223829,,548,548,385,385,False
+round2/control_keynote826_jamaoncol2026.json,OS CPS>=1,Histology,2,0.8174281273604732,0.6340668044154776,,547,548,,,
+round2/control_keynote826_jamaoncol2026.json,OS ITT,Age,2,0.812681540832989,0.6326713618760483,,617,617,440,440,False
+round2/control_keynote826_jamaoncol2026.json,OS ITT,Race,2,0.021776935873457696,0.1173179504601142,,581,617,,,
+round2/control_keynote826_jamaoncol2026.json,OS ITT,ECOG,2,0.376732370253422,0.46064277454625335,,615,617,,,
+round2/control_keynote826_jamaoncol2026.json,OS ITT,CPS,3,1.655725201390289,0.5630177054866699,,617,617,440,440,False
+round2/control_keynote826_jamaoncol2026.json,OS ITT,Bev,2,0.2116285908181495,0.35450608503652786,,617,617,440,440,False
+round2/control_keynote826_jamaoncol2026.json,OS ITT,Metastatic,2,4.204462738182512,0.9596822559254854,,617,617,440,440,False
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,Age,2,0.42307968349621566,0.4845956713956183,,548,548,405,405,False
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,Race,2,0.08935387688980014,0.23499982018224266,,514,548,,,
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,ECOG,2,0.5057099037578006,0.5229980732281375,,546,548,,,
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,Bev,2,0.1004221910040664,0.24867642457901504,,548,548,405,405,False
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,Metastatic,2,4.837633870251907,0.972154924323003,,548,548,405,405,False
+round2/control_keynote826_jamaoncol2026.json,PFS CPS>=1,Histology,2,0.07743908363118901,0.21920164169424783,,547,548,,,
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,Age,2,1.5321799520329897,0.7842144325577913,,617,617,459,459,False
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,Race,2,0.14773903818106443,0.29929455412071737,,581,617,,,
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,ECOG,2,0.9043272642693223,0.658375943627783,,615,617,,,
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,CPS,3,3.7013555352535685,0.8428693678406485,,617,617,459,459,False
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,Bev,2,0.6019071009732979,0.5621486955770312,,617,617,459,459,False
+round2/control_keynote826_jamaoncol2026.json,PFS ITT,Metastatic,2,3.868452012403893,0.9507981184753397,,617,617,459,459,False
+round2/retracted_lungtime_natmed2025.json,PFS,Age,2,3.6997888967782684,0.945580647255003,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Sex,2,1.5315972655343557,0.7841271181227429,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Smoking,2,0.06437705800082824,0.20029302021867962,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,ECOG,2,0.2074768374856184,0.3512477381358168,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Histology,2,0.2184415109625975,0.3597700168620923,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Stage,2,0.10685710330726893,0.2562489512945468,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Brain mets,2,0.27582182475002925,0.40054708985222637,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Liver mets,2,7.168257524642794,0.9925795182827367,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,PD-L1,4,2.1531727039601516,0.45876931838812357,,210,210,173,172,True
+round2/retracted_lungtime_natmed2025.json,PFS,ICI,2,0.15704821119226764,0.30811117390977155,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,Tumour burden,2,2.22233039646364,0.863972401465123,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,LDH,2,0.9427680748374095,0.6684330210937002,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,PFS,LIPI,3,0.6117074578307795,0.2635056605964149,,210,210,172,172,False
+round2/retracted_lungtime_natmed2025.json,OS,Age,2,0.9461953112887407,0.6693103574213389,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Sex,2,0.025519234719144357,0.12691994664860554,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Smoking,2,1.1806536747807062,0.722777039455215,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,ECOG,2,1.046905735410569,0.6937791984189285,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Histology,2,1.368566124766837,0.7579416038728891,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Stage,2,0.5704622078774493,0.5499246942645082,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Brain mets,2,0.3912720661838742,0.46836849338371844,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Liver mets,2,0.004521639179697928,0.053611853804331755,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,PD-L1,4,1.2532181667440125,0.2597293025897959,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,ICI,2,0.3086555716198454,0.42149364562472186,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,Tumour burden,2,0.8603279719502166,0.6463530727527914,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,LDH,2,0.05162070187877178,0.17973324711828506,,210,210,126,126,False
+round2/retracted_lungtime_natmed2025.json,OS,LIPI,3,0.5005718685539174,0.22142187093367452,,210,210,126,126,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,PD-L1,3,0.5973077585653969,0.2581838770659066,,170,170,168,168,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,Sex,2,1.0309961561200875,0.6900751859466593,,170,170,168,168,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,Age,2,2.6952320663388454,0.8993511662942912,,170,170,168,168,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,ECOG,2,7.232464390570361,0.9928403142049649,,170,170,168,168,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,CA19-9,2,0.4586308933758402,0.5017354770300417,,170,170,168,168,False
+round2/retracted_sbrt_lancetoncol2021.json,OS,CA19-9 response,3,,,postbaseline,,,,,
+round2/retracted_sbrt_lancetoncol2021.json,PFS,PD-L1,3,0.24090965401193754,0.11348286692596028,,170,170,170,170,False
+round2/retracted_sbrt_lancetoncol2021.json,PFS,Sex,2,1.4159426163651063,0.7659276153597852,,170,170,170,170,False
+round2/retracted_sbrt_lancetoncol2021.json,PFS,Age,2,1.820834112785227,0.8227859778988065,,170,170,170,170,False
+round2/retracted_sbrt_lancetoncol2021.json,PFS,ECOG,2,3.6454097036610777,0.9437760309189211,,170,170,170,170,False
+round2/retracted_sbrt_lancetoncol2021.json,PFS,CA19-9,2,0.8183470060052169,0.6343360939172996,,170,170,170,170,False
+round2/retracted_sbrt_lancetoncol2021.json,PFS,CA19-9 response,3,,,postbaseline,,,,,

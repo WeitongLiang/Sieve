@@ -60,7 +60,7 @@ EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 ZENODO_RECORD = "24752563"
 UA = "outcome-audit-sampler/0.1 (research; contact: set --email)"
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_OUT = os.path.normpath(os.path.join(HERE, "..", "..", "samples"))
+DEFAULT_OUT = os.path.normpath(os.path.join(HERE, "..", "..", "..", "samples"))
 
 QUERIES = {
     "control": ('PUB_TYPE:"Randomized Controlled Trial" AND "hazard ratio" '

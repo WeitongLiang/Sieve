@@ -3,7 +3,8 @@
   "id": "PMC7734005",
   "citation": "KEYNOTE-024 Japan subset, Cancer Sci 2020;111:4480",
   "status": "retracted",
-  "extraction": "careful (AI, JATS text/tables); KM risk tables in Fig 2 not available"
+  "extraction": "careful (AI, JATS text/tables); KM risk tables in Fig 2 not available",
+  "hr_model_stated": "stratified Cox proportional hazards model with Efron's method of handling ties"
  },
  "endpoints": [
   {
@@ -21,7 +22,8 @@
      "n_total": 40,
      "ci_method": "unknown",
      "stratified": false,
-     "source": "Results p.4482"
+     "source": "Results p.4482",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -78,7 +80,8 @@
      "n_total": 40,
      "ci_method": "unknown",
      "stratified": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     }
    ],
    "arms": [

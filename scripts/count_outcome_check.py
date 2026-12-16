@@ -28,28 +28,19 @@ Tier A (premise "none" unless stated):
   A.count_outcome.rate        C-B6  rate x person-time must return an integer E
                               (consistent with the E from the mean); unit union
   A.count_outcome.crude_rr    unadjusted Poisson (stated): RR = crude rate ratio
-  A.count_outcome.precision   C-B7  Poisson (or covariate-free NB) model-based
+  A.count_outcome.precision   C-B7  Poisson (or expected-information NB2) model-based
                               Wald CI of log RR has half-width >= z sqrt(1/E1+1/E0)
                               [premise "stated"; unknown model -> Tier C]
-Tier B (explicit null, max-p over rounding):
-  B.count_outcome.underdispersion  C-B5/C-D  H0: iid Poisson counts (the least
-                              dispersed member of the mixed-Poisson class).
-                              Conditional on E the counts are multinomial, so the
-                              p value P(SS* <= SS_max | E) does not depend on the
-                              rate. Monte Carlo with a 99% upper confidence bound.
-
-Rate tables and rate differences (kind = "rate_table" / "rate_difference"):
-  A.count_outcome.rate_ci     rate + CI must come from an integer E and a person-
-                              time under some Poisson CI convention (exact, mid-p,
-                              Byar, Wald, log-Wald); A.cons.rate_ci_poisson when E
-                              and person-time are both printed (arithmetic)
-  C/A.count_outcome.rate_common_pt  rows over one exposure share a person-time
-  A.count_outcome.rate_difference   RD, CI and p from E1/T1 - E0/T0 with the
-                              stated Poisson SE; branch and bound over (T1, T0)
+Report section 4 grading:
+  constraint   A.count_outcome.var_floor / var_ceiling / joint, A.count_outcome.precision
+  test         B.count_outcome.occupancy (report 4.3, outcome_models.count_spread)
+  consistency  everything else here (count_grim, mean_vs_any, support, median, rate, crude_rr)
+Removed (report 5.4 / not verifiable): Poisson under-dispersion, rate-table CI
+reconstruction, rate differences.
 
 Input: "count_outcomes": [ {
    "name": "Moderate/severe exacerbations", "source": "Table 2",
-   "count_type": "event_count",          # only then is the Tier-B test run
+   "count_type": "event_count",          # only then is the occupancy test run
    "arms": [ {"arm": "Drug", "n": 300, "total_events": 210,
               "mean": "0.70", "sd": "1.10", "sd_type": "sd"|"se",
               "median": "0", "max": "8",
@@ -67,10 +58,10 @@ import argparse
 import itertools
 import json
 import math
-import random
 import sys
 from fractions import Fraction as Fr
 
+from outcome_models import count_spread, skip
 from common import (Finding, chi2_cdf, dump, frac, infer_decimals,
                     rounding_cell_exact, z_for_level)
 
@@ -255,7 +246,14 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
         kw.setdefault("source", src)
         out.append(Finding(check, tier, status, lab, msg, **kw))
 
+    if n<=0 or (a.get("sd") is not None and n==1):
+        return [skip(lab,"Invalid denominator for count summary.","A.count_outcome")]
     Es, Ks, Ms = _E_set(a), _K_set(a), _M_set(a)
+    zeros = _count_set(n,a.get("n_zero"),a.get("pct_zero"))
+    if zeros is not None and Ks is not None:
+        Ks = sorted(set(Ks).intersection(n-z for z in zeros))
+    if Ks is not None:
+        Ks = [k for k in Ks if 0<=k<=n]
     if Es is not None and not Es:
         F("A.cons.count_grim", "A", "fail",
           f"No integer total gives mean {a.get('mean')} with n = {n}"
@@ -264,7 +262,7 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
                                                 "mean of rates rather than of counts"])
         return out
     if Ks is not None and not Ks:
-        F("A.cons.count_grim", "A", "fail", f"No integer count of subjects with zero / >=1 events "
+        F("A.cons.count_grim", "A", "fail", f"No compatible count of subjects with zero / >=1 events "
           f"matches the printed percentage with n = {n}.", exact=True)
         return out
     if Ms is not None and not Ms:
@@ -274,8 +272,21 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
     s2 = _s2_cell(a)
     med = _median_values(a) if a.get("median") is not None else None
     thr = _thresholds(a)
+    if Es is None and med is not None and Ks:
+        # Compare the two middle observations without requiring a total.
+        if all(2*k<n for k in Ks) and 0 not in med or all(2*k>n for k in Ks) and max(med,default=0)<1:
+            F("A.count_outcome.median","A","fail","Median conflicts with the zero count.",exact=True)
+        else:
+            F("A.count_outcome.median","A","pass","Zero count does not exclude the median.")
+        return out
     if Es is None:
         F("A.count_outcome", "info", "not_applicable", "Neither total events nor mean printed.")
+        return out
+    if Ks is None and Ms is None and not thr and s2 is None and med is None:
+        if a.get("mean") is not None:
+            F("A.cons.count_grim","A","pass","Mean is compatible with an integer total.")
+        else:
+            F("A.count_outcome","info","not_applicable","Only a total is available.")
         return out
     Klist = Ks if Ks is not None else list(range(0, n + 1))
     Mlist = Ms if Ms is not None else [None]
@@ -344,7 +355,8 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
           details={"E": [min(Es), max(Es)], "K": [min(Klist), max(Klist)] if Ks is not None else "free",
                    "thresholds": [(k, [min(s), max(s)]) for k, s in thr]})
         return out
-    F("A.count_outcome.mean_vs_any", "A", "pass", "Mean compatible with the affected proportion(s).")
+    if Ks is not None or Ms is not None or thr:
+        F("A.count_outcome.mean_vs_any", "A", "pass", "Mean compatible with the affected proportion(s).")
     single_fail = False
     for key in ("var_floor", "var_ceiling", "median"):
         applicable = {"var_floor": s2 is not None, "var_ceiling": s2 is not None and Ms is not None,
@@ -354,20 +366,30 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
         ok = any(cons[key](*t) for t in base)
         if not ok:
             single_fail = True
-            d = {}
+            d, sev = {}, None
             if key == "var_floor":
                 fl = [v for t in base if (v := var_floor(t[0], t[1], n, t[2])) is not None]
-                d = {"min_possible_sd": round(math.sqrt(min(fl)), 4) if fl else None}
+                if fl:
+                    ratio = math.sqrt(float(min(fl))) / max(math.sqrt(float(s2[1])), 1e-300)
+                    d = {"min_possible_sd": round(math.sqrt(min(fl)), 4), "ratio": round(ratio, 4)}
+                    sev = "strong" if ratio > 1.10 else "weak"
+            elif key == "var_ceiling":
+                cl = [v for t in base if t[2] is not None and (v := var_ceiling(t[0], t[1], n, t[2])) is not None]
+                if cl:
+                    ratio = math.sqrt(float(s2[0])) / max(math.sqrt(float(max(cl))), 1e-300)
+                    d = {"max_possible_sd": round(math.sqrt(max(cl)), 4), "ratio": round(ratio, 4)}
+                    sev = "strong" if ratio > 1.10 else "weak"
             F(f"A.count_outcome.{key}", "A", "fail", expl[key][0], exact=True, details=d,
+              severity=sev or ("weak" if key != "median" else None),
               alternative_explanations=expl[key][1])
         else:
             F(f"A.count_outcome.{key}", "A", "pass", f"{key}: not excluded.")
-    if not single_fail:
+    if not single_fail and sum((Ks is not None,Ms is not None,bool(thr),s2 is not None,med is not None))>=2:
         joint = [t for t in base if all(c(*t) for c in cons.values())]
         if not joint:
             F("A.count_outcome.joint", "A", "fail",
               "Each summary is feasible alone, but no single integer data set reproduces "
-              "mean, SD, zero proportion, median and maximum together.", exact=True,
+              "mean, SD, zero proportion, median and maximum together.", exact=True, severity="weak",
               alternative_explanations=["summaries from different analysis populations"])
         else:
             F("A.count_outcome.joint", "A", "pass",
@@ -381,7 +403,7 @@ RATE_UNIT_UNION = (1, 10, 100, 1000, 10000, 100000)
 
 
 def check_rate(name: str, a: dict, src=None) -> list[Finding]:
-    if a.get("rate") is None or a.get("person_time") is None:
+    if a.get("adjusted") or a.get("rate_adjusted") or a.get("rate") is None or a.get("person_time") is None:
         return []
     lab = f"{name} / {a.get('arm', '?')} (rate)"
     rlo, rhi = rounding_cell_exact(str(a["rate"]))
@@ -423,8 +445,15 @@ def check_rate_ratio(spec: dict) -> list[Finding]:
     a1, a0 = arms[rr.get("arm1", 0)], arms[rr.get("arm0", 1)]
     E1, E0 = _E_set(a1), _E_set(a0)
     model = (rr.get("model") or "unknown").lower()
-    cov = bool(rr.get("covariates"))
+    cov = bool(rr.get("covariates") or rr.get("adjusted"))
     robust = (rr.get("variance") or "model").lower() == "robust"
+    if (robust or rr.get("robust") or rr.get("variance") not in (None,"model","unknown","expected")
+        or rr.get("ci_method") not in (None,"wald","unknown") or model not in
+            ("unknown","poisson","negbin","negative binomial","nb","nb2")
+        or any(rr.get(k) for k in ("interaction","weighted","penalized","clustered","imputed","different_sample"))):
+        return [skip(lab,"Requires model-based log-rate Wald inference.","A.count_outcome.precision")]
+    if min(float(rr[k]) for k in ("estimate","lo","hi"))<=0:
+        return [skip(lab,"Need positive limits for log inference.","A.count_outcome.precision")]
     z = z_for_level(float(rr.get("level", 95)))
     cell = lambda t: tuple(float(x) for x in rounding_cell_exact(str(t)))
     H, L, U = cell(rr["estimate"]), cell(rr["lo"]), cell(rr["hi"])
@@ -443,407 +472,60 @@ def check_rate_ratio(spec: dict) -> list[Finding]:
                                assumptions=["Poisson regression with treatment only and log person-time offset"]))
     if not (E1 and E0) or max(E1) == 0 or max(E0) == 0:
         return out
-    from hr_ci_check import _max_wald_width
-    wmax = _max_wald_width((math.log(H[0]), math.log(H[1])), (math.log(max(L[0], 1e-300)), math.log(L[1])),
-                           (math.log(U[0]), math.log(U[1])))
-    req = 2 * z * math.sqrt(1 / max(E1) + 1 / max(E0))
-    if wmax is None:
-        out.append(Finding("C.count_outcome.ci_asymmetric", "C", "flag", lab,
-                           "Rate-ratio CI is not symmetric on the log scale around the estimate "
-                           "(not a Wald interval).", source=src))
+    # Report 4.2: Var(log IRR) >= 1/E1 + 1/E0 for a log-link Poisson fit, or a
+    # negative binomial fit with expected information. Unknown model -> skipped.
+    if model not in ("poisson", "negbin", "negative binomial", "nb", "nb2"):
+        out.append(skip(lab, "Rate-ratio model not stated as Poisson or negative binomial.",
+                        "A.count_outcome.precision"))
         return out
-    margin = wmax - req
-    stated = (model == "poisson" and not robust) or (model in ("negbin", "negative binomial", "nb")
-                                                     and not cov and not robust)
-    if margin >= 0:
+    s_wide = (math.log(U[1]) - math.log(max(L[0], 1e-300))) / (2 * z)
+    floor = math.sqrt(1 / max(E1) + 1 / max(E0))
+    ratio = (floor / s_wide) ** 2
+    if s_wide >= floor:
         out.append(Finding("A.count_outcome.precision", "A", "pass", lab,
-                           f"log-RR CI width {wmax:.4f} >= Poisson floor {req:.4f} "
-                           f"(E1 <= {max(E1)}, E0 <= {max(E0)}).", margin=margin, source=src))
+                           f"log-RR SE (widest reading) {s_wide:.4f} >= floor {floor:.4f} "
+                           f"(E1 <= {max(E1)}, E0 <= {max(E0)}).", margin=s_wide - floor, source=src,
+                           details={"information_ratio": ratio}))
     else:
-        tier = "A" if stated else "C"
-        out.append(Finding(f"{tier}.count_outcome.precision", tier, "fail", lab,
-                           f"log-RR CI width at most {wmax:.4f} but a model-based Poisson Wald CI needs "
-                           f">= 2z sqrt(1/E1 + 1/E0) = {req:.4f} (E1 <= {max(E1)}, E0 <= {max(E0)})."
-                           + ("" if stated else " [model not stated as Poisson / covariate-free NB]"),
-                           margin=margin, premise="stated", source=src,
-                           assumptions=["Poisson GLM with intercept and treatment, model-based variance "
-                                        "(covariates cannot reduce it); or NB without covariates"],
+        out.append(Finding("A.count_outcome.precision", "A", "fail", lab,
+                           f"log-RR SE at most {s_wide:.4f} (widest reading of the CI) but the "
+                           f"{model} model needs >= sqrt(1/E1 + 1/E0) = {floor:.4f} "
+                           f"(E1 <= {max(E1)}, E0 <= {max(E0)}); information ratio {ratio:.3g}.",
+                           margin=s_wide - floor, premise="stated", source=src,
+                           severity="strong" if ratio >= 1.25 else "weak",
+                           details={"information_ratio": ratio, "se_widest": s_wide, "floor": floor},
+                           assumptions=["log-link Poisson, or negative binomial with expected information; "
+                                        "treatment main effect; model-based variance; totals from the fitted patients"],
                            alternative_explanations=["quasi-Poisson with dispersion < 1",
-                                                     "robust SE", "NB with covariates"]))
+                                                     "robust SE", "events counted in a different population"]))
     return out
-
-
-# ------------------------------------------------------------- Tier B test
-
-def underdispersion(name: str, a: dict, reps: int = 4000, seed: int = 20261207, src=None) -> Finding:
-    lab = f"{name} / {a.get('arm', '?')}"
-    n = int(a["n"])
-    Es, s2 = _E_set(a), _s2_cell(a)
-    if not Es or s2 is None or n < 5:
-        return Finding("B.count_outcome.underdispersion", "B", "not_applicable", lab,
-                       "Needs n >= 5, a mean/total and an SD.")
-    rng = random.Random(seed)
-    best = (0.0, None, None)
-    # p is (essentially) decreasing in E at fixed SD; evaluate every E when few
-    for E in (Es if len(Es) <= 10 else sorted(set(Es[:6] + [max(Es)]))):
-        if E == 0:
-            continue
-        SSmax = (n - 1) * s2[1] + Fr(E * E, n)      # largest SS in the cell: max-p
-        if reps * E <= 4_000_000:
-            hits = 0
-            for _ in range(reps):
-                c = [0] * n
-                for _ in range(E):
-                    c[rng.randrange(n)] += 1
-                if sum(x * x for x in c) <= SSmax:
-                    hits += 1
-            ph = hits / reps
-            p = min(1.0, ph + 2.576 * math.sqrt(max(ph * (1 - ph), 1 / reps) / reps) + 1 / reps)
-            how = f"Monte Carlo ({reps} reps, 99% upper bound)"
-        else:
-            Dsup = float((SSmax - Fr(E * E, n)) / (Fr(E, n)))   # dispersion index (n-1)s^2/mean
-            p = chi2_cdf(Dsup, n - 1)
-            how = "chi-square approximation of the dispersion index"
-        if p > best[0]:
-            best = (p, E, how)
-    p, E, how = best
-    if E is None:
-        return Finding("B.count_outcome.underdispersion", "B", "not_applicable", lab, "No events.")
-    m = E / n
-    return Finding("B.count_outcome.underdispersion", "B", "pass" if p >= 0.01 else "flag", lab,
-                   f"Variance <= {float(s2[1]):.4g} vs mean {m:.4g}: max-p over rounding = {p:.3g} "
-                   f"under iid Poisson ({how}).", p_value=p, source=src,
-                   details={"E_at_max_p": E, "var_upper": float(s2[1])},
-                   assumptions=["counts of events (not scores or days)",
-                                "H0: iid Poisson, the least-dispersed mixed Poisson; unequal follow-up "
-                                "and patient heterogeneity only add dispersion"],
-                   alternative_explanations=["outcome capped or not a count",
-                                             "SD of a per-year rate", "SE reported as SD"])
-
-
-# ---------------------------------------------- rate tables (rate + 95% CI)
-
-def _chi2_ppf(q: float, df: int) -> float:
-    lo, hi = 0.0, max(10.0, df * 3 + 50)
-    for _ in range(200):
-        mid = (lo + hi) / 2
-        if chi2_cdf(mid, df) < q:
-            lo = mid
-        else:
-            hi = mid
-    return (lo + hi) / 2
-
-
-_EXACT_CACHE: dict = {}
-
-
-def _pois_cdf(k: int, lam: float) -> float:
-    """P(X <= k), X ~ Poisson(lam) (regularised upper incomplete gamma)."""
-    if lam <= 0:
-        return 1.0
-    return 1.0 - chi2_cdf(2 * lam, 2 * (k + 1))
-
-
-def _pois_pmf(k: int, lam: float) -> float:
-    if lam <= 0:
-        return 1.0 if k == 0 else 0.0
-    return math.exp(k * math.log(lam) - lam - math.lgamma(k + 1))
-
-
-def _solve(f, lo, hi):
-    for _ in range(100):
-        mid = (lo + hi) / 2
-        if f(mid):
-            hi = mid
-        else:
-            lo = mid
-    return (lo + hi) / 2
-
-
-def poisson_limits(E: int, level: float = 95.0) -> dict:
-    """Interval-valued CI limits for a Poisson mean given E events, per CI
-    convention: {method: ((L_lo, L_hi), (U_lo, U_hi))}; divide by person-time
-    for rate limits. Conventions (union): exact (Garwood), mid-p exact, Byar,
-    Wald, log-Wald. Where a limit is approximated, the interval around it is
-    widened so that the true limit is inside (no false conviction)."""
-    a = 1 - level / 100
-    z = z_for_level(level)
-    key = (E, level)
-    if key in _EXACT_CACHE:
-        return _EXACT_CACHE[key]
-    out = {}
-    pt = lambda v: (v, v)
-    def byar_l(k): return 0.0 if k == 0 else k * (1 - 1 / (9 * k) - z / (3 * math.sqrt(k))) ** 3
-    def byar_u(k): return (k + 1) * (1 - 1 / (9 * (k + 1)) + z / (3 * math.sqrt(k + 1))) ** 3
-    if E <= 400:
-        L = 0.0 if E == 0 else _chi2_ppf(a / 2, 2 * E) / 2
-        U = _chi2_ppf(1 - a / 2, 2 * E + 2) / 2
-        out["exact"] = (pt(L), pt(U))
-        hi_b = U + 10 * math.sqrt(U + 1) + 10
-        Lm = 0.0 if E == 0 else _solve(lambda lam: 1 - _pois_cdf(E, lam) + 0.5 * _pois_pmf(E, lam) >= a / 2, 0.0, hi_b)
-        Um = _solve(lambda lam: _pois_cdf(E, lam) - 0.5 * _pois_pmf(E, lam) <= a / 2, 0.0, hi_b)
-        out["mid_p"] = (pt(Lm), pt(Um))
-    else:   # exact and mid-p within 0.3% of Byar here; keep them as intervals
-        bl, bu = byar_l(E), byar_u(E)
-        mid_l, mid_u = E - z * math.sqrt(E), E + z * math.sqrt(E)
-        out["exact_or_mid_p"] = ((min(bl, mid_l) * 0.997, max(bl, mid_l) * 1.003),
-                                 (min(bu, mid_u) * 0.997, max(bu, mid_u) * 1.003))
-    out["byar"] = (pt(byar_l(E)), pt(byar_u(E)))
-    if E > 0:
-        out["wald"] = (pt(max(0.0, E - z * math.sqrt(E))), pt(E + z * math.sqrt(E)))
-        out["log_wald"] = (pt(E * math.exp(-z / math.sqrt(E))), pt(E * math.exp(z / math.sqrt(E))))
-    _EXACT_CACHE[key] = out
-    return out
-
-
-def _pt_interval_for(E, rate_cell, lo_cell, hi_cell, per, method_limits):
-    """PT range compatible with E events, the printed rate and the printed CI
-    limits under one convention whose limits lie in the given intervals."""
-    rl, rh = rate_cell
-    if E == 0:
-        a, b = 0.0, float("inf")
-    else:
-        a, b = E * per / rh, (E * per / rl if rl > 0 else float("inf"))
-    (L1, L2), (U1, U2) = method_limits
-    if hi_cell is not None:
-        a = max(a, U1 * per / hi_cell[1]) if hi_cell[1] > 0 else float("inf")
-        b = min(b, U2 * per / hi_cell[0]) if hi_cell[0] > 0 else b
-    if lo_cell is not None:
-        if L2 <= 0:
-            if lo_cell[0] > 0:
-                return None
-        else:
-            a = max(a, L1 * per / lo_cell[1]) if lo_cell[1] > 0 else float("inf")
-            b = min(b, L2 * per / lo_cell[0]) if lo_cell[0] > 0 else b
-    tol = 1e-9 * max(1.0, a)
-    return (a, b) if a <= b + tol else None
-
-
-def check_rate_table(spec: dict) -> list[Finding]:
-    """Rows of a rate table: rate per `per` person-time with a CI, optional
-    events and person-time. For each row, find the integer event counts and
-    person-time compatible with rate and CI under at least one Poisson CI
-    convention (exact / Wald / log-Wald). Rows in the same `pt_group` (events
-    counted over the same exposure, e.g. all AE rows of one arm) must share one
-    person-time. Infeasible = no E (or no common PT) works."""
-    out: list[Finding] = []
-    name = spec.get("name", "rate table")
-    per = float(spec.get("per", 100))
-    level = float(spec.get("level", 95))
-    src = spec.get("source")
-    groups: dict = {}
-    for r in spec.get("rows", []):
-        lab = " / ".join(x for x in (name, r.get("group"), r["label"]) if x)
-        if r.get("rate") in (None, "NE", "NA") or r.get("lo") in (None, "NE", "NA"):
-            continue
-        def cells(widen=0.0):
-            def c(t):
-                lo_, hi_ = (float(x) for x in rounding_cell_exact(str(t)))
-                w = (hi_ - lo_) * widen
-                return (max(lo_ - w, 0.0), hi_ + w)
-            return c(r["rate"]), c(r["lo"]), c(r["hi"])
-        rc, lc, hc = cells()
-        if not (lc[0] <= rc[1] and rc[0] <= hc[1]):
-            out.append(Finding("A.cons.rate_ci_contains", "A", "fail", lab,
-                               f"Rate {r['rate']} lies outside its own CI ({r['lo']}-{r['hi']}).",
-                               exact=True, source=r.get("source", src),
-                               alternative_explanations=["CI copied from the neighbouring row"]))
-            continue
-        pt_known = r.get("person_time") or (spec.get("person_time_by_group", {}).get(r.get("pt_group"))
-                                             if r.get("pt_group") else None)
-        ptc = tuple(float(x) for x in rounding_cell_exact(str(pt_known))) if pt_known else None
-        both_printed = r.get("events") is not None and pt_known is not None
-
-        def solve(rc, lc, hc):
-            if r.get("events") is not None:
-                Es = [int(r["events"])]
-            elif ptc:
-                Es = list(range(math.ceil(rc[0] * ptc[0] / per - 1e-9), math.floor(rc[1] * ptc[1] / per + 1e-9) + 1))
-            else:
-                hi_ratio = hc[1] / lc[0] if lc[0] > 0 else float("inf")
-                lo_ratio = hc[0] / lc[1] if lc[1] > 0 else 0.0
-                Es, E = [], 0
-                while E < 200000:
-                    lims = poisson_limits(E, level)
-                    rats = [u[1] / l[0] for (l, u) in lims.values() if l[0] > 0]
-                    rats_lo = [u[0] / l[1] for (l, u) in lims.values() if l[1] > 0]
-                    if E > 0 and rats and max(rats) < lo_ratio:
-                        break
-                    if not rats_lo or min(rats_lo) <= hi_ratio:
-                        Es.append(E)
-                    E = E + 1 if E < 2000 else int(E * 1.002) + 1
-            feas = {}
-            for E in Es:
-                for m, lim in poisson_limits(E, level).items():
-                    iv = _pt_interval_for(E, rc, lc, hc, per, lim)
-                    if iv and ptc:
-                        iv = (max(iv[0], ptc[0]), min(iv[1], ptc[1]))
-                        iv = iv if iv[0] <= iv[1] * (1 + 1e-9) else None
-                    if iv:
-                        feas.setdefault(E, []).append((m, iv))
-            return feas
-        feas = solve(rc, lc, hc)
-        chk = "A.cons.rate_ci_poisson" if both_printed else "A.count_outcome.rate_ci"
-        if not feas:
-            near = bool(solve(*cells(0.1)))     # feasible if a last digit was truncated?
-            out.append(Finding(chk, "A", "cannot_determine" if near else "fail", lab,
-                               f"No integer event count{' and person-time ' + str(pt_known) if pt_known else ''} "
-                               f"reproduces rate {r['rate']} ({r['lo']}-{r['hi']}) per {per:g} under any Poisson "
-                               "CI convention (exact, mid-p, Byar, Wald, log-Wald)"
-                               + (" - but it does within 0.1 of the last printed digit (truncation instead "
-                                  "of rounding?), so not decided." if near else "."),
-                               premise="stated", source=r.get("source", src),
-                               assumptions=["CI is a Poisson CI for the crude rate (stated)"],
-                               alternative_explanations=["adjusted rate", "CI from another row",
-                                                         "person-time of another endpoint", "typo"]))
-            continue
-        Emin, Emax = min(feas), max(feas)
-        out.append(Finding("A.count_outcome.rate_ci", "A", "pass", lab,
-                           f"Compatible with E in [{Emin}, {Emax}] events.",
-                           details={"E_range": [Emin, Emax]}, source=r.get("source", src)))
-        if r.get("pt_group"):
-            groups.setdefault(r["pt_group"], []).append((lab, feas))
-    # common person-time within each group: union over E and methods per row, intersect over rows
-    for g, rows in groups.items():
-        if len(rows) < 2:
-            continue
-        ivs = []
-        for lab, feas in rows:
-            ivs.append(sorted(iv for lst in feas.values() for _, iv in lst))
-        # candidate common PT: sweep the endpoints
-        cands = sorted({x for lst in ivs for iv in lst for x in iv if math.isfinite(x)})
-        def inside(t, lst):
-            return any(a * (1 - 1e-9) <= t <= b * (1 + 1e-9) for a, b in lst)
-        ok = [t for t in cands if all(inside(t, lst) for lst in ivs)]
-        if ok:
-            out.append(Finding("A.count_outcome.rate_common_pt", "A", "pass", f"{name} / {g}",
-                               f"{len(rows)} rows share a common person-time, e.g. {ok[0]:.1f}.",
-                               details={"pt_range": [min(ok), max(ok)]}, source=src))
-        else:
-            # report the minimal conflicting pair
-            pair = None
-            for i in range(len(ivs)):
-                for j in range(i + 1, len(ivs)):
-                    cc = sorted({x for iv in ivs[i] + ivs[j] for x in iv if math.isfinite(x)})
-                    if not any(inside(t, ivs[i]) and inside(t, ivs[j]) for t in cc):
-                        pair = (rows[i][0], rows[j][0]); break
-                if pair: break
-            ptier = "A" if spec.get("common_pt_stated") else "C"
-            out.append(Finding(f"{ptier}.count_outcome.rate_common_pt", ptier, "fail", f"{name} / {g}",
-                               "Rows counted over the same exposure cannot share one person-time"
-                               + (f" (e.g. '{pair[0]}' vs '{pair[1]}')" if pair else "") + ".",
-                               premise="stated", source=src,
-                               assumptions=["these rows use the same person-time denominator "
-                                            "(multiple occurrences counted, not time to first event)"],
-                               alternative_explanations=["some rows use time to first event",
-                                                         "different data cut-offs per row"]))
-    return out
-
-
-# --------------------------------------- Poisson rate difference (two arms)
-
-def check_rate_difference(spec: dict) -> list[Finding]:
-    """Rows with events and rate per arm and a rate difference with CI and p,
-    'estimated under a Poisson distribution with SE from event counts and
-    person-years': RD = E1/T1 - E0/T0, SE = sqrt(E1/T1^2 + E0/T0^2). The
-    person-times are unknown (per endpoint, time to first event), bounded by
-    the printed rates and optionally by total follow-up. Branch and bound over
-    (T1, T0) with outward interval bounds: 'infeasible' only if every box is
-    excluded."""
-    out: list[Finding] = []
-    name = spec.get("name", "rate difference")
-    per = float(spec.get("per", 100))
-    z = z_for_level(float(spec.get("level", 95)))
-    tmax = spec.get("max_person_time") or {}
-    for r in spec.get("rows", []):
-        lab = f"{name} / {r['label']}"
-        src = r.get("source", spec.get("source"))
-        E1, E0 = int(r["e1"]), int(r["e0"])
-        if E1 == 0 or E0 == 0:
-            continue
-        cell = lambda t: tuple(float(x) for x in rounding_cell_exact(str(t)))
-        r1, r0 = cell(r["r1"]), cell(r["r0"])
-        D, L, U = cell(r["rd"]), cell(r["lo"]), cell(r["hi"])
-        P = None
-        if r.get("p") and not str(r["p"]).startswith("<"):
-            P = cell(r["p"])
-        def tbox(E, rc, arm):
-            a, b = E * per / rc[1], (E * per / rc[0] if rc[0] > 0 else 1e12)
-            if arm in tmax:
-                b = min(b, float(rounding_cell_exact(str(tmax[arm]))[1]))
-            return (a, b)
-        B1, B0 = tbox(E1, r1, "1"), tbox(E0, r0, "0")
-        if B1[0] > B1[1] or B0[0] > B0[1]:
-            out.append(Finding("A.count_outcome.rate_difference", "A", "fail", lab,
-                               "Printed rate incompatible with the follow-up bound.", premise="stated", source=src))
-            continue
-        def bounds(b1, b0):
-            # RD decreasing in T0? RD = E1/T1 - E0/T0: decreasing in T1, increasing in T0
-            rd_lo = per * (E1 / b1[1] - E0 / b0[0]); rd_hi = per * (E1 / b1[0] - E0 / b0[1])
-            se_lo = per * math.sqrt(E1 / b1[1] ** 2 + E0 / b0[1] ** 2)
-            se_hi = per * math.sqrt(E1 / b1[0] ** 2 + E0 / b0[0] ** 2)
-            return rd_lo, rd_hi, se_lo, se_hi
-        def possible(b1, b0):
-            rd_lo, rd_hi, se_lo, se_hi = bounds(b1, b0)
-            if rd_hi < D[0] or rd_lo > D[1]:
-                return False
-            if rd_hi - z * se_lo < L[0] or rd_lo - z * se_hi > L[1]:
-                return False
-            if rd_hi + z * se_hi < U[0] or rd_lo + z * se_lo > U[1]:
-                return False
-            if P is not None:
-                zmax = max(abs(rd_lo), abs(rd_hi)) / se_lo
-                zmin = 0.0 if rd_lo <= 0 <= rd_hi else min(abs(rd_lo), abs(rd_hi)) / se_hi
-                pmin, pmax = 2 * (1 - _ncdf(zmax)), 2 * (1 - _ncdf(zmin))
-                if pmax < P[0] or pmin > P[1]:
-                    return False
-            return True
-        stack, found, n_boxes = [(B1, B0, 0)], False, 0
-        while stack and n_boxes < 200000:
-            b1, b0, d = stack.pop(); n_boxes += 1
-            if not possible(b1, b0):
-                continue
-            if d >= 30 or ((b1[1] - b1[0]) < 1e-6 * b1[1] and (b0[1] - b0[0]) < 1e-6 * b0[1]):
-                found = True; break
-            if (b1[1] - b1[0]) / b1[1] >= (b0[1] - b0[0]) / b0[1]:
-                m = (b1[0] + b1[1]) / 2; stack += [((b1[0], m), b0, d + 1), ((m, b1[1]), b0, d + 1)]
-            else:
-                m = (b0[0] + b0[1]) / 2; stack += [(b1, (b0[0], m), d + 1), (b1, (m, b0[1]), d + 1)]
-        if not found and stack:
-            found = True   # search budget exhausted: not decided -> not excluded
-        out.append(Finding("A.count_outcome.rate_difference", "A", "pass" if found else "fail", lab,
-                           (f"RD {r['rd']} ({r['lo']}, {r['hi']}), p {r.get('p')} reproducible from "
-                            f"{E1} and {E0} events with person-times compatible with the rates."
-                            if found else
-                            f"No person-times compatible with {E1} events at {r['r1']} and {E0} at {r['r0']} "
-                            f"per {per:g} reproduce RD {r['rd']} ({r['lo']}, {r['hi']})"
-                            + (f", p {r['p']}" if P else "") + " under the stated Poisson Wald formula."),
-                           premise="stated", source=src, exact=False,
-                           assumptions=["RD and CI from E/PT with SE sqrt(E1/T1^2 + E0/T0^2) (stated)"],
-                           alternative_explanations=["rates rounded from a different person-time",
-                                                     "RD from a model (cluster-adjusted)"]))
-    return out
-
-
-def _ncdf(x):
-    return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 
 
 def run(spec: dict) -> list[Finding]:
     out: list[Finding] = []
-    kind = spec.get("kind", "count")
-    if kind == "rate_table":
-        return check_rate_table(spec)
-    if kind == "rate_difference":
-        return check_rate_difference(spec)
+    if spec.get("kind", "count") in ("rate_table", "rate_difference"):
+        return [skip(spec.get("name", "rates"), "Rate tables are checked only as rate x exposure "
+                     "(consistency.rates); confidence-interval reconstruction was removed.", "A.count_outcome.rate")]
     name = spec.get("name", "count outcome")
     src = spec.get("source")
     for a in spec.get("arms", []):
-        out += check_arm(name, a, a.get("source", src))
+        if a.get("adjusted") or a.get("annualized") or a.get("binary") or a.get("first_event"):
+            out.append(skip(name,"Use raw recurrent counts for the count audit.","A.count_outcome"))
+            continue
+        checks = check_arm(name, a, a.get("source", src))
+        out += checks
         out += check_rate(name, a, a.get("source", src))
         if (spec.get("count_type") or "").lower() == "event_count":
-            out.append(underdispersion(name, a, src=a.get("source", src)))
-    out += check_rate_ratio(spec)
+            if any(f.hit for f in checks) or a.get("capped") or a.get("informative_followup"):
+                continue
+            affected = _K_set(a)
+            zeros = _count_set(int(a["n"]),a.get("n_zero"),a.get("pct_zero"))
+            if zeros is not None and affected:
+                affected=sorted(set(affected).intersection(int(a["n"])-z for z in zeros))
+            out.append(count_spread(name,a,_E_set(a),affected))
+    if not any(any(a.get(k) for k in ("adjusted","annualized","binary","first_event","capped"))
+               for a in spec.get("arms",[])):
+        out += check_rate_ratio(spec)
     return out
 
 

@@ -2,7 +2,8 @@
  "paper": {
   "id": "retracted_jikei_sex_jhh2010",
   "citation": "Yoshida H et al. J Hypertens 2010;28:1150 (retracted)",
-  "set": "retracted"
+  "set": "retracted",
+  "hr_model_stated": "hazard ratios ... using Cox regression models adjusted for ..."
  },
  "endpoints": [
   {
@@ -22,7 +23,8 @@
      "events_arm0": 40,
      "events_total": 65,
      "n_arm1": 521,
-     "n_arm0": 517
+     "n_arm0": 517,
+     "hr_model": "cox"
     },
     {
      "label": "Primary, men",
@@ -38,7 +40,8 @@
      "events_arm0": 109,
      "events_total": 176,
      "n_arm1": 1020,
-     "n_arm0": 1023
+     "n_arm0": 1023,
+     "hr_model": "cox"
     },
     {
      "label": "Primary, men vs women",
@@ -53,7 +56,8 @@
      "events_arm0": 65,
      "events_total": 241,
      "n_arm1": 2043,
-     "n_arm0": 1038
+     "n_arm0": 1038,
+     "hr_model": "cox"
     },
     {
      "label": "Primary, men vs women (Fig 2 label)",
@@ -69,7 +73,8 @@
      "events_arm0": 65,
      "events_total": 241,
      "n_arm1": 2043,
-     "n_arm0": 1038
+     "n_arm0": 1038,
+     "hr_model": "cox"
     },
     {
      "label": "Stroke, men",
@@ -84,7 +89,8 @@
      "events_arm0": 35,
      "events_total": 52,
      "n_arm1": 1020,
-     "n_arm0": 1023
+     "n_arm0": 1023,
+     "hr_model": "cox"
     },
     {
      "label": "Angina, men",
@@ -99,7 +105,8 @@
      "events_arm0": 39,
      "events_total": 53,
      "n_arm1": 1020,
-     "n_arm0": 1023
+     "n_arm0": 1023,
+     "hr_model": "cox"
     },
     {
      "label": "Angina, women",
@@ -114,7 +121,8 @@
      "events_arm0": 14,
      "events_total": 19,
      "n_arm1": 521,
-     "n_arm0": 517
+     "n_arm0": 517,
+     "hr_model": "cox"
     },
     {
      "label": "Primary, women >=55",
@@ -129,7 +137,8 @@
      "events_arm0": 38,
      "events_total": 61,
      "n_arm1": 478,
-     "n_arm0": 476
+     "n_arm0": 476,
+     "hr_model": "cox"
     }
    ]
   }

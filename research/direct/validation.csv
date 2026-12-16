@@ -1,0 +1,16 @@
+test,scenario,trials,numeric_tail,hits,printed_match,unavailable
+local_Q,1.0,10000,9868,357,132,0
+local_Q,0.75,10000,9830,467,170,0
+local_Q,0.5,10000,9742,677,258,0
+local_Q,0.25,10000,9480,1236,520,0
+bootstrap,equal,1000,1000,44,0,0
+bootstrap,1.5x,1000,1000,358,0,0
+bootstrap,2x,1000,1000,870,0,0
+bootstrap,reversal,1000,1000,787,0,0
+local_Q_four,1.0,10000,10000,471,0,0
+local_Q_four,0.75,10000,10000,1074,0,0
+local_Q_four,0.5,10000,9998,2904,2,0
+local_Q_four,0.25,10000,9991,8633,9,0
+bootstrap_sparse,equal,1000,805,32,0,195
+bootstrap_sparse,2x,1000,964,621,0,36
+bootstrap_sparse,fitted,1000,744,465,0,256

@@ -4,7 +4,8 @@
   "citation": "PREVENT-TAHA8, BMJ 2025;391:e083382",
   "status": "retracted",
   "extraction": "careful (AI, from JATS XML text and tables; figures not available)",
-  "not_extracted": "Fig 2 cumulative hazard curves and Fig 3 forest plot (images not downloadable here); supplement"
+  "not_extracted": "Fig 2 cumulative hazard curves and Fig 3 forest plot (images not downloadable here); supplement",
+  "hr_model_stated": "Cox proportional hazards regression models ... adjusting for covariates"
  },
  "endpoints": [
   {
@@ -24,7 +25,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.024",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -79,7 +81,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.015",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -134,7 +137,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.86",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -189,7 +193,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.57",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -244,7 +249,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.10",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -299,7 +305,8 @@
      "stratified": false,
      "covariates": false,
      "p_value": "0.012",
-     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3"
+     "source": "BMJ 2025;391:e083382 Table 2 / abstract / Fig 3",
+     "hr_model": "cox"
     }
    ],
    "arms": [

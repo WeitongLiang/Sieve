@@ -1,0 +1,25 @@
+{
+  "paper": {
+    "id": "demo-001",
+    "citation": "Fictional two-arm trial for testing an extraction pipeline"
+  },
+  "endpoints": [
+    {
+      "name": "Overall survival",
+      "hr_rows": [
+        {
+          "label": "OS, primary analysis",
+          "partition": "Overall",
+          "hr": "0.75",
+          "lo": "0.60",
+          "hi": "0.94",
+          "level": 95,
+          "events_arm1": 18,
+          "events_arm0": 22,
+          "hr_model": "cox",
+          "source": "p. 5, Figure 2A and Methods, p. 3"
+        }
+      ]
+    }
+  ]
+}

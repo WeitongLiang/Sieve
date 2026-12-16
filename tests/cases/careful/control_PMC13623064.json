@@ -3,7 +3,8 @@
   "id": "PMC13623064",
   "citation": "PIVOTAL update, J Clin Oncol 2026;44:2662",
   "status": "published (control)",
-  "extraction": "careful (AI, PDF text incl. risk tables with censored counts)"
+  "extraction": "careful (AI, PDF text incl. risk tables with censored counts)",
+  "hr_model_stated": "HR ... estimated using univariate Cox regression analyses"
  },
  "endpoints": [
   {
@@ -24,7 +25,8 @@
      "covariates": false,
      "p_value": "<0.001",
      "p_test": "log-rank",
-     "source": "JCO 2026 Fig 2"
+     "source": "JCO 2026 Fig 2",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -188,7 +190,8 @@
      "covariates": false,
      "p_value": "0.005",
      "p_test": "log-rank",
-     "source": "JCO 2026 Fig 2"
+     "source": "JCO 2026 Fig 2",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -318,7 +321,8 @@
      "covariates": false,
      "p_value": "0.034",
      "p_test": "log-rank",
-     "source": "JCO 2026 Fig 2"
+     "source": "JCO 2026 Fig 2",
+     "hr_model": "cox"
     }
    ],
    "arms": [

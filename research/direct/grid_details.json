@@ -1,0 +1,4887 @@
+[
+ {
+  "record": "careful/control_PMC13623064.json",
+  "endpoint": "RFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 127,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 82,
+     "low": 35,
+     "high": 40
+    },
+    {
+     "time": 6,
+     "y": 62,
+     "low": 40,
+     "high": 43
+    },
+    {
+     "time": 9,
+     "y": 58,
+     "low": 43,
+     "high": 43
+    },
+    {
+     "time": 12,
+     "y": 52,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 15,
+     "y": 47,
+     "low": 44,
+     "high": 46
+    },
+    {
+     "time": 18,
+     "y": 43,
+     "low": 46,
+     "high": 47
+    },
+    {
+     "time": 21,
+     "y": 41,
+     "low": 47,
+     "high": 48
+    },
+    {
+     "time": 24,
+     "y": 36,
+     "low": 48,
+     "high": 49
+    },
+    {
+     "time": 27,
+     "y": 33,
+     "low": 49,
+     "high": 49
+    },
+    {
+     "time": 30,
+     "y": 30,
+     "low": 49,
+     "high": 49
+    },
+    {
+     "time": 33,
+     "y": 27,
+     "low": 49,
+     "high": 51
+    },
+    {
+     "time": 36,
+     "y": 14,
+     "low": 61,
+     "high": 62
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 129,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 85,
+     "low": 24,
+     "high": 35
+    },
+    {
+     "time": 6,
+     "y": 49,
+     "low": 35,
+     "high": 38
+    },
+    {
+     "time": 9,
+     "y": 39,
+     "low": 38,
+     "high": 39
+    },
+    {
+     "time": 12,
+     "y": 34,
+     "low": 39,
+     "high": 39
+    },
+    {
+     "time": 15,
+     "y": 27,
+     "low": 39,
+     "high": 41
+    },
+    {
+     "time": 18,
+     "y": 25,
+     "low": 41,
+     "high": 41
+    },
+    {
+     "time": 21,
+     "y": 22,
+     "low": 41,
+     "high": 41
+    },
+    {
+     "time": 24,
+     "y": 20,
+     "low": 41,
+     "high": 42
+    },
+    {
+     "time": 27,
+     "y": 19,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 30,
+     "y": 18,
+     "low": 42,
+     "high": 43
+    },
+    {
+     "time": 33,
+     "y": 13,
+     "low": 44,
+     "high": 45
+    },
+    {
+     "time": 36,
+     "y": 5,
+     "low": 52,
+     "high": 52
+    }
+   ]
+  ]
+ },
+ {
+  "record": "careful/control_PMC13623064.json",
+  "endpoint": "DMFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 127,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 82,
+     "low": 35,
+     "high": 44
+    },
+    {
+     "time": 6,
+     "y": 62,
+     "low": 44,
+     "high": 53
+    },
+    {
+     "time": 9,
+     "y": 58,
+     "low": 53,
+     "high": 54
+    },
+    {
+     "time": 12,
+     "y": 52,
+     "low": 54,
+     "high": 57
+    },
+    {
+     "time": 15,
+     "y": 47,
+     "low": 57,
+     "high": 60
+    },
+    {
+     "time": 18,
+     "y": 43,
+     "low": 60,
+     "high": 62
+    },
+    {
+     "time": 21,
+     "y": 41,
+     "low": 62,
+     "high": 64
+    },
+    {
+     "time": 24,
+     "y": 36,
+     "low": 64,
+     "high": 68
+    },
+    {
+     "time": 27,
+     "y": 33,
+     "low": 68,
+     "high": 68
+    },
+    {
+     "time": 30,
+     "y": 30,
+     "low": 68,
+     "high": 68
+    },
+    {
+     "time": 33,
+     "y": 27,
+     "low": 68,
+     "high": 71
+    },
+    {
+     "time": 36,
+     "y": 14,
+     "low": 81,
+     "high": 82
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 129,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 85,
+     "low": 24,
+     "high": 42
+    },
+    {
+     "time": 6,
+     "y": 49,
+     "low": 42,
+     "high": 58
+    },
+    {
+     "time": 9,
+     "y": 39,
+     "low": 58,
+     "high": 64
+    },
+    {
+     "time": 12,
+     "y": 34,
+     "low": 64,
+     "high": 64
+    },
+    {
+     "time": 15,
+     "y": 27,
+     "low": 64,
+     "high": 66
+    },
+    {
+     "time": 18,
+     "y": 25,
+     "low": 66,
+     "high": 66
+    },
+    {
+     "time": 21,
+     "y": 22,
+     "low": 66,
+     "high": 67
+    },
+    {
+     "time": 24,
+     "y": 20,
+     "low": 67,
+     "high": 68
+    },
+    {
+     "time": 27,
+     "y": 19,
+     "low": 68,
+     "high": 69
+    },
+    {
+     "time": 30,
+     "y": 18,
+     "low": 69,
+     "high": 70
+    },
+    {
+     "time": 33,
+     "y": 13,
+     "low": 72,
+     "high": 73
+    },
+    {
+     "time": 36,
+     "y": 5,
+     "low": 80,
+     "high": 80
+    }
+   ]
+  ]
+ },
+ {
+  "record": "careful/control_PMC13623064.json",
+  "endpoint": "EFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 127,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 83,
+     "low": 12,
+     "high": 22
+    },
+    {
+     "time": 6,
+     "y": 62,
+     "low": 22,
+     "high": 25
+    },
+    {
+     "time": 9,
+     "y": 58,
+     "low": 25,
+     "high": 25
+    },
+    {
+     "time": 12,
+     "y": 52,
+     "low": 25,
+     "high": 26
+    },
+    {
+     "time": 15,
+     "y": 47,
+     "low": 26,
+     "high": 28
+    },
+    {
+     "time": 18,
+     "y": 43,
+     "low": 28,
+     "high": 29
+    },
+    {
+     "time": 21,
+     "y": 41,
+     "low": 29,
+     "high": 30
+    },
+    {
+     "time": 24,
+     "y": 36,
+     "low": 30,
+     "high": 31
+    },
+    {
+     "time": 27,
+     "y": 33,
+     "low": 31,
+     "high": 31
+    },
+    {
+     "time": 30,
+     "y": 30,
+     "low": 31,
+     "high": 31
+    },
+    {
+     "time": 33,
+     "y": 27,
+     "low": 31,
+     "high": 33
+    },
+    {
+     "time": 36,
+     "y": 14,
+     "low": 43,
+     "high": 44
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 129,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 86,
+     "low": 14,
+     "high": 27
+    },
+    {
+     "time": 6,
+     "y": 49,
+     "low": 27,
+     "high": 31
+    },
+    {
+     "time": 9,
+     "y": 39,
+     "low": 31,
+     "high": 32
+    },
+    {
+     "time": 12,
+     "y": 34,
+     "low": 32,
+     "high": 32
+    },
+    {
+     "time": 15,
+     "y": 27,
+     "low": 32,
+     "high": 34
+    },
+    {
+     "time": 18,
+     "y": 25,
+     "low": 34,
+     "high": 34
+    },
+    {
+     "time": 21,
+     "y": 22,
+     "low": 34,
+     "high": 34
+    },
+    {
+     "time": 24,
+     "y": 20,
+     "low": 34,
+     "high": 35
+    },
+    {
+     "time": 27,
+     "y": 19,
+     "low": 35,
+     "high": 35
+    },
+    {
+     "time": 30,
+     "y": 18,
+     "low": 35,
+     "high": 36
+    },
+    {
+     "time": 33,
+     "y": 13,
+     "low": 37,
+     "high": 38
+    },
+    {
+     "time": 36,
+     "y": 5,
+     "low": 45,
+     "high": 45
+    }
+   ]
+  ]
+ },
+ {
+  "record": "careful/retracted_sato_jama2005.json",
+  "endpoint": "Hip fracture",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 314,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 305,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "time": 8,
+     "y": 298,
+     "low": 0,
+     "high": 16
+    },
+    {
+     "time": 12,
+     "y": 289,
+     "low": 0,
+     "high": 25
+    },
+    {
+     "time": 16,
+     "y": 273,
+     "low": 14,
+     "high": 41
+    },
+    {
+     "time": 20,
+     "y": 262,
+     "low": 25,
+     "high": 52
+    },
+    {
+     "time": 24,
+     "y": 251,
+     "low": 36,
+     "high": 63
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 314,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 310,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "time": 8,
+     "y": 305,
+     "low": 3,
+     "high": 9
+    },
+    {
+     "time": 12,
+     "y": 298,
+     "low": 10,
+     "high": 16
+    },
+    {
+     "time": 16,
+     "y": 290,
+     "low": 18,
+     "high": 24
+    },
+    {
+     "time": 20,
+     "y": 285,
+     "low": 23,
+     "high": 29
+    },
+    {
+     "time": 24,
+     "y": 275,
+     "low": 33,
+     "high": 39
+    }
+   ]
+  ]
+ },
+ {
+  "record": "careful/retracted_sato_jama2005.json",
+  "endpoint": "All fractures",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 314,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 305,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "time": 8,
+     "y": 296,
+     "low": 0,
+     "high": 18
+    },
+    {
+     "time": 12,
+     "y": 286,
+     "low": 0,
+     "high": 28
+    },
+    {
+     "time": 16,
+     "y": 271,
+     "low": 11,
+     "high": 43
+    },
+    {
+     "time": 20,
+     "y": 260,
+     "low": 22,
+     "high": 54
+    },
+    {
+     "time": 24,
+     "y": 246,
+     "low": 36,
+     "high": 68
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 314,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 309,
+     "low": 0,
+     "high": 5
+    },
+    {
+     "time": 8,
+     "y": 303,
+     "low": 3,
+     "high": 11
+    },
+    {
+     "time": 12,
+     "y": 299,
+     "low": 7,
+     "high": 15
+    },
+    {
+     "time": 16,
+     "y": 290,
+     "low": 16,
+     "high": 24
+    },
+    {
+     "time": 20,
+     "y": 280,
+     "low": 26,
+     "high": 34
+    },
+    {
+     "time": 24,
+     "y": 273,
+     "low": 33,
+     "high": 41
+    }
+   ]
+  ]
+ },
+ {
+  "record": "checkmate816.json",
+  "endpoint": "EFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 179,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 151,
+     "low": 0,
+     "high": 28
+    },
+    {
+     "time": 6,
+     "y": 136,
+     "low": 0,
+     "high": 43
+    },
+    {
+     "time": 9,
+     "y": 124,
+     "low": 0,
+     "high": 55
+    },
+    {
+     "time": 12,
+     "y": 118,
+     "low": 0,
+     "high": 61,
+     "reverse_km": 0.8662521381011464,
+     "adjacent_lo": 19,
+     "adjacent_hi": 23
+    },
+    {
+     "time": 15,
+     "y": 107,
+     "low": 0,
+     "high": 72
+    },
+    {
+     "time": 18,
+     "y": 102,
+     "low": 0,
+     "high": 77
+    },
+    {
+     "time": 21,
+     "y": 87,
+     "low": 0,
+     "high": 92
+    },
+    {
+     "time": 24,
+     "y": 74,
+     "low": 0,
+     "high": 105,
+     "reverse_km": 0.6479746414248441,
+     "adjacent_lo": 44,
+     "adjacent_hi": 52
+    },
+    {
+     "time": 27,
+     "y": 41,
+     "low": 0,
+     "high": 138
+    },
+    {
+     "time": 30,
+     "y": 34,
+     "low": 0,
+     "high": 145
+    },
+    {
+     "time": 33,
+     "y": 13,
+     "low": 0,
+     "high": 166
+    },
+    {
+     "time": 36,
+     "y": 6,
+     "low": 0,
+     "high": 173
+    },
+    {
+     "time": 39,
+     "y": 3,
+     "low": 0,
+     "high": 176
+    },
+    {
+     "time": 42,
+     "y": 0,
+     "low": 0,
+     "high": 179
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 179,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 144,
+     "low": 0,
+     "high": 35
+    },
+    {
+     "time": 6,
+     "y": 126,
+     "low": 0,
+     "high": 53
+    },
+    {
+     "time": 9,
+     "y": 109,
+     "low": 0,
+     "high": 70
+    },
+    {
+     "time": 12,
+     "y": 94,
+     "low": 0,
+     "high": 85,
+     "reverse_km": 0.8282960012688789,
+     "adjacent_lo": 20,
+     "adjacent_hi": 30
+    },
+    {
+     "time": 15,
+     "y": 83,
+     "low": 0,
+     "high": 96
+    },
+    {
+     "time": 18,
+     "y": 75,
+     "low": 0,
+     "high": 104
+    },
+    {
+     "time": 21,
+     "y": 61,
+     "low": 0,
+     "high": 118
+    },
+    {
+     "time": 24,
+     "y": 52,
+     "low": 0,
+     "high": 127,
+     "reverse_km": 0.6412865194174161,
+     "adjacent_lo": 36,
+     "adjacent_hi": 51
+    },
+    {
+     "time": 27,
+     "y": 26,
+     "low": 0,
+     "high": 153
+    },
+    {
+     "time": 30,
+     "y": 24,
+     "low": 0,
+     "high": 155
+    },
+    {
+     "time": 33,
+     "y": 13,
+     "low": 0,
+     "high": 166
+    },
+    {
+     "time": 36,
+     "y": 11,
+     "low": 0,
+     "high": 168
+    },
+    {
+     "time": 39,
+     "y": 4,
+     "low": 0,
+     "high": 175
+    },
+    {
+     "time": 42,
+     "y": 0,
+     "low": 0,
+     "high": 179
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.14357926025463846,
+    0.2903244567445991
+   ],
+   [
+    0.18838469902583999,
+    0.25589423473438433
+   ]
+  ],
+  "pooled": [
+   0.1648215134075499,
+   0.27554264282310575
+  ]
+ },
+ {
+  "record": "niagara.json",
+  "endpoint": "OS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 533,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 517,
+     "low": 0,
+     "high": 16
+    },
+    {
+     "time": 8,
+     "y": 492,
+     "low": 0,
+     "high": 41
+    },
+    {
+     "time": 12,
+     "y": 468,
+     "low": 0,
+     "high": 65,
+     "reverse_km": 0.9810600899305089,
+     "adjacent_lo": 10,
+     "adjacent_hi": 10
+    },
+    {
+     "time": 16,
+     "y": 446,
+     "low": 0,
+     "high": 87
+    },
+    {
+     "time": 20,
+     "y": 434,
+     "low": 0,
+     "high": 99
+    },
+    {
+     "time": 24,
+     "y": 423,
+     "low": 0,
+     "high": 110,
+     "reverse_km": 0.9654756850768955,
+     "adjacent_lo": 17,
+     "adjacent_hi": 17
+    },
+    {
+     "time": 28,
+     "y": 410,
+     "low": 0,
+     "high": 123
+    },
+    {
+     "time": 32,
+     "y": 400,
+     "low": 0,
+     "high": 133
+    },
+    {
+     "time": 36,
+     "y": 349,
+     "low": 48,
+     "high": 184
+    },
+    {
+     "time": 40,
+     "y": 295,
+     "low": 102,
+     "high": 238
+    },
+    {
+     "time": 44,
+     "y": 238,
+     "low": 159,
+     "high": 295
+    },
+    {
+     "time": 48,
+     "y": 182,
+     "low": 215,
+     "high": 351
+    },
+    {
+     "time": 52,
+     "y": 125,
+     "low": 272,
+     "high": 397
+    },
+    {
+     "time": 54,
+     "y": 96,
+     "low": 301,
+     "high": 397
+    },
+    {
+     "time": 56,
+     "y": 68,
+     "low": 329,
+     "high": 397
+    },
+    {
+     "time": 58,
+     "y": 34,
+     "low": 363,
+     "high": 397
+    },
+    {
+     "time": 60,
+     "y": 21,
+     "low": 376,
+     "high": 397
+    },
+    {
+     "time": 62,
+     "y": 7,
+     "low": 390,
+     "high": 397
+    },
+    {
+     "time": 64,
+     "y": 1,
+     "low": 396,
+     "high": 397
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 397,
+     "high": 397
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 530,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 4,
+     "y": 507,
+     "low": 0,
+     "high": 23
+    },
+    {
+     "time": 8,
+     "y": 467,
+     "low": 0,
+     "high": 63
+    },
+    {
+     "time": 12,
+     "y": 438,
+     "low": 0,
+     "high": 92,
+     "reverse_km": 0.9553931726469629,
+     "adjacent_lo": 21,
+     "adjacent_hi": 23
+    },
+    {
+     "time": 16,
+     "y": 413,
+     "low": 0,
+     "high": 117
+    },
+    {
+     "time": 20,
+     "y": 392,
+     "low": 0,
+     "high": 138
+    },
+    {
+     "time": 24,
+     "y": 378,
+     "low": 0,
+     "high": 152,
+     "reverse_km": 0.9484142914492175,
+     "adjacent_lo": 24,
+     "adjacent_hi": 26
+    },
+    {
+     "time": 28,
+     "y": 368,
+     "low": 0,
+     "high": 162
+    },
+    {
+     "time": 32,
+     "y": 358,
+     "low": 3,
+     "high": 172
+    },
+    {
+     "time": 36,
+     "y": 311,
+     "low": 50,
+     "high": 219
+    },
+    {
+     "time": 40,
+     "y": 259,
+     "low": 102,
+     "high": 271
+    },
+    {
+     "time": 44,
+     "y": 215,
+     "low": 146,
+     "high": 315
+    },
+    {
+     "time": 48,
+     "y": 174,
+     "low": 187,
+     "high": 356
+    },
+    {
+     "time": 52,
+     "y": 113,
+     "low": 248,
+     "high": 361
+    },
+    {
+     "time": 54,
+     "y": 90,
+     "low": 271,
+     "high": 361
+    },
+    {
+     "time": 56,
+     "y": 60,
+     "low": 301,
+     "high": 361
+    },
+    {
+     "time": 58,
+     "y": 38,
+     "low": 323,
+     "high": 361
+    },
+    {
+     "time": 60,
+     "y": 21,
+     "low": 340,
+     "high": 361
+    },
+    {
+     "time": 62,
+     "y": 10,
+     "low": 351,
+     "high": 361
+    },
+    {
+     "time": 64,
+     "y": 2,
+     "low": 359,
+     "high": 361
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 361,
+     "high": 361
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.019121567540915485,
+    0.016012793652694146
+   ],
+   [
+    0.04563232411946333,
+    0.007331531774818878
+   ]
+  ],
+  "pooled": [
+   0.03214409003219986,
+   0.011864944959688317
+  ]
+ },
+ {
+  "record": "round2/control_keynote826_jamaoncol2026.json",
+  "endpoint": "OS CPS>=1",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 273,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 251,
+     "low": 0,
+     "high": 22
+    },
+    {
+     "time": 12,
+     "y": 206,
+     "low": 0,
+     "high": 67
+    },
+    {
+     "time": 18,
+     "y": 168,
+     "low": 0,
+     "high": 105
+    },
+    {
+     "time": 24,
+     "y": 146,
+     "low": 0,
+     "high": 127,
+     "reverse_km": 0.9996234295299714,
+     "adjacent_lo": 1,
+     "adjacent_hi": 0
+    },
+    {
+     "time": 30,
+     "y": 130,
+     "low": 0,
+     "high": 143
+    },
+    {
+     "time": 36,
+     "y": 120,
+     "low": 0,
+     "high": 153
+    },
+    {
+     "time": 42,
+     "y": 104,
+     "low": 0,
+     "high": 169
+    },
+    {
+     "time": 48,
+     "y": 92,
+     "low": 0,
+     "high": 181
+    },
+    {
+     "time": 54,
+     "y": 59,
+     "low": 0,
+     "high": 214
+    },
+    {
+     "time": 60,
+     "y": 11,
+     "low": 0,
+     "high": 262
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 273
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 275,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 235,
+     "low": 0,
+     "high": 40
+    },
+    {
+     "time": 12,
+     "y": 173,
+     "low": 0,
+     "high": 102
+    },
+    {
+     "time": 18,
+     "y": 129,
+     "low": 0,
+     "high": 146
+    },
+    {
+     "time": 24,
+     "y": 107,
+     "low": 0,
+     "high": 168,
+     "reverse_km": 0.9951174145547539,
+     "adjacent_lo": 1,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 30,
+     "y": 85,
+     "low": 0,
+     "high": 190
+    },
+    {
+     "time": 36,
+     "y": 69,
+     "low": 0,
+     "high": 206
+    },
+    {
+     "time": 42,
+     "y": 45,
+     "low": 0,
+     "high": 230
+    },
+    {
+     "time": 48,
+     "y": 33,
+     "low": 0,
+     "high": 242
+    },
+    {
+     "time": 54,
+     "y": 21,
+     "low": 0,
+     "high": 254
+    },
+    {
+     "time": 60,
+     "y": 4,
+     "low": 0,
+     "high": 271
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 275
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_keynote826_jamaoncol2026.json",
+  "endpoint": "OS ITT",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 308,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 278,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 12,
+     "y": 230,
+     "low": 0,
+     "high": 78
+    },
+    {
+     "time": 18,
+     "y": 187,
+     "low": 0,
+     "high": 121
+    },
+    {
+     "time": 24,
+     "y": 159,
+     "low": 0,
+     "high": 149,
+     "reverse_km": 0.9908517586060777,
+     "adjacent_lo": 2,
+     "adjacent_hi": 2
+    },
+    {
+     "time": 30,
+     "y": 139,
+     "low": 0,
+     "high": 169
+    },
+    {
+     "time": 36,
+     "y": 128,
+     "low": 0,
+     "high": 180
+    },
+    {
+     "time": 42,
+     "y": 111,
+     "low": 0,
+     "high": 197
+    },
+    {
+     "time": 48,
+     "y": 98,
+     "low": 0,
+     "high": 210
+    },
+    {
+     "time": 54,
+     "y": 62,
+     "low": 0,
+     "high": 246
+    },
+    {
+     "time": 60,
+     "y": 13,
+     "low": 0,
+     "high": 295
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 308
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 309,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 268,
+     "low": 0,
+     "high": 41
+    },
+    {
+     "time": 12,
+     "y": 196,
+     "low": 0,
+     "high": 113
+    },
+    {
+     "time": 18,
+     "y": 149,
+     "low": 0,
+     "high": 160
+    },
+    {
+     "time": 24,
+     "y": 118,
+     "low": 0,
+     "high": 191,
+     "reverse_km": 0.9944714131607334,
+     "adjacent_lo": 1,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 30,
+     "y": 93,
+     "low": 0,
+     "high": 216
+    },
+    {
+     "time": 36,
+     "y": 76,
+     "low": 0,
+     "high": 233
+    },
+    {
+     "time": 42,
+     "y": 50,
+     "low": 0,
+     "high": 259
+    },
+    {
+     "time": 48,
+     "y": 37,
+     "low": 0,
+     "high": 272
+    },
+    {
+     "time": 54,
+     "y": 22,
+     "low": 0,
+     "high": 287
+    },
+    {
+     "time": 60,
+     "y": 4,
+     "low": 0,
+     "high": 305
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 309
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.009190343524572375
+   ],
+   [
+    0.005543926037670621
+   ]
+  ],
+  "pooled": [
+   0.007483043718614335
+  ]
+ },
+ {
+  "record": "round2/control_keynote826_jamaoncol2026.json",
+  "endpoint": "PFS CPS>=1",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 273,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 208,
+     "low": 0,
+     "high": 65
+    },
+    {
+     "time": 12,
+     "y": 113,
+     "low": 0,
+     "high": 160
+    },
+    {
+     "time": 18,
+     "y": 97,
+     "low": 0,
+     "high": 176
+    },
+    {
+     "time": 24,
+     "y": 88,
+     "low": 0,
+     "high": 185,
+     "reverse_km": 0.897895048312876,
+     "adjacent_lo": 11,
+     "adjacent_hi": 27
+    },
+    {
+     "time": 30,
+     "y": 83,
+     "low": 0,
+     "high": 190
+    },
+    {
+     "time": 36,
+     "y": 75,
+     "low": 0,
+     "high": 198
+    },
+    {
+     "time": 42,
+     "y": 71,
+     "low": 0,
+     "high": 202
+    },
+    {
+     "time": 48,
+     "y": 68,
+     "low": 0,
+     "high": 205
+    },
+    {
+     "time": 54,
+     "y": 39,
+     "low": 0,
+     "high": 234
+    },
+    {
+     "time": 60,
+     "y": 9,
+     "low": 0,
+     "high": 264
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 273
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 275,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 170,
+     "low": 0,
+     "high": 105
+    },
+    {
+     "time": 12,
+     "y": 81,
+     "low": 0,
+     "high": 194
+    },
+    {
+     "time": 18,
+     "y": 55,
+     "low": 0,
+     "high": 220
+    },
+    {
+     "time": 24,
+     "y": 43,
+     "low": 0,
+     "high": 232,
+     "reverse_km": 0.8317214700193419,
+     "adjacent_lo": 9,
+     "adjacent_hi": 46
+    },
+    {
+     "time": 30,
+     "y": 35,
+     "low": 0,
+     "high": 240
+    },
+    {
+     "time": 36,
+     "y": 27,
+     "low": 0,
+     "high": 248
+    },
+    {
+     "time": 42,
+     "y": 24,
+     "low": 0,
+     "high": 251
+    },
+    {
+     "time": 48,
+     "y": 20,
+     "low": 0,
+     "high": 255
+    },
+    {
+     "time": 54,
+     "y": 14,
+     "low": 0,
+     "high": 261
+    },
+    {
+     "time": 60,
+     "y": 1,
+     "low": 0,
+     "high": 274
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 275
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.10770209021289467
+   ],
+   [
+    0.18425766582082148
+   ]
+  ],
+  "pooled": [
+   0.14088666848342252
+  ]
+ },
+ {
+  "record": "round2/control_keynote826_jamaoncol2026.json",
+  "endpoint": "PFS ITT",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 308,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 229,
+     "low": 0,
+     "high": 79
+    },
+    {
+     "time": 12,
+     "y": 124,
+     "low": 0,
+     "high": 184
+    },
+    {
+     "time": 18,
+     "y": 105,
+     "low": 0,
+     "high": 203
+    },
+    {
+     "time": 24,
+     "y": 95,
+     "low": 0,
+     "high": 213,
+     "reverse_km": 0.8914495908715565,
+     "adjacent_lo": 12,
+     "adjacent_hi": 33
+    },
+    {
+     "time": 30,
+     "y": 89,
+     "low": 0,
+     "high": 219
+    },
+    {
+     "time": 36,
+     "y": 81,
+     "low": 0,
+     "high": 227
+    },
+    {
+     "time": 42,
+     "y": 76,
+     "low": 0,
+     "high": 232
+    },
+    {
+     "time": 48,
+     "y": 73,
+     "low": 0,
+     "high": 235
+    },
+    {
+     "time": 54,
+     "y": 41,
+     "low": 0,
+     "high": 267
+    },
+    {
+     "time": 60,
+     "y": 10,
+     "low": 0,
+     "high": 298
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 308
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 309,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 195,
+     "low": 0,
+     "high": 114
+    },
+    {
+     "time": 12,
+     "y": 89,
+     "low": 0,
+     "high": 220
+    },
+    {
+     "time": 18,
+     "y": 57,
+     "low": 0,
+     "high": 252
+    },
+    {
+     "time": 24,
+     "y": 44,
+     "low": 0,
+     "high": 265,
+     "reverse_km": 0.8136846971798424,
+     "adjacent_lo": 11,
+     "adjacent_hi": 57
+    },
+    {
+     "time": 30,
+     "y": 36,
+     "low": 0,
+     "high": 273
+    },
+    {
+     "time": 36,
+     "y": 28,
+     "low": 0,
+     "high": 281
+    },
+    {
+     "time": 42,
+     "y": 25,
+     "low": 0,
+     "high": 284
+    },
+    {
+     "time": 48,
+     "y": 20,
+     "low": 0,
+     "high": 289
+    },
+    {
+     "time": 54,
+     "y": 14,
+     "low": 0,
+     "high": 295
+    },
+    {
+     "time": 60,
+     "y": 1,
+     "low": 0,
+     "high": 308
+    },
+    {
+     "time": 66,
+     "y": 0,
+     "low": 0,
+     "high": 309
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.11490638744862047
+   ],
+   [
+    0.20618233792086182
+   ]
+  ],
+  "pooled": [
+   0.15404776414650925
+  ]
+ },
+ {
+  "record": "round2/control_opera_nejm2017.json",
+  "endpoint": "CDP 12 wk",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 827,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 795,
+     "low": 0,
+     "high": 32
+    },
+    {
+     "time": 24,
+     "y": 765,
+     "low": 0,
+     "high": 62
+    },
+    {
+     "time": 36,
+     "y": 737,
+     "low": 15,
+     "high": 90
+    },
+    {
+     "time": 48,
+     "y": 716,
+     "low": 36,
+     "high": 111
+    },
+    {
+     "time": 60,
+     "y": 702,
+     "low": 50,
+     "high": 125
+    },
+    {
+     "time": 72,
+     "y": 688,
+     "low": 64,
+     "high": 139
+    },
+    {
+     "time": 84,
+     "y": 672,
+     "low": 80,
+     "high": 155
+    },
+    {
+     "time": 96,
+     "y": 526,
+     "low": 226,
+     "high": 301
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 829,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 784,
+     "low": 0,
+     "high": 45
+    },
+    {
+     "time": 24,
+     "y": 741,
+     "low": 0,
+     "high": 88
+    },
+    {
+     "time": 36,
+     "y": 696,
+     "low": 20,
+     "high": 133
+    },
+    {
+     "time": 48,
+     "y": 665,
+     "low": 51,
+     "high": 164
+    },
+    {
+     "time": 60,
+     "y": 632,
+     "low": 84,
+     "high": 197
+    },
+    {
+     "time": 72,
+     "y": 608,
+     "low": 108,
+     "high": 221
+    },
+    {
+     "time": 84,
+     "y": 583,
+     "low": 133,
+     "high": 246
+    },
+    {
+     "time": 96,
+     "y": 449,
+     "low": 267,
+     "high": 380
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_opera_nejm2017.json",
+  "endpoint": "CDP 24 wk",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 827,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 797,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 24,
+     "y": 772,
+     "low": 0,
+     "high": 55
+    },
+    {
+     "time": 36,
+     "y": 748,
+     "low": 22,
+     "high": 79
+    },
+    {
+     "time": 48,
+     "y": 731,
+     "low": 39,
+     "high": 96
+    },
+    {
+     "time": 60,
+     "y": 717,
+     "low": 53,
+     "high": 110
+    },
+    {
+     "time": 72,
+     "y": 704,
+     "low": 66,
+     "high": 123
+    },
+    {
+     "time": 84,
+     "y": 688,
+     "low": 82,
+     "high": 139
+    },
+    {
+     "time": 96,
+     "y": 540,
+     "low": 230,
+     "high": 287
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 829,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 785,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 24,
+     "y": 747,
+     "low": 0,
+     "high": 82
+    },
+    {
+     "time": 36,
+     "y": 705,
+     "low": 37,
+     "high": 124
+    },
+    {
+     "time": 48,
+     "y": 677,
+     "low": 65,
+     "high": 152
+    },
+    {
+     "time": 60,
+     "y": 644,
+     "low": 98,
+     "high": 185
+    },
+    {
+     "time": 72,
+     "y": 622,
+     "low": 120,
+     "high": 207
+    },
+    {
+     "time": 84,
+     "y": 600,
+     "low": 142,
+     "high": 229
+    },
+    {
+     "time": 96,
+     "y": 466,
+     "low": 276,
+     "high": 363
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "RFS all",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 442,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 413,
+     "low": 0,
+     "high": 29
+    },
+    {
+     "time": 24,
+     "y": 355,
+     "low": 0,
+     "high": 87
+    },
+    {
+     "time": 36,
+     "y": 271,
+     "low": 0,
+     "high": 171
+    },
+    {
+     "time": 48,
+     "y": 198,
+     "low": 0,
+     "high": 244
+    },
+    {
+     "time": 60,
+     "y": 129,
+     "low": 0,
+     "high": 313,
+     "reverse_km": 0.4490080055690916,
+     "adjacent_lo": 159,
+     "adjacent_hi": 243
+    },
+    {
+     "time": 72,
+     "y": 80,
+     "low": 0,
+     "high": 362
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 443,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 399,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 24,
+     "y": 343,
+     "low": 0,
+     "high": 100
+    },
+    {
+     "time": 36,
+     "y": 247,
+     "low": 0,
+     "high": 196
+    },
+    {
+     "time": 48,
+     "y": 176,
+     "low": 0,
+     "high": 267
+    },
+    {
+     "time": 60,
+     "y": 101,
+     "low": 0,
+     "high": 342,
+     "reverse_km": 0.3864253739908942,
+     "adjacent_lo": 161,
+     "adjacent_hi": 271
+    },
+    {
+     "time": 72,
+     "y": 58,
+     "low": 0,
+     "high": 385
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.8007145616235717
+   ],
+   [
+    0.950816511121504
+   ]
+  ],
+  "pooled": [
+   0.8722349207879945
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "OS all",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 442,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 426,
+     "low": 0,
+     "high": 16
+    },
+    {
+     "time": 24,
+     "y": 387,
+     "low": 0,
+     "high": 55
+    },
+    {
+     "time": 36,
+     "y": 314,
+     "low": 0,
+     "high": 128
+    },
+    {
+     "time": 48,
+     "y": 226,
+     "low": 0,
+     "high": 216
+    },
+    {
+     "time": 60,
+     "y": 146,
+     "low": 0,
+     "high": 296
+    },
+    {
+     "time": 72,
+     "y": 88,
+     "low": 0,
+     "high": 354
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 443,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 424,
+     "low": 0,
+     "high": 19
+    },
+    {
+     "time": 24,
+     "y": 391,
+     "low": 0,
+     "high": 52
+    },
+    {
+     "time": 36,
+     "y": 304,
+     "low": 0,
+     "high": 139
+    },
+    {
+     "time": 48,
+     "y": 214,
+     "low": 0,
+     "high": 229
+    },
+    {
+     "time": 60,
+     "y": 123,
+     "low": 0,
+     "high": 320
+    },
+    {
+     "time": 72,
+     "y": 73,
+     "low": 0,
+     "high": 370
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "RFS 4-9 nodes",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 284,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 269,
+     "low": 0,
+     "high": 15
+    },
+    {
+     "time": 24,
+     "y": 237,
+     "low": 0,
+     "high": 47
+    },
+    {
+     "time": 36,
+     "y": 184,
+     "low": 0,
+     "high": 100
+    },
+    {
+     "time": 48,
+     "y": 138,
+     "low": 0,
+     "high": 146
+    },
+    {
+     "time": 60,
+     "y": 86,
+     "low": 0,
+     "high": 198
+    },
+    {
+     "time": 72,
+     "y": 52,
+     "low": 0,
+     "high": 232
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 284,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 264,
+     "low": 0,
+     "high": 20
+    },
+    {
+     "time": 24,
+     "y": 236,
+     "low": 0,
+     "high": 48
+    },
+    {
+     "time": 36,
+     "y": 176,
+     "low": 0,
+     "high": 108
+    },
+    {
+     "time": 48,
+     "y": 125,
+     "low": 0,
+     "high": 159
+    },
+    {
+     "time": 60,
+     "y": 71,
+     "low": 0,
+     "high": 213
+    },
+    {
+     "time": 72,
+     "y": 40,
+     "low": 0,
+     "high": 244
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "RFS >=10 nodes",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 158,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 144,
+     "low": 0,
+     "high": 14
+    },
+    {
+     "time": 24,
+     "y": 118,
+     "low": 0,
+     "high": 40
+    },
+    {
+     "time": 36,
+     "y": 87,
+     "low": 0,
+     "high": 71
+    },
+    {
+     "time": 48,
+     "y": 60,
+     "low": 0,
+     "high": 98
+    },
+    {
+     "time": 60,
+     "y": 43,
+     "low": 0,
+     "high": 115,
+     "reverse_km": 0.44615065366258555,
+     "adjacent_lo": 54,
+     "adjacent_hi": 87
+    },
+    {
+     "time": 72,
+     "y": 28,
+     "low": 0,
+     "high": 130
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 159,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 135,
+     "low": 0,
+     "high": 24
+    },
+    {
+     "time": 24,
+     "y": 107,
+     "low": 0,
+     "high": 52
+    },
+    {
+     "time": 36,
+     "y": 71,
+     "low": 0,
+     "high": 88
+    },
+    {
+     "time": 48,
+     "y": 51,
+     "low": 0,
+     "high": 108
+    },
+    {
+     "time": 60,
+     "y": 30,
+     "low": 0,
+     "high": 129,
+     "reverse_km": 0.36995930447650766,
+     "adjacent_lo": 52,
+     "adjacent_hi": 100
+    },
+    {
+     "time": 72,
+     "y": 18,
+     "low": 0,
+     "high": 141
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.8070985955186244
+   ],
+   [
+    0.9943622672943104
+   ]
+  ],
+  "pooled": [
+   0.894506898787667
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "RFS HER2-negative",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 315,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 298,
+     "low": 0,
+     "high": 17
+    },
+    {
+     "time": 24,
+     "y": 264,
+     "low": 0,
+     "high": 51
+    },
+    {
+     "time": 36,
+     "y": 209,
+     "low": 0,
+     "high": 106
+    },
+    {
+     "time": 48,
+     "y": 161,
+     "low": 0,
+     "high": 154
+    },
+    {
+     "time": 60,
+     "y": 106,
+     "low": 0,
+     "high": 209
+    },
+    {
+     "time": 72,
+     "y": 68,
+     "low": 0,
+     "high": 247
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 305,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 279,
+     "low": 0,
+     "high": 26
+    },
+    {
+     "time": 24,
+     "y": 245,
+     "low": 0,
+     "high": 60
+    },
+    {
+     "time": 36,
+     "y": 179,
+     "low": 0,
+     "high": 126
+    },
+    {
+     "time": 48,
+     "y": 125,
+     "low": 0,
+     "high": 180
+    },
+    {
+     "time": 60,
+     "y": 73,
+     "low": 0,
+     "high": 232
+    },
+    {
+     "time": 72,
+     "y": 46,
+     "low": 0,
+     "high": 259
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "OS HER2-negative",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 315,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 306,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "time": 24,
+     "y": 286,
+     "low": 0,
+     "high": 29
+    },
+    {
+     "time": 36,
+     "y": 236,
+     "low": 0,
+     "high": 79
+    },
+    {
+     "time": 48,
+     "y": 180,
+     "low": 0,
+     "high": 135
+    },
+    {
+     "time": 60,
+     "y": 118,
+     "low": 0,
+     "high": 197
+    },
+    {
+     "time": 72,
+     "y": 76,
+     "low": 0,
+     "high": 239
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 305,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 293,
+     "low": 0,
+     "high": 12
+    },
+    {
+     "time": 24,
+     "y": 275,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 36,
+     "y": 222,
+     "low": 0,
+     "high": 83
+    },
+    {
+     "time": 48,
+     "y": 154,
+     "low": 0,
+     "high": 151
+    },
+    {
+     "time": 60,
+     "y": 92,
+     "low": 0,
+     "high": 213
+    },
+    {
+     "time": 72,
+     "y": 58,
+     "low": 0,
+     "high": 247
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/control_rodenhuis_nejm2003.json",
+  "endpoint": "RFS HER2-positive",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 85,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 77,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "time": 24,
+     "y": 62,
+     "low": 0,
+     "high": 23
+    },
+    {
+     "time": 36,
+     "y": 41,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 48,
+     "y": 23,
+     "low": 0,
+     "high": 62
+    },
+    {
+     "time": 60,
+     "y": 15,
+     "low": 0,
+     "high": 70
+    },
+    {
+     "time": 72,
+     "y": 6,
+     "low": 0,
+     "high": 79
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 96,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 83,
+     "low": 0,
+     "high": 13
+    },
+    {
+     "time": 24,
+     "y": 69,
+     "low": 0,
+     "high": 27
+    },
+    {
+     "time": 36,
+     "y": 49,
+     "low": 0,
+     "high": 47
+    },
+    {
+     "time": 48,
+     "y": 39,
+     "low": 0,
+     "high": 57
+    },
+    {
+     "time": 60,
+     "y": 23,
+     "low": 0,
+     "high": 73
+    },
+    {
+     "time": 72,
+     "y": 10,
+     "low": 0,
+     "high": 86
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_alternative_jco2018.json",
+  "endpoint": "PFS LAP+TRAS+AI vs TRAS+AI",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 120,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 2,
+     "y": 109,
+     "low": 0,
+     "high": 11
+    },
+    {
+     "time": 4,
+     "y": 77,
+     "low": 0,
+     "high": 43
+    },
+    {
+     "time": 6,
+     "y": 64,
+     "low": 0,
+     "high": 56
+    },
+    {
+     "time": 8,
+     "y": 59,
+     "low": 0,
+     "high": 58
+    },
+    {
+     "time": 10,
+     "y": 39,
+     "low": 19,
+     "high": 58
+    },
+    {
+     "time": 12,
+     "y": 24,
+     "low": 34,
+     "high": 58
+    },
+    {
+     "time": 14,
+     "y": 19,
+     "low": 39,
+     "high": 58
+    },
+    {
+     "time": 16,
+     "y": 16,
+     "low": 42,
+     "high": 58
+    },
+    {
+     "time": 18,
+     "y": 12,
+     "low": 46,
+     "high": 58
+    },
+    {
+     "time": 20,
+     "y": 10,
+     "low": 48,
+     "high": 58
+    },
+    {
+     "time": 22,
+     "y": 10,
+     "low": 48,
+     "high": 58
+    },
+    {
+     "time": 24,
+     "y": 7,
+     "low": 51,
+     "high": 58
+    },
+    {
+     "time": 26,
+     "y": 7,
+     "low": 51,
+     "high": 58
+    },
+    {
+     "time": 28,
+     "y": 5,
+     "low": 53,
+     "high": 58
+    },
+    {
+     "time": 30,
+     "y": 5,
+     "low": 53,
+     "high": 58
+    },
+    {
+     "time": 32,
+     "y": 2,
+     "low": 56,
+     "high": 58
+    },
+    {
+     "time": 34,
+     "y": 1,
+     "low": 57,
+     "high": 58
+    },
+    {
+     "time": 36,
+     "y": 1,
+     "low": 57,
+     "high": 58
+    },
+    {
+     "time": 38,
+     "y": 0,
+     "low": 58,
+     "high": 58
+    },
+    {
+     "time": 40,
+     "y": 0,
+     "low": 58,
+     "high": 58
+    },
+    {
+     "time": 42,
+     "y": 0,
+     "low": 58,
+     "high": 58
+    },
+    {
+     "time": 44,
+     "y": 0,
+     "low": 58,
+     "high": 58
+    },
+    {
+     "time": 46,
+     "y": 0,
+     "low": 58,
+     "high": 58
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 117,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 2,
+     "y": 98,
+     "low": 0,
+     "high": 19
+    },
+    {
+     "time": 4,
+     "y": 57,
+     "low": 0,
+     "high": 42
+    },
+    {
+     "time": 6,
+     "y": 39,
+     "low": 3,
+     "high": 42
+    },
+    {
+     "time": 8,
+     "y": 37,
+     "low": 5,
+     "high": 42
+    },
+    {
+     "time": 10,
+     "y": 28,
+     "low": 14,
+     "high": 42
+    },
+    {
+     "time": 12,
+     "y": 19,
+     "low": 23,
+     "high": 42
+    },
+    {
+     "time": 14,
+     "y": 15,
+     "low": 27,
+     "high": 42
+    },
+    {
+     "time": 16,
+     "y": 13,
+     "low": 29,
+     "high": 42
+    },
+    {
+     "time": 18,
+     "y": 12,
+     "low": 30,
+     "high": 42
+    },
+    {
+     "time": 20,
+     "y": 7,
+     "low": 35,
+     "high": 42
+    },
+    {
+     "time": 22,
+     "y": 6,
+     "low": 36,
+     "high": 42
+    },
+    {
+     "time": 24,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 26,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 28,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 30,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 32,
+     "y": 2,
+     "low": 40,
+     "high": 42
+    },
+    {
+     "time": 34,
+     "y": 2,
+     "low": 40,
+     "high": 42
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 38,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 40,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 42,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 44,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 46,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_alternative_jco2018.json",
+  "endpoint": "PFS LAP+AI vs TRAS+AI",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 118,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 2,
+     "y": 110,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "time": 4,
+     "y": 70,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 6,
+     "y": 47,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 8,
+     "y": 44,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 10,
+     "y": 34,
+     "low": 10,
+     "high": 44
+    },
+    {
+     "time": 12,
+     "y": 23,
+     "low": 21,
+     "high": 44
+    },
+    {
+     "time": 14,
+     "y": 16,
+     "low": 28,
+     "high": 44
+    },
+    {
+     "time": 16,
+     "y": 15,
+     "low": 29,
+     "high": 44
+    },
+    {
+     "time": 18,
+     "y": 13,
+     "low": 31,
+     "high": 44
+    },
+    {
+     "time": 20,
+     "y": 10,
+     "low": 34,
+     "high": 44
+    },
+    {
+     "time": 22,
+     "y": 8,
+     "low": 36,
+     "high": 44
+    },
+    {
+     "time": 24,
+     "y": 6,
+     "low": 38,
+     "high": 44
+    },
+    {
+     "time": 26,
+     "y": 5,
+     "low": 39,
+     "high": 44
+    },
+    {
+     "time": 28,
+     "y": 3,
+     "low": 41,
+     "high": 44
+    },
+    {
+     "time": 30,
+     "y": 3,
+     "low": 41,
+     "high": 44
+    },
+    {
+     "time": 32,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 34,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 36,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 38,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 40,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 42,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 44,
+     "y": 1,
+     "low": 43,
+     "high": 44
+    },
+    {
+     "time": 46,
+     "y": 0,
+     "low": 44,
+     "high": 44
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 117,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 2,
+     "y": 98,
+     "low": 0,
+     "high": 19
+    },
+    {
+     "time": 4,
+     "y": 57,
+     "low": 0,
+     "high": 42
+    },
+    {
+     "time": 6,
+     "y": 39,
+     "low": 3,
+     "high": 42
+    },
+    {
+     "time": 8,
+     "y": 37,
+     "low": 5,
+     "high": 42
+    },
+    {
+     "time": 10,
+     "y": 28,
+     "low": 14,
+     "high": 42
+    },
+    {
+     "time": 12,
+     "y": 19,
+     "low": 23,
+     "high": 42
+    },
+    {
+     "time": 14,
+     "y": 15,
+     "low": 27,
+     "high": 42
+    },
+    {
+     "time": 16,
+     "y": 13,
+     "low": 29,
+     "high": 42
+    },
+    {
+     "time": 18,
+     "y": 12,
+     "low": 30,
+     "high": 42
+    },
+    {
+     "time": 20,
+     "y": 7,
+     "low": 35,
+     "high": 42
+    },
+    {
+     "time": 22,
+     "y": 6,
+     "low": 36,
+     "high": 42
+    },
+    {
+     "time": 24,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 26,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 28,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 30,
+     "y": 3,
+     "low": 39,
+     "high": 42
+    },
+    {
+     "time": 32,
+     "y": 2,
+     "low": 40,
+     "high": 42
+    },
+    {
+     "time": 34,
+     "y": 2,
+     "low": 40,
+     "high": 42
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 38,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 40,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 42,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 44,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    },
+    {
+     "time": 46,
+     "y": 0,
+     "low": 42,
+     "high": 42
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_cooperate_lancet2003.json",
+  "endpoint": "Combination vs losartan",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 88,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 87,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "time": 12,
+     "y": 86,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "time": 18,
+     "y": 83,
+     "low": 0,
+     "high": 5
+    },
+    {
+     "time": 24,
+     "y": 76,
+     "low": 2,
+     "high": 12
+    },
+    {
+     "time": 30,
+     "y": 73,
+     "low": 5,
+     "high": 15
+    },
+    {
+     "time": 36,
+     "y": 67,
+     "low": 11,
+     "high": 21
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 89,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 88,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "time": 12,
+     "y": 84,
+     "low": 0,
+     "high": 5
+    },
+    {
+     "time": 18,
+     "y": 79,
+     "low": 0,
+     "high": 10
+    },
+    {
+     "time": 24,
+     "y": 65,
+     "low": 4,
+     "high": 24
+    },
+    {
+     "time": 30,
+     "y": 59,
+     "low": 10,
+     "high": 30
+    },
+    {
+     "time": 36,
+     "y": 47,
+     "low": 22,
+     "high": 42
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_cooperate_lancet2003.json",
+  "endpoint": "Combination vs trandolapril",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 88,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 87,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "time": 12,
+     "y": 86,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "time": 18,
+     "y": 83,
+     "low": 0,
+     "high": 5
+    },
+    {
+     "time": 24,
+     "y": 76,
+     "low": 2,
+     "high": 12
+    },
+    {
+     "time": 30,
+     "y": 73,
+     "low": 5,
+     "high": 15
+    },
+    {
+     "time": 36,
+     "y": 67,
+     "low": 11,
+     "high": 21
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 86,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 85,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "time": 12,
+     "y": 83,
+     "low": 0,
+     "high": 3
+    },
+    {
+     "time": 18,
+     "y": 75,
+     "low": 0,
+     "high": 11
+    },
+    {
+     "time": 24,
+     "y": 72,
+     "low": 0,
+     "high": 14
+    },
+    {
+     "time": 30,
+     "y": 63,
+     "low": 3,
+     "high": 23
+    },
+    {
+     "time": 36,
+     "y": 58,
+     "low": 8,
+     "high": 28
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_jikei_lancet2007.json",
+  "endpoint": "Primary endpoint",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 1541,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 1504,
+     "low": 0,
+     "high": 37
+    },
+    {
+     "time": 12,
+     "y": 1441,
+     "low": 8,
+     "high": 100
+    },
+    {
+     "time": 18,
+     "y": 1257,
+     "low": 192,
+     "high": 284
+    },
+    {
+     "time": 24,
+     "y": 1092,
+     "low": 357,
+     "high": 449
+    },
+    {
+     "time": 30,
+     "y": 855,
+     "low": 594,
+     "high": 686
+    },
+    {
+     "time": 36,
+     "y": 689,
+     "low": 760,
+     "high": 852
+    },
+    {
+     "time": 42,
+     "y": 368,
+     "low": 1081,
+     "high": 1173
+    },
+    {
+     "time": 48,
+     "y": 368,
+     "low": 1081,
+     "high": 1173
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 1540,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 1502,
+     "low": 0,
+     "high": 38
+    },
+    {
+     "time": 12,
+     "y": 1447,
+     "low": 0,
+     "high": 93
+    },
+    {
+     "time": 18,
+     "y": 1262,
+     "low": 129,
+     "high": 278
+    },
+    {
+     "time": 24,
+     "y": 1075,
+     "low": 316,
+     "high": 465
+    },
+    {
+     "time": 30,
+     "y": 835,
+     "low": 556,
+     "high": 705
+    },
+    {
+     "time": 36,
+     "y": 657,
+     "low": 734,
+     "high": 883
+    },
+    {
+     "time": 42,
+     "y": 344,
+     "low": 1047,
+     "high": 1196
+    },
+    {
+     "time": 48,
+     "y": 343,
+     "low": 1048,
+     "high": 1197
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_kyoto_main_ehj2009.json",
+  "endpoint": "Primary endpoint",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 1517,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 1355,
+     "low": 79,
+     "high": 162
+    },
+    {
+     "time": 12,
+     "y": 1289,
+     "low": 145,
+     "high": 228
+    },
+    {
+     "time": 18,
+     "y": 1217,
+     "low": 217,
+     "high": 300
+    },
+    {
+     "time": 24,
+     "y": 1084,
+     "low": 350,
+     "high": 433
+    },
+    {
+     "time": 30,
+     "y": 901,
+     "low": 533,
+     "high": 616
+    },
+    {
+     "time": 36,
+     "y": 768,
+     "low": 666,
+     "high": 749
+    },
+    {
+     "time": 42,
+     "y": 647,
+     "low": 787,
+     "high": 870
+    },
+    {
+     "time": 48,
+     "y": 380,
+     "low": 1054,
+     "high": 1137
+    },
+    {
+     "time": 54,
+     "y": 220,
+     "low": 1214,
+     "high": 1297
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 1514,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 1377,
+     "low": 0,
+     "high": 137
+    },
+    {
+     "time": 12,
+     "y": 1262,
+     "low": 97,
+     "high": 252
+    },
+    {
+     "time": 18,
+     "y": 1167,
+     "low": 192,
+     "high": 347
+    },
+    {
+     "time": 24,
+     "y": 1048,
+     "low": 311,
+     "high": 466
+    },
+    {
+     "time": 30,
+     "y": 868,
+     "low": 491,
+     "high": 646
+    },
+    {
+     "time": 36,
+     "y": 749,
+     "low": 610,
+     "high": 765
+    },
+    {
+     "time": 42,
+     "y": 631,
+     "low": 728,
+     "high": 883
+    },
+    {
+     "time": 48,
+     "y": 351,
+     "low": 1008,
+     "high": 1163
+    },
+    {
+     "time": 54,
+     "y": 179,
+     "low": 1180,
+     "high": 1335
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_lungtime_natmed2025.json",
+  "endpoint": "PFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 105,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 103,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "time": 6,
+     "y": 81,
+     "low": 0,
+     "high": 24
+    },
+    {
+     "time": 9,
+     "y": 69,
+     "low": 0,
+     "high": 36
+    },
+    {
+     "time": 12,
+     "y": 50,
+     "low": 0,
+     "high": 55
+    },
+    {
+     "time": 15,
+     "y": 41,
+     "low": 0,
+     "high": 64
+    },
+    {
+     "time": 18,
+     "y": 34,
+     "low": 0,
+     "high": 71
+    },
+    {
+     "time": 21,
+     "y": 28,
+     "low": 0,
+     "high": 77
+    },
+    {
+     "time": 24,
+     "y": 26,
+     "low": 0,
+     "high": 79
+    },
+    {
+     "time": 27,
+     "y": 18,
+     "low": 0,
+     "high": 87
+    },
+    {
+     "time": 30,
+     "y": 10,
+     "low": 0,
+     "high": 95
+    },
+    {
+     "time": 33,
+     "y": 5,
+     "low": 0,
+     "high": 100
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 0,
+     "high": 105
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 105,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 93,
+     "low": 0,
+     "high": 12
+    },
+    {
+     "time": 6,
+     "y": 49,
+     "low": 0,
+     "high": 56
+    },
+    {
+     "time": 9,
+     "y": 33,
+     "low": 0,
+     "high": 72
+    },
+    {
+     "time": 12,
+     "y": 20,
+     "low": 0,
+     "high": 85
+    },
+    {
+     "time": 15,
+     "y": 11,
+     "low": 0,
+     "high": 94
+    },
+    {
+     "time": 18,
+     "y": 9,
+     "low": 0,
+     "high": 96
+    },
+    {
+     "time": 21,
+     "y": 5,
+     "low": 0,
+     "high": 100
+    },
+    {
+     "time": 24,
+     "y": 2,
+     "low": 0,
+     "high": 103
+    },
+    {
+     "time": 27,
+     "y": 1,
+     "low": 0,
+     "high": 104
+    },
+    {
+     "time": 30,
+     "y": 1,
+     "low": 0,
+     "high": 104
+    },
+    {
+     "time": 33,
+     "y": 1,
+     "low": 0,
+     "high": 104
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 0,
+     "high": 105
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_lungtime_natmed2025.json",
+  "endpoint": "OS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 105,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 104,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "time": 6,
+     "y": 101,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "time": 9,
+     "y": 97,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "time": 12,
+     "y": 93,
+     "low": 0,
+     "high": 12
+    },
+    {
+     "time": 15,
+     "y": 80,
+     "low": 0,
+     "high": 25
+    },
+    {
+     "time": 18,
+     "y": 73,
+     "low": 0,
+     "high": 32
+    },
+    {
+     "time": 21,
+     "y": 66,
+     "low": 0,
+     "high": 39
+    },
+    {
+     "time": 24,
+     "y": 49,
+     "low": 0,
+     "high": 56
+    },
+    {
+     "time": 27,
+     "y": 39,
+     "low": 0,
+     "high": 66
+    },
+    {
+     "time": 30,
+     "y": 20,
+     "low": 0,
+     "high": 85
+    },
+    {
+     "time": 33,
+     "y": 10,
+     "low": 0,
+     "high": 95
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 0,
+     "high": 105
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 105,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 3,
+     "y": 101,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "time": 6,
+     "y": 99,
+     "low": 0,
+     "high": 6
+    },
+    {
+     "time": 9,
+     "y": 90,
+     "low": 0,
+     "high": 15
+    },
+    {
+     "time": 12,
+     "y": 74,
+     "low": 0,
+     "high": 31
+    },
+    {
+     "time": 15,
+     "y": 50,
+     "low": 0,
+     "high": 55
+    },
+    {
+     "time": 18,
+     "y": 41,
+     "low": 0,
+     "high": 64
+    },
+    {
+     "time": 21,
+     "y": 33,
+     "low": 0,
+     "high": 72
+    },
+    {
+     "time": 24,
+     "y": 20,
+     "low": 0,
+     "high": 85
+    },
+    {
+     "time": 27,
+     "y": 10,
+     "low": 0,
+     "high": 95
+    },
+    {
+     "time": 30,
+     "y": 6,
+     "low": 0,
+     "high": 99
+    },
+    {
+     "time": 33,
+     "y": 2,
+     "low": 0,
+     "high": 103
+    },
+    {
+     "time": 36,
+     "y": 0,
+     "low": 0,
+     "high": 105
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_nagoya_hypertension2012.json",
+  "endpoint": "Primary composite",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 575,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 562,
+     "low": 0,
+     "high": 13
+    },
+    {
+     "time": 12,
+     "y": 549,
+     "low": 0,
+     "high": 26
+    },
+    {
+     "time": 18,
+     "y": 536,
+     "low": 0,
+     "high": 39
+    },
+    {
+     "time": 24,
+     "y": 492,
+     "low": 29,
+     "high": 83
+    },
+    {
+     "time": 30,
+     "y": 443,
+     "low": 78,
+     "high": 132
+    },
+    {
+     "time": 36,
+     "y": 343,
+     "low": 178,
+     "high": 232
+    },
+    {
+     "time": 42,
+     "y": 253,
+     "low": 268,
+     "high": 322
+    },
+    {
+     "time": 48,
+     "y": 206,
+     "low": 315,
+     "high": 369
+    },
+    {
+     "time": 54,
+     "y": 165,
+     "low": 356,
+     "high": 410
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 575,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 6,
+     "y": 567,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "time": 12,
+     "y": 555,
+     "low": 0,
+     "high": 20
+    },
+    {
+     "time": 18,
+     "y": 540,
+     "low": 0,
+     "high": 35
+    },
+    {
+     "time": 24,
+     "y": 493,
+     "low": 26,
+     "high": 82
+    },
+    {
+     "time": 30,
+     "y": 445,
+     "low": 74,
+     "high": 130
+    },
+    {
+     "time": 36,
+     "y": 336,
+     "low": 183,
+     "high": 239
+    },
+    {
+     "time": 42,
+     "y": 250,
+     "low": 269,
+     "high": 325
+    },
+    {
+     "time": 48,
+     "y": 197,
+     "low": 322,
+     "high": 378
+    },
+    {
+     "time": 54,
+     "y": 159,
+     "low": 360,
+     "high": 416
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_sbrt_lancetoncol2021.json",
+  "endpoint": "OS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 85,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 5,
+     "y": 82,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 10,
+     "y": 60,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 15,
+     "y": 41,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 20,
+     "y": 7,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 25,
+     "y": 2,
+     "low": 0,
+     "high": 2
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 85,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 5,
+     "y": 83,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 10,
+     "y": 57,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 15,
+     "y": 29,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 20,
+     "y": 1,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 25,
+     "y": 0,
+     "low": 0,
+     "high": 0
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_sbrt_lancetoncol2021.json",
+  "endpoint": "PFS",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 85,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 5,
+     "y": 56,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 10,
+     "y": 34,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 15,
+     "y": 4,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 20,
+     "y": 0,
+     "low": 0,
+     "high": 0
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 85,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 5,
+     "y": 44,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 10,
+     "y": 15,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 15,
+     "y": 0,
+     "low": 0,
+     "high": 0
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_tace_rfa_jama2008.json",
+  "endpoint": "OS TACE vs TACE-RFA",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 95,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 70,
+     "low": 0,
+     "high": 15,
+     "reverse_km": 0.9957325746799436,
+     "adjacent_lo": 1,
+     "adjacent_hi": 0
+    },
+    {
+     "time": 24,
+     "y": 48,
+     "low": 0,
+     "high": 15
+    },
+    {
+     "time": 36,
+     "y": 30,
+     "low": 0,
+     "high": 15,
+     "reverse_km": 0.9868421052631581,
+     "adjacent_lo": 2,
+     "adjacent_hi": 0
+    },
+    {
+     "time": 48,
+     "y": 15,
+     "low": 0,
+     "high": 15
+    },
+    {
+     "time": 60,
+     "y": 8,
+     "low": 7,
+     "high": 15
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 96,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 78,
+     "low": 0,
+     "high": 18,
+     "reverse_km": 0.9789156626506026,
+     "adjacent_lo": 2,
+     "adjacent_hi": 2
+    },
+    {
+     "time": 24,
+     "y": 65,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 36,
+     "y": 50,
+     "low": 0,
+     "high": 30,
+     "reverse_km": 0.946969696969697,
+     "adjacent_lo": 4,
+     "adjacent_hi": 4
+    },
+    {
+     "time": 48,
+     "y": 33,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 60,
+     "y": 22,
+     "low": 8,
+     "high": 30
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_tace_rfa_jama2008.json",
+  "endpoint": "OS RFA vs TACE-RFA",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 100,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 66,
+     "low": 0,
+     "high": 16,
+     "reverse_km": 0.9850746268656708,
+     "adjacent_lo": 1,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 24,
+     "y": 48,
+     "low": 0,
+     "high": 16
+    },
+    {
+     "time": 36,
+     "y": 30,
+     "low": 0,
+     "high": 16,
+     "reverse_km": 0.9374999999999998,
+     "adjacent_lo": 3,
+     "adjacent_hi": 4
+    },
+    {
+     "time": 48,
+     "y": 16,
+     "low": 0,
+     "high": 16
+    },
+    {
+     "time": 60,
+     "y": 4,
+     "low": 12,
+     "high": 16
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 96,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 78,
+     "low": 0,
+     "high": 18,
+     "reverse_km": 0.9789156626506026,
+     "adjacent_lo": 2,
+     "adjacent_hi": 2
+    },
+    {
+     "time": 24,
+     "y": 65,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 36,
+     "y": 50,
+     "low": 0,
+     "high": 30,
+     "reverse_km": 0.946969696969697,
+     "adjacent_lo": 4,
+     "adjacent_hi": 4
+    },
+    {
+     "time": 48,
+     "y": 33,
+     "low": 0,
+     "high": 30
+    },
+    {
+     "time": 60,
+     "y": 22,
+     "low": 8,
+     "high": 30
+    }
+   ]
+  ],
+  "increments": [
+   [
+    0.015037877364541374,
+    0.049500643773030095
+   ],
+   [
+    0.021309786586750923,
+    0.03317839869731881
+   ]
+  ],
+  "pooled": [
+   0.01826432345543827,
+   0.04003921933072804
+  ]
+ },
+ {
+  "record": "round2/retracted_tace_rfa_jama2008.json",
+  "endpoint": "OS uninodular",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 45,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 38,
+     "low": 0,
+     "high": 7,
+     "reverse_km": 0.9706257982120051,
+     "adjacent_lo": 2,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 24,
+     "y": 32,
+     "low": 0,
+     "high": 13
+    },
+    {
+     "time": 36,
+     "y": 21,
+     "low": 0,
+     "high": 24,
+     "reverse_km": 0.9333333333333335,
+     "adjacent_lo": 3,
+     "adjacent_hi": 2
+    },
+    {
+     "time": 48,
+     "y": 12,
+     "low": 0,
+     "high": 33
+    },
+    {
+     "time": 60,
+     "y": 4,
+     "low": 0,
+     "high": 41
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 43,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 39,
+     "low": 0,
+     "high": 4,
+     "reverse_km": 0.975243810952738,
+     "adjacent_lo": 1,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 24,
+     "y": 35,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "time": 36,
+     "y": 32,
+     "low": 0,
+     "high": 11,
+     "reverse_km": 0.9420076538121872,
+     "adjacent_lo": 3,
+     "adjacent_hi": 2
+    },
+    {
+     "time": 48,
+     "y": 24,
+     "low": 0,
+     "high": 19
+    },
+    {
+     "time": 60,
+     "y": 17,
+     "low": 0,
+     "high": 26
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_tace_rfa_jama2008.json",
+  "endpoint": "OS multinodular",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 52,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 29,
+     "low": 0,
+     "high": 23,
+     "reverse_km": 0.9958791208791208,
+     "adjacent_lo": 1,
+     "adjacent_hi": 0
+    },
+    {
+     "time": 24,
+     "y": 15,
+     "low": 0,
+     "high": 37
+    },
+    {
+     "time": 36,
+     "y": 6,
+     "low": 0,
+     "high": 46
+    },
+    {
+     "time": 48,
+     "y": 3,
+     "low": 0,
+     "high": 49
+    },
+    {
+     "time": 60,
+     "y": 0,
+     "low": 0,
+     "high": 52
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 53,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 39,
+     "low": 0,
+     "high": 14,
+     "reverse_km": 0.9811320754716978,
+     "adjacent_lo": 1,
+     "adjacent_hi": 1
+    },
+    {
+     "time": 24,
+     "y": 30,
+     "low": 0,
+     "high": 23
+    },
+    {
+     "time": 36,
+     "y": 18,
+     "low": 0,
+     "high": 35
+    },
+    {
+     "time": 48,
+     "y": 9,
+     "low": 0,
+     "high": 44
+    },
+    {
+     "time": 60,
+     "y": 5,
+     "low": 0,
+     "high": 48
+    }
+   ]
+  ]
+ },
+ {
+  "record": "round2/retracted_vart_hypertensres2011.json",
+  "endpoint": "Primary composite",
+  "bounds": [
+   [
+    {
+     "time": 0,
+     "y": 510,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 452,
+     "low": 37,
+     "high": 58
+    },
+    {
+     "time": 24,
+     "y": 432,
+     "low": 57,
+     "high": 78
+    },
+    {
+     "time": 36,
+     "y": 386,
+     "low": 103,
+     "high": 124
+    },
+    {
+     "time": 48,
+     "y": 328,
+     "low": 161,
+     "high": 182
+    }
+   ],
+   [
+    {
+     "time": 0,
+     "y": 511,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "time": 12,
+     "y": 460,
+     "low": 30,
+     "high": 51
+    },
+    {
+     "time": 24,
+     "y": 444,
+     "low": 46,
+     "high": 67
+    },
+    {
+     "time": 36,
+     "y": 397,
+     "low": 93,
+     "high": 114
+    },
+    {
+     "time": 48,
+     "y": 338,
+     "low": 152,
+     "high": 173
+    }
+   ]
+  ]
+ }
+]

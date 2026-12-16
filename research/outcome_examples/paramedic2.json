@@ -1,0 +1,24 @@
+{
+  "paper": {
+    "id": "paramedic2"
+  },
+  "consistency": {
+    "ratios": [
+      {
+        "label": "PARAMEDIC2, 30-day survival",
+        "type": "or",
+        "a": 130,
+        "n1": 4012,
+        "b": 94,
+        "n0": 3995,
+        "model": "logistic",
+        "adjusted": true,
+        "est": "1.47",
+        "lo": "1.09",
+        "hi": "1.97",
+        "level": 95,
+        "source": "Perkins et al. HTA 2021, scientific summary"
+      }
+    ]
+  }
+}

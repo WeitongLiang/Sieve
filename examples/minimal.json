@@ -1,0 +1,49 @@
+{
+  "paper": {"id": "example-trial", "citation": "Illustrative format example (invented numbers)"},
+  "endpoints": [
+    {
+      "name": "OS",
+      "hr_rows": [
+        {"label": "OS / Overall", "partition": "Overall", "hr": "0.75", "lo": "0.60", "hi": "0.94",
+         "level": 95, "events_arm1": 150, "events_arm0": 175, "hr_model": "cox", "ci_method": "unknown",
+         "p_value": "0.01", "p_test": "log-rank", "stratified": true, "source": "p5, Fig 2A"},
+        {"label": "OS / Age <65", "partition": "Age", "subgroup": "<65", "hr": "0.71", "lo": "0.51", "hi": "0.99",
+         "events_arm1": 72, "events_arm0": 86, "source": "Fig 3"},
+        {"label": "OS / Age >=65", "partition": "Age", "subgroup": ">=65", "hr": "0.79", "lo": "0.58", "hi": "1.08",
+         "events_arm1": 78, "events_arm0": 89, "source": "Fig 3"}
+      ],
+      "arms": [
+        {"arm": "Drug", "n_randomized": 300, "events": 150,
+         "risk_table": {"times": [0, 6, 12, 18, 24], "at_risk": [300, 268, 228, 180, 110]},
+         "landmarks": [{"t": 12, "S": "81.0"}, {"t": 24, "S": "60.0"}],
+         "median": {"value": "NR"}, "source": "Fig 2A"},
+        {"arm": "Placebo", "n_randomized": 300, "events": 175,
+         "risk_table": {"times": [0, 6, 12, 18, 24], "at_risk": [300, 259, 212, 160, 92]},
+         "landmarks": [{"t": 12, "S": "75.3"}, {"t": 24, "S": "53.2"}],
+         "median": {"value": "27.1", "lo": "24.0", "hi": "NR"}, "source": "Fig 2A"}
+      ]
+    }
+  ],
+  "baseline": {
+    "arms": ["Drug", "Placebo"], "n": [300, 300], "source": "Table 1",
+    "variables": [
+      {"name": "Age, years", "type": "continuous", "bounds": [18, 85],
+       "values": [{"mean": "62.4", "sd": "9.8"}, {"mean": "61.7", "sd": "10.3"}]},
+      {"name": "Smoking", "type": "categorical", "complete": true,
+       "levels": [{"level": "Never", "counts": [101, 96], "pcts": ["33.7", "32.0"]},
+                  {"level": "Former", "counts": [142, 150], "pcts": ["47.3", "50.0"]},
+                  {"level": "Current", "counts": [57, 54], "pcts": ["19.0", "18.0"]}]}
+    ]
+  },
+  "consistency": {
+    "counts": [{"label": "OS deaths, drug", "num": 150, "den": 300, "pct": "50.0", "source": "p5"}],
+    "ratios": [{"label": "Objective response", "type": "or", "a": 96, "n1": 300, "b": 72, "n0": 300,
+                "model": "logistic", "adjusted": true, "est": "1.49", "lo": "1.04", "hi": "2.13", "source": "Table 2"}]
+  },
+  "count_outcomes": [
+    {"name": "Hospital admissions", "count_type": "event_count",
+     "arms": [{"arm": "Drug", "n": 300, "total_events": 210, "n_any": 131, "mean": "0.70", "sd": "1.05"},
+              {"arm": "Placebo", "n": 300, "total_events": 255, "n_any": 150, "mean": "0.85", "sd": "1.12"}],
+     "rate_ratio": {"model": "negbin", "estimate": "0.82", "lo": "0.64", "hi": "1.05"}, "source": "Table 3"}
+  ]
+}

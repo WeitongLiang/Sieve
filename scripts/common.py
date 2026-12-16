@@ -1,23 +1,21 @@
-"""Shared helpers for the outcome-audit scripts.
+"""Shared helpers for the Sieve checks: rounding cells, distributions, Finding.
 
-Pure standard library (no numpy/scipy) so the scripts run wherever the AI
-screener runs. Every check returns Finding objects, serialised as JSON.
+Every check returns Finding objects, serialised as JSON. `check` names the
+check (prefix A = arithmetic or bound, B = test with a p value, C = simulation
+or bootstrap test with a p value, info = descriptive). grading.classify puts each
+finding into one of the grading categories (constraint, test, consistency,
+info); grading.grade turns them into the paper level (SKILL.md).
 
-Evidence tiers (see SKILL.md):
-  A  deterministic infeasibility under stated analysis conventions
-  B  rarity under an explicit stochastic null (valid / conservative p value)
-  C  soft signal without a calibrated null (prioritises human review only)
-
-Verdict vocabulary (borrowed from the fibre / no-false-conviction framework):
-  A: "infeasible" | "not_excluded" | "cannot_determine"   (never "pass")
-  B: "implausible" (p below the module threshold) | "not_excluded"
-  C: "flag" | "not_excluded"
-  any tier: "info" | "not_applicable" | "error"
-Premise of an A finding (what the infeasibility is conditional on):
-  "none"     holds under every convention in the standard set
-  "stated"   needs a convention the paper states (e.g. "Wald CI", "Poisson model")
-  "inferred" needs a convention WE inferred from the paper (e.g. Wald from a
-             symmetric CI whose printed p matches); graded below Tier 1
+Status vocabulary
+  "fail" / "infeasible"  a constraint or consistency check is violated
+  "flag"                 a test p value crossed its threshold
+  "pass"                 the check ran and found nothing
+  "not_applicable"       the check could not run (premise not stated, inputs
+                         missing); it does not affect the level
+  "info"                 descriptive output, not graded
+Constraint violations carry `severity` "strong" or "weak" (the module states
+the rule) and a `premise`: "none" (holds under every convention) or "stated"
+(needs a method the paper states, e.g. a Cox or logistic model).
 """
 from __future__ import annotations
 
@@ -168,6 +166,9 @@ class Finding:
     details: dict[str, Any] = field(default_factory=dict)
     premise: str = "none"            # "none" | "stated" | "inferred" (A only)
     exact: bool = False              # verdict re-verified in exact rational arithmetic
+    severity: Optional[str] = None   # constraints only: "strong" | "weak" (see grading.py)
+    category: Optional[str] = None   # filled by grading.classify(): constraint | test |
+                                     # consistency | info
 
     def __post_init__(self):
         self.status = normalise_status(self.tier, self.status)

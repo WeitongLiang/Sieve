@@ -2,7 +2,8 @@
  "paper": {
   "id": "retracted_jikei_lancet2007",
   "citation": "Mochizuki S et al. Jikei Heart Study. Lancet 2007;369:1431 (retracted 2013)",
-  "set": "retracted"
+  "set": "retracted",
+  "hr_model_stated": "Hazard ratios ... with Cox's proportional hazard model"
  },
  "endpoints": [
   {
@@ -20,7 +21,8 @@
      "p_value": "0.0002",
      "events_arm1": 92,
      "events_arm0": 149,
-     "events_total": 241
+     "events_total": 241,
+     "hr_model": "cox"
     },
     {
      "label": "Stroke/TIA",
@@ -34,7 +36,8 @@
      "p_value": "0.0280",
      "events_arm1": 29,
      "events_arm0": 48,
-     "events_total": 77
+     "events_total": 77,
+     "hr_model": "cox"
     },
     {
      "label": "Acute MI",
@@ -48,7 +51,8 @@
      "p_value": "0.7545",
      "events_arm1": 17,
      "events_arm0": 19,
-     "events_total": 36
+     "events_total": 36,
+     "hr_model": "cox"
     },
     {
      "label": "Angina hospitalisation",
@@ -62,7 +66,8 @@
      "p_value": "0.0001",
      "events_arm1": 19,
      "events_arm0": 53,
-     "events_total": 72
+     "events_total": 72,
+     "hr_model": "cox"
     },
     {
      "label": "Heart failure hospitalisation",
@@ -76,7 +81,8 @@
      "p_value": "0.0293",
      "events_arm1": 19,
      "events_arm0": 36,
-     "events_total": 55
+     "events_total": 55,
+     "hr_model": "cox"
     },
     {
      "label": "Dissecting aneurysm",
@@ -90,7 +96,8 @@
      "p_value": "0.0340",
      "events_arm1": 2,
      "events_arm0": 10,
-     "events_total": 12
+     "events_total": 12,
+     "hr_model": "cox"
     },
     {
      "label": "Dialysis/creatinine",
@@ -104,7 +111,8 @@
      "p_value": "0.8966",
      "events_arm1": 7,
      "events_arm0": 8,
-     "events_total": 15
+     "events_total": 15,
+     "hr_model": "cox"
     },
     {
      "label": "All-cause mortality",
@@ -118,7 +126,8 @@
      "p_value": "0.7537",
      "events_arm1": 28,
      "events_arm0": 27,
-     "events_total": 55
+     "events_total": 55,
+     "hr_model": "cox"
     },
     {
      "label": "Cardiovascular mortality",
@@ -132,7 +141,8 @@
      "p_value": "0.9545",
      "events_arm1": 9,
      "events_arm0": 9,
-     "events_total": 18
+     "events_total": 18,
+     "hr_model": "cox"
     }
    ],
    "arms": [

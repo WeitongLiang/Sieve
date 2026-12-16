@@ -3,7 +3,8 @@
   "id": "PMC6506578",
   "citation": "Probiotics + esomeprazole in reflux esophagitis, World J Gastroenterol 2019;25:2110",
   "status": "retracted",
-  "extraction": "careful (AI, JATS text/tables; forest plot Fig 4 and KM Fig 3 not available)"
+  "extraction": "careful (AI, JATS text/tables; forest plot Fig 4 and KM Fig 3 not available)",
+  "hr_model_stated": "Cox proportional hazards model (forest plot, Figure 4)"
  },
  "endpoints": [
   {
@@ -18,7 +19,8 @@
      "events_arm0": 28,
      "n_total": 96,
      "covariates": true,
-     "source": "Results; Fig 4"
+     "source": "Results; Fig 4",
+     "hr_model": "cox"
     }
    ],
    "arms": [

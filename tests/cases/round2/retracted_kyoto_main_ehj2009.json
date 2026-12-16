@@ -2,7 +2,8 @@
  "paper": {
   "id": "retracted_kyoto_main_ehj2009",
   "citation": "Sawada T et al. KYOTO HEART Study. Eur Heart J 2009;30:2461 (retracted 2013)",
-  "set": "retracted"
+  "set": "retracted",
+  "hr_model_stated": "Cox's proportional hazard regression analysis (adjusted)"
  },
  "endpoints": [
   {
@@ -20,7 +21,8 @@
      "p_value": "0.00001",
      "events_arm1": 83,
      "events_arm0": 155,
-     "events_total": 238
+     "events_total": 238,
+     "hr_model": "cox"
     },
     {
      "label": "Acute MI",
@@ -34,7 +36,8 @@
      "p_value": "0.39466",
      "events_arm1": 7,
      "events_arm0": 11,
-     "events_total": 18
+     "events_total": 18,
+     "hr_model": "cox"
     },
     {
      "label": "Angina pectoris",
@@ -48,7 +51,8 @@
      "p_value": "0.01058",
      "events_arm1": 22,
      "events_arm0": 44,
-     "events_total": 66
+     "events_total": 66,
+     "hr_model": "cox"
     },
     {
      "label": "Heart failure",
@@ -62,7 +66,8 @@
      "p_value": "0.20857",
      "events_arm1": 12,
      "events_arm0": 26,
-     "events_total": 38
+     "events_total": 38,
+     "hr_model": "cox"
     },
     {
      "label": "Stroke/TIA",
@@ -76,7 +81,8 @@
      "p_value": "0.01488",
      "events_arm1": 25,
      "events_arm0": 46,
-     "events_total": 71
+     "events_total": 71,
+     "hr_model": "cox"
     },
     {
      "label": "Dissecting aneurysm",
@@ -90,7 +96,8 @@
      "p_value": "0.69987",
      "events_arm1": 3,
      "events_arm0": 5,
-     "events_total": 8
+     "events_total": 8,
+     "hr_model": "cox"
     },
     {
      "label": "Lower limb obstruction",
@@ -104,7 +111,8 @@
      "p_value": "0.98106",
      "events_arm1": 11,
      "events_arm0": 12,
-     "events_total": 23
+     "events_total": 23,
+     "hr_model": "cox"
     },
     {
      "label": "Dialysis/doubling creatinine",
@@ -118,7 +126,8 @@
      "p_value": "0.34666",
      "events_arm1": 6,
      "events_arm0": 14,
-     "events_total": 20
+     "events_total": 20,
+     "hr_model": "cox"
     },
     {
      "label": "All-cause mortality",
@@ -132,7 +141,8 @@
      "p_value": "0.32851",
      "events_arm1": 22,
      "events_arm0": 32,
-     "events_total": 54
+     "events_total": 54,
+     "hr_model": "cox"
     },
     {
      "label": "Cardiovascular death",
@@ -146,7 +156,8 @@
      "p_value": "0.37121",
      "events_arm1": 8,
      "events_arm0": 13,
-     "events_total": 21
+     "events_total": 21,
+     "hr_model": "cox"
     },
     {
      "label": "New-onset diabetes",
@@ -160,7 +171,8 @@
      "p_value": "0.02817",
      "events_arm1": 58,
      "events_arm0": 86,
-     "events_total": 144
+     "events_total": 144,
+     "hr_model": "cox"
     },
     {
      "label": "Primary endpoint, men",
@@ -171,7 +183,8 @@
      "ci_method": "unknown",
      "covariates": true,
      "source": "Results",
-     "p_value": "0.0001"
+     "p_value": "0.0001",
+     "hr_model": "cox"
     },
     {
      "label": "Primary endpoint, women",
@@ -182,7 +195,8 @@
      "ci_method": "unknown",
      "covariates": true,
      "source": "Results",
-     "p_value": "0.002"
+     "p_value": "0.002",
+     "hr_model": "cox"
     }
    ],
    "arms": [

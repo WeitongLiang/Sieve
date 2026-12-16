@@ -1,666 +1,1234 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "outcome-audit extraction (v0.2)",
-  "description": "One paper. Numbers that carry rounding information are strings exactly as printed. Every object may carry 'source' (page/figure/table) and 'uncertain' (bool) + 'note'.",
-  "type": "object",
-  "properties": {
-    "paper": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string"
-        },
-        "citation": {
-          "type": "string"
-        },
-        "doi": {
-          "type": "string"
-        },
-        "registry_id": {
-          "type": "string"
-        },
-        "status": {
-          "enum": [
-            "published",
-            "retracted",
-            "corrected",
-            "preprint"
-          ]
-        }
-      }
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Sieve extraction",
+ "version": "1.0",
+ "description": "One paper's printed numbers for the Sieve checks. See INPUT.md. Every section is optional; a check whose inputs are absent is skipped.",
+ "type": "object",
+ "properties": {
+  "paper": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string"
     },
-    "endpoints": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "name": {
-            "type": "string",
-            "description": "OS, PFS, EFS, ..."
-          },
-          "hr_rows": {
-            "type": "array",
-            "items": {
-              "$ref": "#/$defs/hr_row"
-            }
-          },
-          "arms": {
-            "type": "array",
-            "items": {
-              "$ref": "#/$defs/km_arm"
-            }
-          }
-        },
-        "required": [
-          "name"
-        ]
-      }
+    "citation": {
+     "type": "string"
     },
-    "consistency": {
-      "type": "object",
-      "description": "see scripts/consistency_check.py docstring",
-      "properties": {
-        "counts": {
-          "type": "array"
-        },
-        "pct_only": {
-          "type": "array"
-        },
-        "partitions": {
-          "type": "array"
-        },
-        "cross_refs": {
-          "type": "array"
-        }
-      }
+    "doi": {
+     "type": "string"
     },
-    "rarity": {
-      "type": "object",
-      "properties": {
-        "rare_counts": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "label": {
-                "type": "string"
-              },
-              "x": {
-                "type": "integer"
-              },
-              "n": {
-                "type": "integer"
-              },
-              "p_min": {
-                "type": "number"
-              }
-            },
-            "required": [
-              "label",
-              "x",
-              "n",
-              "p_min"
-            ]
-          }
-        },
-        "baseline": {
-          "type": "array",
-          "description": "LEGACY v0 format; use top-level 'baseline'",
-          "items": {
-            "type": "object",
-            "properties": {
-              "name": {
-                "type": "string"
-              },
-              "summary": {
-                "enum": [
-                  "sd",
-                  "sem"
-                ]
-              },
-              "stratified": {
-                "type": "boolean"
-              },
-              "arms": {
-                "type": "array",
-                "items": {
-                  "type": "object",
-                  "properties": {
-                    "mean": {
-                      "type": "string"
-                    },
-                    "sd": {
-                      "type": "string"
-                    },
-                    "n": {
-                      "type": "integer"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "design": {
-      "type": "array",
-      "description": "see scripts/design_check.py docstring: sample_size, interim, spending, smp {planned, reported}, registry"
-    },
-    "manual_review": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "module": {
-            "enum": [
-              "derivation",
-              "supplement",
-              "protocol",
-              "km_shape",
-              "other"
-            ]
-          },
-          "item": {
-            "type": "string"
-          },
-          "finding": {
-            "type": "string"
-          },
-          "status": {
-            "enum": [
-              "flag",
-              "pass"
-            ]
-          },
-          "source": {
-            "type": "string"
-          }
-        }
-      }
-    },
-    "baseline": {
-      "type": "object",
-      "description": "Table 1; see scripts/baseline_table_check.py docstring",
-      "properties": {
-        "arms": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "n": {
-          "type": "array",
-          "items": {
-            "type": "integer"
-          }
-        },
-        "variables": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "name": {
-                "type": "string"
-              },
-              "type": {
-                "enum": [
-                  "continuous",
-                  "categorical",
-                  "median"
-                ]
-              },
-              "summary": {
-                "enum": [
-                  "sd",
-                  "sem"
-                ]
-              },
-              "stratified": {
-                "type": "boolean",
-                "description": "randomisation stratification factor: excluded from rarity tests"
-              },
-              "complete": {
-                "type": "boolean",
-                "description": "categories exhaust the arm n"
-              },
-              "values": {
-                "type": "array",
-                "description": "continuous: [{mean, sd, n?}] per arm; median: [{median, lo, hi}]"
-              },
-              "levels": {
-                "type": "array",
-                "items": {
-                  "type": "object",
-                  "properties": {
-                    "level": {
-                      "type": "string"
-                    },
-                    "counts": {
-                      "type": "array",
-                      "items": {
-                        "type": "integer"
-                      }
-                    },
-                    "pcts": {
-                      "type": "array",
-                      "items": {
-                        "type": "string"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "count_outcomes": {
-      "type": "array",
-      "description": "count outcomes (exacerbations, seizures, admissions, falls). Numbers as printed strings.",
-      "items": {
-        "type": "object",
-        "required": [
-          "name",
-          "arms"
-        ],
-        "properties": {
-          "name": {
-            "type": "string"
-          },
-          "source": {
-            "type": "string"
-          },
-          "count_type": {
-            "type": "string",
-            "enum": [
-              "event_count",
-              "other"
-            ],
-            "description": "'event_count' enables the Tier-B under-dispersion test; use 'other' for scores, days, capped counts"
-          },
-          "arms": {
-            "type": "array",
-            "items": {
-              "type": "object",
-              "required": [
-                "arm",
-                "n"
-              ],
-              "properties": {
-                "arm": {
-                  "type": "string"
-                },
-                "n": {
-                  "type": "integer"
-                },
-                "total_events": {
-                  "type": "integer"
-                },
-                "mean": {
-                  "type": "string"
-                },
-                "sd": {
-                  "type": "string"
-                },
-                "sd_type": {
-                  "type": "string",
-                  "enum": [
-                    "sd",
-                    "se"
-                  ]
-                },
-                "median": {
-                  "type": "string"
-                },
-                "max": {
-                  "type": "string"
-                },
-                "pct_zero": {
-                  "type": "string"
-                },
-                "n_zero": {
-                  "type": "integer"
-                },
-                "pct_any": {
-                  "type": "string"
-                },
-                "n_any": {
-                  "type": "integer"
-                },
-                "at_least": {
-                  "type": "array",
-                  "items": {
-                    "type": "object",
-                    "properties": {
-                      "k": {
-                        "type": "integer"
-                      },
-                      "n": {
-                        "type": "integer"
-                      },
-                      "pct": {
-                        "type": "string"
-                      }
-                    }
-                  }
-                },
-                "person_time": {
-                  "type": "string"
-                },
-                "rate": {
-                  "type": "string"
-                },
-                "rate_per": {
-                  "type": [
-                    "integer",
-                    "null"
-                  ],
-                  "description": "rate per this many person-time units; null = unknown (union over 1,10,...,1e5)"
-                },
-                "source": {
-                  "type": "string"
-                }
-              }
-            }
-          },
-          "rate_ratio": {
-            "type": "object",
-            "properties": {
-              "estimate": {
-                "type": "string"
-              },
-              "lo": {
-                "type": "string"
-              },
-              "hi": {
-                "type": "string"
-              },
-              "level": {
-                "type": "number"
-              },
-              "model": {
-                "type": "string",
-                "enum": [
-                  "poisson",
-                  "negbin",
-                  "quasipoisson",
-                  "unknown"
-                ]
-              },
-              "covariates": {
-                "type": "boolean"
-              },
-              "variance": {
-                "type": "string",
-                "enum": [
-                  "model",
-                  "robust"
-                ]
-              },
-              "arm1": {
-                "type": "integer",
-                "description": "index of the numerator arm"
-              },
-              "arm0": {
-                "type": "integer"
-              },
-              "source": {
-                "type": "string"
-              }
-            }
-          }
-        }
-      }
-    },
-    "ambiguous_readings": {
-      "type": "array",
-      "description": "items with more than one defensible reading (events in the whole study vs the table window; time unit; analysis population). Record each alternative extraction; a finding counts only if it holds under every reading (save each alternative as a full extraction file and run run_audit.py main.json --variants alt1.json alt2.json: a finding is kept only if it holds under every reading, Tier-B p is the max over readings).",
-      "items": {
-        "type": "object",
-        "properties": {
-          "item": {
-            "type": "string"
-          },
-          "readings": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          },
-          "note": {
-            "type": "string"
-          }
-        }
-      }
+    "status": {
+     "type": "string"
     }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id"
+   ]
   },
-  "$defs": {
-    "hr_row": {
-      "type": "object",
-      "properties": {
+  "extraction": {
+   "type": "string",
+   "description": "\"auto_regex\" marks an unchecked draft: graded as unrated"
+  },
+  "endpoints": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "contains": {
+      "type": "string",
+      "description": "name of a narrower endpoint whose events are a subset of this one (e.g. PFS contains OS deaths)"
+     },
+     "hr_rows": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
         "label": {
-          "type": "string"
+         "type": "string"
         },
         "partition": {
-          "type": "string",
-          "description": "'Overall' or subgroup partition name, e.g. 'Age'"
+         "type": "string",
+         "description": "subgroup variable of a forest plot, or \"Overall\""
         },
         "subgroup": {
-          "type": "string"
+         "type": "string"
         },
         "hr": {
-          "type": "string"
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
         },
         "lo": {
-          "type": "string"
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
         },
         "hi": {
-          "type": "string"
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
         },
         "level": {
-          "type": "number",
-          "description": "CI level in percent, e.g. 95, 97.38"
-        },
-        "ci_method": {
-          "enum": [
-            "wald",
-            "lr",
-            "unknown",
-            "other"
-          ]
-        },
-        "variance": {
-          "enum": [
-            "model",
-            "robust",
-            "unknown"
-          ]
-        },
-        "stratified": {
-          "type": "boolean"
-        },
-        "ties": {
-          "enum": [
-            "efron",
-            "breslow",
-            "exact",
-            "unknown"
-          ]
-        },
-        "weighted": {
-          "type": "boolean"
-        },
-        "penalized": {
-          "type": "boolean"
-        },
-        "events_total": {
-          "type": "integer"
+         "type": "number",
+         "description": "CI level in percent; default 95"
         },
         "events_arm1": {
-          "type": "integer",
-          "description": "experimental arm"
+         "type": "integer",
+         "minimum": 0
         },
         "events_arm0": {
-          "type": "integer",
-          "description": "control arm"
+         "type": "integer",
+         "minimum": 0
+        },
+        "events_total": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "n_arm1": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "n_arm0": {
+         "type": "integer",
+         "minimum": 0
         },
         "n_total": {
-          "type": "integer"
+         "type": "integer",
+         "minimum": 0
+        },
+        "hr_model": {
+         "enum": [
+          "cox",
+          "unknown"
+         ],
+         "description": "\"cox\" only when the paper states a Cox model; enables the D1*D0/D bound"
+        },
+        "ci_method": {
+         "enum": [
+          "wald",
+          "profile",
+          "lr",
+          "score",
+          "unknown"
+         ],
+         "description": "\"wald\" only when stated; enables the log-symmetry check"
         },
         "p_value": {
-          "type": "string",
-          "description": "as printed, e.g. '<0.001'"
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
         },
         "p_test": {
-          "type": "string",
-          "description": "test behind the p: 'wald' | 'lr' | 'score' | 'log-rank' | 'unknown'. A p below the LR floor is T1 only if this is stated as wald/lr.",
-          "enum": [
-            "wald",
-            "lr",
-            "score",
-            "log-rank",
-            "unknown"
-          ]
+         "type": "string",
+         "description": "test behind p_value as stated: \"wald\" enables the p-value check; any other text (\"log-rank\", \"lr\", \"score\") disables it"
         },
-        "alt_cis": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "level": {
-                "type": "number"
-              },
-              "lo": {
-                "type": "string"
-              },
-              "hi": {
-                "type": "string"
-              }
-            }
-          }
+        "p_sided": {
+         "enum": [
+          1,
+          2
+         ]
+        },
+        "stratified": {
+         "type": "boolean"
         },
         "covariates": {
-          "type": "boolean",
-          "description": "HR adjusted for covariates"
+         "type": "boolean"
+        },
+        "ties": {
+         "type": "string"
+        },
+        "weighted": {
+         "type": "boolean"
+        },
+        "penalized": {
+         "type": "boolean"
+        },
+        "delayed_entry": {
+         "type": "boolean"
+        },
+        "postbaseline": {
+         "type": "boolean",
+         "description": "subgroup defined after randomization (skipped by the forest test)"
+        },
+        "alt_cis": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "level": {
+            "type": "number"
+           },
+           "lo": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "hi": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           }
+          },
+          "additionalProperties": true,
+          "required": [
+           "lo",
+           "hi"
+          ]
+         },
+         "description": "the same estimate printed with other CI levels (multi-level check)"
+        },
+        "uncertain": {
+         "type": "boolean"
+        },
+        "source": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "where it is printed, e.g. \"p7, Table 2\""
         }
-      },
-      "required": [
-        "hr",
-        "lo",
-        "hi"
-      ]
-    },
-    "km_arm": {
-      "type": "object",
-      "properties": {
+       },
+       "additionalProperties": true,
+       "required": [
+        "hr"
+       ]
+      }
+     },
+     "arms": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
         "arm": {
-          "type": "string"
+         "type": "string"
         },
         "n_randomized": {
-          "type": "integer"
+         "type": "integer",
+         "minimum": 0
         },
         "events": {
-          "type": "integer"
-        },
-        "scale": {
-          "enum": [
-            "percent",
-            "prob"
-          ]
-        },
-        "r_slack": {
-          "type": "integer",
-          "description": "allowed exits exactly at a risk-table time"
+         "type": "integer",
+         "minimum": 0
         },
         "risk_table": {
-          "type": "object",
-          "properties": {
-            "times": {
-              "type": "array",
-              "items": {
-                "type": "number"
-              }
-            },
-            "at_risk": {
-              "type": "array",
-              "items": {
-                "type": "integer"
-              }
-            },
-            "times_note": {
-              "type": "string"
-            }
+         "type": "object",
+         "properties": {
+          "times": {
+           "type": "array",
+           "items": {
+            "type": "number"
+           }
+          },
+          "at_risk": {
+           "type": "array",
+           "items": {
+            "type": "integer",
+            "minimum": 0
+           }
+          },
+          "censored": {
+           "type": "array",
+           "items": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "description": "cumulative censored counts printed in brackets"
           }
+         },
+         "additionalProperties": true,
+         "required": [
+          "times",
+          "at_risk"
+         ]
         },
         "landmarks": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "t": {
-                "type": "number"
-              },
-              "S": {
-                "type": "string"
-              },
-              "lo": {
-                "type": "string"
-              },
-              "hi": {
-                "type": "string"
-              },
-              "estimator": {
-                "type": "string",
-                "enum": [
-                  "km",
-                  "cif",
-                  "nelson_aalen",
-                  "unknown"
-                ],
-                "description": "how the landmark was estimated (Greenwood floor is T1c only for km)"
-              },
-              "variance": {
-                "type": "string",
-                "enum": [
-                  "greenwood",
-                  "peto",
-                  "aalen",
-                  "unknown"
-                ]
-              },
-              "level": {
-                "type": "number",
-                "default": 95
-              }
-            }
-          }
-        },
-        "median": {
+         "type": "array",
+         "items": {
           "type": "object",
           "properties": {
-            "value": {
-              "type": "string",
-              "description": "number or 'NR'"
-            },
-            "lo": {
-              "type": "string"
-            },
-            "hi": {
-              "type": "string"
-            }
-          }
-        },
-        "role": {
-          "enum": [
-            "experimental",
-            "control"
+           "t": {
+            "type": "number"
+           },
+           "S": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "F": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "lo": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "hi": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           }
+          },
+          "additionalProperties": true,
+          "required": [
+           "t"
           ],
-          "description": "needed for the risk-table information bound"
+          "description": "KM survival (S, percent or proportion as printed) or cumulative incidence (F) at time t"
+         }
+        },
+        "median": {
+         "type": "object",
+         "properties": {
+          "value": {
+           "type": "string",
+           "description": "printed median, \"NR\", or \"reached\" (with by)"
+          },
+          "by": {
+           "type": "number",
+           "description": "with value \"reached\": the median was reached by this time"
+          },
+          "lo": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "hi": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          }
+         },
+         "additionalProperties": true
+        },
+        "scale": {
+         "enum": [
+          "percent",
+          "proportion"
+         ]
+        },
+        "estimator": {
+         "enum": [
+          "km",
+          "cif",
+          "nelson_aalen"
+         ]
+        },
+        "time_varying_group": {
+         "type": "boolean",
+         "description": "arm membership changes over time (e.g. landmark or responder groups): KM checks are skipped"
+        },
+        "delayed_entry": {
+         "type": "boolean"
+        },
+        "source": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "where it is printed, e.g. \"p7, Table 2\""
         }
-      }
-    }
+       },
+       "additionalProperties": true,
+       "required": [
+        "arm"
+       ]
+      },
+      "description": "two arms, experimental first"
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "name"
+    ]
+   },
+   "description": "time-to-event endpoints (report section 2)"
   },
-  "version": "0.4"
+  "baseline": {
+   "type": "object",
+   "properties": {
+    "arms": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "n": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 0
+     }
+    },
+    "variables": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "type": {
+        "enum": [
+         "continuous",
+         "categorical",
+         "median"
+        ],
+        "description": "\"median\" rows (median, IQR) are recorded but not tested"
+       },
+       "summary": {
+        "enum": [
+         "sd",
+         "sem"
+        ]
+       },
+       "values": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "mean": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "sd": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "se": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "median": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          }
+         },
+         "additionalProperties": true
+        },
+        "description": "one per arm (continuous)"
+       },
+       "levels": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string"
+          },
+          "counts": {
+           "type": "array",
+           "items": {
+            "type": "integer",
+            "minimum": 0
+           }
+          },
+          "pcts": {
+           "type": "array",
+           "items": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           }
+          }
+         },
+         "additionalProperties": true,
+         "required": [
+          "level"
+         ]
+        },
+        "description": "mutually exclusive categories (categorical)"
+       },
+       "n": {
+        "type": "array",
+        "items": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "description": "per-arm n for this variable if it differs from the table n"
+       },
+       "bounds": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        },
+        "description": "[min, max] the variable can take (eligibility or scale), for the bounded-SD check"
+       },
+       "complete": {
+        "type": "boolean",
+        "description": "categorical levels are exhaustive"
+       },
+       "p": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "source": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "where it is printed, e.g. \"p7, Table 2\""
+       },
+       "stratified": {
+        "type": "boolean",
+        "description": "used to stratify or minimize the randomization: left out of the balance and similarity tests"
+       },
+       "derived": {
+        "type": "boolean",
+        "description": "computed from other variables in the table (left out of the L2 similarity test)"
+       },
+       "duplicate_of": {
+        "type": "string",
+        "description": "name of the variable this one repeats (left out of the L2 similarity test)"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "name",
+       "type"
+      ]
+     }
+    },
+    "randomized": {
+     "type": "boolean"
+    },
+    "stratified": {
+     "type": "boolean"
+    },
+    "minimized": {
+     "type": "boolean"
+    },
+    "matched": {
+     "type": "boolean"
+    },
+    "clustered": {
+     "type": "boolean"
+    },
+    "source": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "where it is printed, e.g. \"p7, Table 2\""
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "n",
+    "variables"
+   ],
+   "description": "Table 1. Balance tests are skipped for non-randomized, matched, clustered or minimized allocation"
+  },
+  "baselines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "arms": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "n": {
+      "type": "array",
+      "items": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "variables": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string"
+        },
+        "type": {
+         "enum": [
+          "continuous",
+          "categorical",
+          "median"
+         ],
+         "description": "\"median\" rows (median, IQR) are recorded but not tested"
+        },
+        "summary": {
+         "enum": [
+          "sd",
+          "sem"
+         ]
+        },
+        "values": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "mean": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "sd": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "se": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           },
+           "median": {
+            "type": "string",
+            "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+           }
+          },
+          "additionalProperties": true
+         },
+         "description": "one per arm (continuous)"
+        },
+        "levels": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "level": {
+            "type": "string"
+           },
+           "counts": {
+            "type": "array",
+            "items": {
+             "type": "integer",
+             "minimum": 0
+            }
+           },
+           "pcts": {
+            "type": "array",
+            "items": {
+             "type": "string",
+             "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+            }
+           }
+          },
+          "additionalProperties": true,
+          "required": [
+           "level"
+          ]
+         },
+         "description": "mutually exclusive categories (categorical)"
+        },
+        "n": {
+         "type": "array",
+         "items": {
+          "type": "integer",
+          "minimum": 0
+         },
+         "description": "per-arm n for this variable if it differs from the table n"
+        },
+        "bounds": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "description": "[min, max] the variable can take (eligibility or scale), for the bounded-SD check"
+        },
+        "complete": {
+         "type": "boolean",
+         "description": "categorical levels are exhaustive"
+        },
+        "p": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "source": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "where it is printed, e.g. \"p7, Table 2\""
+        },
+        "stratified": {
+         "type": "boolean",
+         "description": "used to stratify or minimize the randomization: left out of the balance and similarity tests"
+        },
+        "derived": {
+         "type": "boolean",
+         "description": "computed from other variables in the table (left out of the L2 similarity test)"
+        },
+        "duplicate_of": {
+         "type": "string",
+         "description": "name of the variable this one repeats (left out of the L2 similarity test)"
+        }
+       },
+       "additionalProperties": true,
+       "required": [
+        "name",
+        "type"
+       ]
+      }
+     },
+     "randomized": {
+      "type": "boolean"
+     },
+     "stratified": {
+      "type": "boolean"
+     },
+     "minimized": {
+      "type": "boolean"
+     },
+     "matched": {
+      "type": "boolean"
+     },
+     "clustered": {
+      "type": "boolean"
+     },
+     "source": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "where it is printed, e.g. \"p7, Table 2\""
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "n",
+     "variables"
+    ],
+    "description": "Table 1. Balance tests are skipped for non-randomized, matched, clustered or minimized allocation"
+   },
+   "description": "several baseline tables (e.g. by stratum)"
+  },
+  "consistency": {
+   "type": "object",
+   "properties": {
+    "counts": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "num": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "den": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "pct": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "candidate_dens": {
+        "type": "array",
+        "items": {
+         "type": "integer",
+         "minimum": 0
+        }
+       },
+       "source": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "where it is printed, e.g. \"p7, Table 2\""
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "num",
+       "den",
+       "pct"
+      ]
+     }
+    },
+    "pct_only": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "den": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "pct": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "den",
+       "pct"
+      ]
+     }
+    },
+    "partitions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "overall": {
+        "type": "object",
+        "properties": {
+         "events": {
+          "type": "integer",
+          "minimum": 0
+         },
+         "n": {
+          "type": "integer",
+          "minimum": 0
+         }
+        },
+        "additionalProperties": true
+       },
+       "rows": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "sub": {
+           "type": "string"
+          },
+          "events": {
+           "type": "integer",
+           "minimum": 0
+          },
+          "n": {
+           "type": "integer",
+           "minimum": 0
+          }
+         },
+         "additionalProperties": true
+        }
+       },
+       "exhaustive": {
+        "type": "boolean"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "overall",
+       "rows"
+      ]
+     }
+    },
+    "ratios": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "type": {
+        "enum": [
+         "rr",
+         "or",
+         "rd"
+        ]
+       },
+       "a": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "n1": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "b": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "n0": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "est": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "lo": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "hi": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "level": {
+        "type": "number"
+       },
+       "model": {
+        "type": "string",
+        "description": "\"logistic\" for a stated logistic regression (logistic precision bound)"
+       },
+       "adjusted": {
+        "type": "boolean"
+       },
+       "source": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "where it is printed, e.g. \"p7, Table 2\""
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "type",
+       "a",
+       "n1",
+       "b",
+       "n0"
+      ]
+     }
+    },
+    "binary_partitions": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "strata": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "label": {
+           "type": "string"
+          },
+          "a": {
+           "type": "integer",
+           "minimum": 0
+          },
+          "n1": {
+           "type": "integer",
+           "minimum": 0
+          },
+          "b": {
+           "type": "integer",
+           "minimum": 0
+          },
+          "n0": {
+           "type": "integer",
+           "minimum": 0
+          }
+         },
+         "additionalProperties": true,
+         "required": [
+          "a",
+          "n1",
+          "b",
+          "n0"
+         ]
+        },
+        "description": "exactly two baseline subgroups"
+       },
+       "postbaseline": {
+        "type": "boolean"
+       },
+       "overlapping": {
+        "type": "boolean"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "strata"
+      ]
+     }
+    },
+    "tests": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "type": {
+        "enum": [
+         "chi2",
+         "fisher",
+         "t",
+         "welch",
+         "f"
+        ]
+       },
+       "table": {
+        "type": "array",
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "integer",
+          "minimum": 0
+         }
+        }
+       },
+       "groups": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "mean": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "sd": {
+           "type": "string",
+           "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+          },
+          "n": {
+           "type": "integer",
+           "minimum": 0
+          }
+         },
+         "additionalProperties": true
+        }
+       },
+       "stat": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "df": {
+        "type": "number"
+       },
+       "p": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "adjusted": {
+        "type": "boolean"
+       },
+       "stratified": {
+        "type": "boolean"
+       },
+       "clustered": {
+        "type": "boolean"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "type",
+       "p"
+      ]
+     }
+    },
+    "rates": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "events": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "person_time": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "rate": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "per": {
+        "type": "number"
+       },
+       "lo": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "hi": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "events",
+       "person_time",
+       "rate"
+      ]
+     }
+    }
+   },
+   "additionalProperties": true
+  },
+  "count_outcomes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "count_type": {
+      "enum": [
+       "event_count",
+       "score",
+       "days",
+       "other"
+      ]
+     },
+     "arms": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "arm": {
+         "type": "string"
+        },
+        "n": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "total_events": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "n_any": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "n_zero": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "mean": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "sd": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "median": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "max": {
+         "type": [
+          "integer",
+          "string"
+         ],
+         "description": "largest count observed"
+        },
+        "pct_any": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "pct_zero": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "person_time": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "rate": {
+         "type": "string",
+         "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+        },
+        "rate_per": {
+         "type": "number"
+        },
+        "adjusted": {
+         "type": "boolean"
+        },
+        "annualized": {
+         "type": "boolean"
+        },
+        "capped": {
+         "type": "boolean"
+        },
+        "first_event": {
+         "type": "boolean"
+        },
+        "binary": {
+         "type": "boolean"
+        }
+       },
+       "additionalProperties": true,
+       "required": [
+        "n"
+       ]
+      }
+     },
+     "rate_ratio": {
+      "type": "object",
+      "properties": {
+       "estimate": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "lo": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "hi": {
+        "type": "string",
+        "description": "a decimal exactly as printed, e.g. \"0.60\", \"<0.001\", \"NR\""
+       },
+       "level": {
+        "type": "number"
+       },
+       "model": {
+        "enum": [
+         "poisson",
+         "negbin",
+         "nb",
+         "nb2",
+         "quasipoisson",
+         "unknown"
+        ]
+       },
+       "covariates": {
+        "type": "boolean"
+       },
+       "robust": {
+        "type": "boolean"
+       },
+       "arm1": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "arm0": {
+        "type": "integer",
+        "minimum": 0
+       }
+      },
+      "additionalProperties": true
+     },
+     "source": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "where it is printed, e.g. \"p7, Table 2\""
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "name"
+    ]
+   },
+   "description": "report section 4"
+  },
+  "ambiguous_readings": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "printed items with more than one reading; supply each reading with --variants"
+  }
+ },
+ "required": [
+  "paper"
+ ],
+ "additionalProperties": true
 }

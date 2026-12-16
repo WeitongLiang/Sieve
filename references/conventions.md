@@ -1,28 +1,33 @@
 # Analysis conventions and which bounds survive
 
-Source: outcome_audit_memo.pdf sections 2-4, 6. "Holds" means the Tier-A
-check remains a valid necessary condition.
+"Holds" means the check remains a valid necessary condition under that
+convention. When a convention is not stated, the scripts use the version that
+holds under every convention in the row set (e.g. D/4 rather than D1·D0/D).
 
-| Convention | Wald symmetry | Width bound s^2 >= 4/D, 1/D1+1/D0 | LR one-sided bound | Notes |
+| Convention | Cox bound D1·D0/D | Cox bound D/4 (two- or one-sided) | Log symmetry | Notes |
 |---|---|---|---|---|
-| Unstratified Cox, Breslow or Efron ties, model variance | holds | holds | holds (if CI is LR) | Efron: shares are substep shares |
-| Stratified Cox | holds | holds (within-stratum argument) | holds | |
-| Cox with covariates | holds | holds (precision <= I_bb) | holds via fixed-nuisance argument | Jensen envelope (eq. 10) proven only for treatment-only fit |
-| Exact partial likelihood ties | holds | not proven | not proven | treat width checks as not applicable |
-| Robust/sandwich variance | holds | **not applicable** | n/a | |
-| Weighted (IPW), penalized (Firth), cluster | holds for Wald | **not applicable** | not applicable | |
-| Profile-likelihood CI | **not applicable** (asymmetric) | n/a | holds | sponsor forest plots often use this |
-| Score/exact/bootstrap CI | not applicable | not applicable | not applicable | mark ci_method "other" |
-| Recurrent events / multiple events per patient | holds | D <= n fails; width bound needs care | | |
-| Non-95% CI (alpha-spending) | holds | holds with correct z | holds with correct z | e.g. 97.38%, 99.67% |
-| HR from log-rank (O-E)/V or Pike | not a Cox Wald interval; symmetric on log scale | bound applies to V: V <= D/4 | | |
+| Cox partial likelihood, Breslow or Efron ties, model-based variance | holds (needs `hr_model: "cox"`) | holds | holds if Wald is stated | counts may come from a superset of the analysed patients |
+| Stratified Cox, Cox with covariates | holds | holds | holds if Wald | precision of the treatment coefficient cannot exceed the unadjusted information |
+| Model not stated (log-rank HR, Pike, unknown) | not used | holds: every event adds ≤ 1/4 to the curvature at every β | not checked; asymmetry is a consistency item | |
+| Profile-likelihood, LR or score interval | not used | one-sided form on the nearer side of the interval | not applicable | sponsor forest plots often use these |
+| Robust/sandwich, weighted (IPW), penalized (Firth), cluster | not applicable | not applicable | holds for Wald | set `weighted`, `penalized` or `covariates` as stated |
+| Non-95% interval (alpha spending) | holds with the right z | holds with the right z | holds | record `level` exactly: 97.38, 99.67 |
 
-## Kaplan-Meier boundary conventions (memo section 6)
+## Binary and count outcomes
 
-- Censoring bounds need R(t+) = number remaining after exits through t. Risk
-  tables usually print the number at risk at t (i.e. R(t-)). Use `r_slack` to
-  allow for exits exactly at t when ties at grid times are plausible.
-- Risk-table column times must be read from the axis; when inferred from
-  layout, record `times_note` and treat failures as needing verification.
-- Endpoint-specific censoring: EFS that censors at subsequent therapy will have
-  much more censoring than OS; do not compare across endpoints.
+- Crude odds ratio, or logistic regression (stated for an adjusted OR): Var(log OR) ≥ 1/a + 1/(n1−a) + 1/b + 1/(n0−b),
+  with or without covariates, also when the fitted sample is a subset of the
+  counted one. Not applied to an adjusted OR whose model is not stated (it may be
+  Mantel-Haenszel or GEE), or to robust, weighted, penalized or imputed fits.
+- Poisson or negative binomial rate ratio (stated): Var(log IRR) ≥ 1/E1 + 1/E0.
+  Not applied to quasi-Poisson or robust variances, or with offsets that differ
+  from the counted exposure.
+
+## Kaplan-Meier conventions
+
+- Risk tables print the number at risk at t (R(t−)); censoring bounds allow
+  for exits exactly at the grid times.
+- Endpoint-specific censoring (EFS censored at subsequent therapy) differs
+  from OS; do not compare censoring across endpoints.
+- Groups defined during follow-up (responders, landmark groups) are not
+  closed cohorts: set `time_varying_group` and the KM checks are skipped.

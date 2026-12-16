@@ -1,0 +1,24 @@
+{
+  "paper": {
+    "id": "prevent_pe"
+  },
+  "consistency": {
+    "tests": [
+      {
+        "label": "PREVENT-PE, serious adverse events",
+        "type": "chi2",
+        "table": [
+          [
+            5,
+            4026
+          ],
+          [
+            10,
+            4038
+          ]
+        ],
+        "p": "0.30"
+      }
+    ]
+  }
+}

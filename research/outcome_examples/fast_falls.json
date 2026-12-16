@@ -1,0 +1,32 @@
+{
+  "paper": {
+    "id": "fast_falls"
+  },
+  "count_outcomes": [
+    {
+      "name": "FAST falls",
+      "count_type": "event_count",
+      "arms": [
+        {
+          "arm": "Experimental",
+          "n": 186,
+          "total_events": 327,
+          "n_any": 104
+        },
+        {
+          "arm": "Control",
+          "n": 184,
+          "total_events": 500,
+          "n_any": 109
+        }
+      ],
+      "rate_ratio": {
+        "model": "negbin",
+        "estimate": "0.67",
+        "lo": "0.48",
+        "hi": "0.94"
+      },
+      "source": "Clemson et al. BMJ 2026, Table 2 and Results"
+    }
+  ]
+}

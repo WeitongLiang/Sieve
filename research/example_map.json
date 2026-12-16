@@ -1,0 +1,11 @@
+{
+  "id": "/article/id",
+  "hr_table": {
+    "path": "/tables/effects",
+    "fields": {
+      "endpoint": "/outcome", "hr": "/estimate", "lo": "/ci/0", "hi": "/ci/1",
+      "level": "/confidence_percent", "events_arm1": "/events/0",
+      "events_arm0": "/events/1", "source": "/location"
+    }
+  }
+}

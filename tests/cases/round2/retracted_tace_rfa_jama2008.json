@@ -2,7 +2,8 @@
  "paper": {
   "id": "retracted_tace_rfa_jama2008",
   "citation": "Cheng BQ et al. JAMA 2008;299:1669 (retracted 2009)",
-  "set": "retracted"
+  "set": "retracted",
+  "hr_model_stated": "Cox proportional hazards models were used to estimate hazard ratios"
  },
  "endpoints": [
   {
@@ -117,7 +118,8 @@
      "events_arm0": 66,
      "events_total": 146,
      "n_arm1": 95,
-     "n_arm0": 96
+     "n_arm0": 96,
+     "hr_model": "cox"
     }
    ]
   },
@@ -233,7 +235,8 @@
      "events_arm0": 66,
      "events_total": 150,
      "n_arm1": 100,
-     "n_arm0": 96
+     "n_arm0": 96,
+     "hr_model": "cox"
     }
    ]
   },
@@ -342,7 +345,8 @@
      "covariates": false,
      "source": "text",
      "p_value": "0.001",
-     "p_test": "log-rank"
+     "p_test": "log-rank",
+     "hr_model": "cox"
     }
    ]
   },
@@ -449,7 +453,8 @@
      "covariates": false,
      "source": "text",
      "p_value": "<0.001",
-     "p_test": "log-rank"
+     "p_test": "log-rank",
+     "hr_model": "cox"
     }
    ]
   },
@@ -464,7 +469,8 @@
      "level": 95,
      "ci_method": "unknown",
      "covariates": true,
-     "source": "text"
+     "source": "text",
+     "hr_model": "cox"
     },
     {
      "label": "Cox TACE-RFA vs RFA",
@@ -474,7 +480,8 @@
      "level": 95,
      "ci_method": "unknown",
      "covariates": true,
-     "source": "text"
+     "source": "text",
+     "hr_model": "cox"
     },
     {
      "label": "CLIP 0-1 vs 2-4",
@@ -484,7 +491,8 @@
      "level": 95,
      "ci_method": "unknown",
      "covariates": true,
-     "source": "text"
+     "source": "text",
+     "hr_model": "cox"
     },
     {
      "label": "Recurrence TACE vs TACE-RFA",
@@ -495,7 +503,8 @@
      "ci_method": "unknown",
      "covariates": true,
      "source": "text",
-     "p_value": "0.001"
+     "p_value": "0.001",
+     "hr_model": "cox"
     },
     {
      "label": "Recurrence RFA vs TACE-RFA",
@@ -506,7 +515,8 @@
      "ci_method": "unknown",
      "covariates": true,
      "source": "text",
-     "p_value": "<0.001"
+     "p_value": "<0.001",
+     "hr_model": "cox"
     }
    ]
   }

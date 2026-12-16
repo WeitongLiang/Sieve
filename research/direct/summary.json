@@ -1,0 +1,36 @@
+{
+  "input": {
+    "examined": 37,
+    "duplicate_OS_use_round2": 1
+  },
+  "information": {
+    "adjusted_or_stratified": 66,
+    "need_events": 72,
+    "censored_mc": 39,
+    "non_numeric_or_missing": 3,
+    "need_arm_sizes": 20,
+    "total_only": 115,
+    "complete_bound_only": 15,
+    "postbaseline_group": 6,
+    "check_input": 1
+  },
+  "forest": {
+    "local": 19,
+    "review": 1
+  },
+  "censor_readings": {
+    "reported_counts": 5,
+    "bounds_only": 12,
+    "reverse_km": 8,
+    "skip": 2,
+    "review": 5,
+    "insufficient": 6
+  },
+  "ignored": {
+    "prior_output": 35
+  },
+  "seed": 736890,
+  "mc": 3999,
+  "bootstrap": 19999,
+  "scope": "Research diagnostics conditional on stated or working assumptions. No global level."
+}

@@ -5,7 +5,7 @@ For each article folder under <samples>/<set>/<id>/ it uses, in order:
   fulltext.xml      auto_extract.py regex pre-extraction (calibration only)
 and writes
   <out>/per_paper.csv      one row per article: counts per check and status,
-                           the provisional level and the four grading axes
+                           the provisional level and the grading counts
   <out>/per_check.csv      per set: share of articles with >=1 fail / flag for
                            each check, and mean count per article
   <out>/findings.jsonl     every fail/flag finding with its context
@@ -47,8 +47,8 @@ def iter_articles(root):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--samples", default=os.path.join(HERE, "..", "..", "samples"))
-    ap.add_argument("--out", default=os.path.join(HERE, "..", "..", "calibration"))
+    ap.add_argument("--samples", default=os.path.join(HERE, "..", "..", "..", "samples"))
+    ap.add_argument("--out", default=os.path.join(HERE, "..", "..", "..", "calibration"))
     a = ap.parse_args(argv)
     os.makedirs(a.out, exist_ok=True)
     per_paper, per_set = [], defaultdict(list)
@@ -67,23 +67,25 @@ def main(argv=None):
         else:
             continue
         try:
-            fs = run_audit.run_all(ext)
-            g = run_audit.grade(fs)
+            fs, g = run_audit.evaluate(ext)
         except Exception as e:  # keep going on malformed extractions
             print(f"{s}/{aid}: error {e!r}", file=sys.stderr)
             continue
         cnt = Counter(f"{f.check}:{f.status}" for f in fs)
         row = {"set": s, "id": aid, "extraction": src, "journal": meta.get("journal"),
                "year": meta.get("year"), "retracted": meta.get("retracted"),
-               "level": g["level"], **{f"axis_{k}": v for k, v in g["axes"].items()},
+               "level": g["level"], "strong_constraints": g["strong_constraints"],
+               "weak_constraints": g["weak_constraints"], "tests_run": g["tests_run"],
+               "min_p": g["min_p"], "consistency_items": g["consistency_items"],
+               "tests_below_0.05": g["tests_below_0.05"],
                "n_hr_rows": sum(len(e.get("hr_rows", [])) for e in ext.get("endpoints", [])),
                "n_counts": len((ext.get("consistency") or {}).get("counts", []))}
         row.update(cnt)
         per_paper.append(row)
-        per_set[s].append(cnt)
+        per_set[(s, src)].append(cnt)
         for f in fs:
             if f.hit:
-                rec = f.to_dict()
+                rec = dict(f.to_dict(), category=f.category)
                 rec.update(set=s, id=aid, extraction=src)
                 # attach regex context for auto rows
                 for e in ext.get("endpoints", []):
@@ -97,8 +99,8 @@ def main(argv=None):
     fj.close()
     keys = sorted({k for r in per_paper for k in r})
     base = ["set", "id", "extraction", "journal", "year", "retracted", "level",
-            "axis_reporting_errors", "axis_outcome_incompatible_items",
-            "axis_rarity_bonferroni_p", "axis_soft_flag_items", "n_hr_rows", "n_counts"]
+            "strong_constraints", "weak_constraints", "tests_run", "min_p",
+            "consistency_items", "tests_below_0.05", "n_hr_rows", "n_counts"]
     keys = base + [k for k in keys if k not in base]
     with open(os.path.join(a.out, "per_paper.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=keys)
@@ -107,16 +109,21 @@ def main(argv=None):
             w.writerow({k: r.get(k, 0 if ":" in k else "") for k in keys})
     with open(os.path.join(a.out, "per_check.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["set", "n_articles", "check:status", "articles_with_any", "share", "mean_per_article"])
-        for s, cnts in per_set.items():
+        w.writerow(["set", "extraction", "n_articles", "check:status", "articles_with_any", "share", "mean_per_article", "n_with_recorded_verdict_any_tier"])
+        for (s, src), cnts in per_set.items():
             n = len(cnts)
-            allk = sorted({k for c in cnts for k in c if k.endswith((":fail", ":flag"))})
+            allk = sorted({k for c in cnts for k in c if k.endswith((":infeasible", ":implausible", ":flag"))})
             for k in allk:
                 hit = sum(1 for c in cnts if c.get(k))
-                w.writerow([s, n, k, hit, f"{hit/n:.3f}", f"{sum(c.get(k,0) for c in cnts)/n:.3f}"])
+                # Some checks only emit on a hit. Recorded verdicts are not eligibility.
+                suffix = k.split(".",1)[-1].rsplit(":",1)[0]
+                eligible = sum(any(c.get(tier+"."+suffix+":"+status) for tier in "ABC"
+                                   for status in ("infeasible", "implausible", "flag", "not_excluded")) for c in cnts)
+                w.writerow([s, src, n, k, hit, f"{hit/n:.3f}", f"{sum(c.get(k,0) for c in cnts)/n:.3f}",
+                            eligible])
     levels = Counter((r["set"], r["level"]) for r in per_paper)
     print(f"{len(per_paper)} articles audited -> {a.out}")
-    for (s, L), c in sorted(levels.items()):
+    for (s, L), c in sorted(levels.items(), key=lambda pair: str(pair[0])):
         print(f"  {s}: level {L} x {c}")
 
 

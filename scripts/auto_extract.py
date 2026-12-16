@@ -76,7 +76,7 @@ def extract(text: str, paper_id: str = "?") -> dict:
             continue
         seenc.add((num, den, pct))
         counts.append({"label": f"auto count {num}/{den}", "num": num, "den": den,
-                       "pct": pct, "auto": True,
+                       "pct": pct, "auto": True, "uncertain": True,
                        "context": t[max(0, m.start() - 60): m.end() + 10]})
     return {"paper": {"id": paper_id, "extraction": "auto_regex"},
             "endpoints": [{"name": "auto", "hr_rows": rows}],

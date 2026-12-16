@@ -2,7 +2,8 @@
  "paper": {
   "id": "control_PMC13522608",
   "citation": "ICWIP: 3-year adjuvant icotinib vs placebo, stage II-IIIA EGFR-mutant NSCLC, Signal Transduct Target Ther 2026, PMC13522608",
-  "set": "control"
+  "set": "control",
+  "hr_model_stated": "HRs and 95% CIs ... stratified Cox proportional hazards models"
  },
  "endpoints": [
   {
@@ -22,7 +23,8 @@
      "source": "Results / Fig 2a",
      "events_arm1": 46,
      "events_arm0": 49,
-     "events_total": 95
+     "events_total": 95,
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -69,7 +71,8 @@
      "source": "Results / Fig 2c",
      "events_arm1": 16,
      "events_arm0": 16,
-     "events_total": 32
+     "events_total": 32,
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -127,7 +130,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS N2",
@@ -140,7 +144,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS N1",
@@ -153,7 +158,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS N0",
@@ -166,7 +172,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS Ex19del",
@@ -179,7 +186,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS L858R",
@@ -192,7 +200,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS from resection FAS",
@@ -205,7 +214,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "DFS from resection PPS",
@@ -218,7 +228,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "Inv-DFS brain recurrence",
@@ -231,7 +242,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "OS stage II",
@@ -244,7 +256,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "OS stage IIIA",
@@ -257,7 +270,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     },
     {
      "label": "OS censored at subsequent therapy",
@@ -270,7 +284,8 @@
      "ci_method": "unknown",
      "stratified": true,
      "covariates": false,
-     "source": "Results"
+     "source": "Results",
+     "hr_model": "cox"
     }
    ]
   }

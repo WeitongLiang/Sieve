@@ -1,38 +1,41 @@
-"""Table 1 (baseline characteristics) checks.
+"""Table 1 (baseline characteristics). Report section 1.
 
-Tier A (arithmetic):
-  A.t1.pct          printed % consistent with count / arm n (rounding-aware)
-  A.t1.level_sum    category counts sum to <= arm n (== n when complete)
-  A.t1.median_range median inside printed range / IQR ordered (if given)
-  A.t1.bounded_sd   Bhatia-Davis: data confined to [a, b] (e.g. eligibility
-                    age 18-65, a 0-10 scale) with mean m have SD <= sqrt((m-a)(b-m));
-                    rounding-aware. Give "bounds": [a, b] on the variable.
-Tier B (Carlisle-type rarity; null = simple randomisation, independent variables):
-  B.t1.carlisle     continuous variables: Stouffer combination of per-variable
-                    one-way ANOVA F p values (exact F; two arms = pooled t),
-                    both tails (too similar / too different). Rounding-aware:
-                    max-p over the rounding cells: the similarity tail uses
-                    each variable's smallest p over its cell, the difference
-                    tail its largest (valid for any unrounded truth).
-  B.t1.categorical_different  categorical variables: Pearson chi-square,
-                    Bonferroni 'too different' tail only (the similarity tail
-                    is invalid under discreteness; see the simulation test).
-  B.t1.variable     any single variable with p < 1e-6 or p > 1 - 1e-6
-Stratification variables must be marked "stratified": true and are excluded
-(their balance is forced by design). Minimisation / small blocks shrink
-differences of correlated variables too: say so when interpreting.
+Tests (local p values, graded):
+  B.t1.variable   one continuous variable: two-sided exact F (two arms = pooled t),
+                  2 x smaller tail, max-p over the rounding cells of every printed
+                  mean and SD (report 1.1).
+  B.t1.balance    one categorical variable, two arms: exact fixed-margin p_close,
+                  Pearson ordering over the full table (report 1.3,
+                  outcome_models.baseline_balance).
+Constraint (graded by size):
+  A.t1.bounded_sd Bhatia-Davis: values confined to the stated range [a, b] with
+                  mean m have SD <= sqrt((m-a)(b-m) n/(n-1)); rounding-aware.
+                  Strong when the smallest compatible SD exceeds the bound by > 10%.
+Consistency (reported, never above level 1):
+  A.t1.pct, A.t1.level_sum, A.t1.median_range
+  B.t1.similarity Proschan-Shaw L2 test that the continuous variables are jointly
+                  too similar: lower tail of L2 = sum of per-variable chi-square
+                  statistics, assuming every pair of variables correlated at
+                  rho = 0.75 (Proschan & Shaw 2020, PLoS ONE 15:e0239121). Derived
+                  or repeated variables ("derived": true, "duplicate_of": name, or
+                  BMI beside weight, mean arterial pressure beside systolic and
+                  diastolic) are dropped first.
+Descriptive only (not graded):
+  info.t1.similarity_independent  the same L2 under independence
+  info.t1.stouffer  Stouffer sum of the per-variable p values, both tails.
+Allocation factors ("stratified": true / "minimized": true) are omitted.
 
 Input ("baseline" section of the extraction):
   {"arms": ["Durvalumab", "Comparison"], "n": [533, 530],
    "variables": [
-     {"name": "Age", "type": "continuous", "summary": "sd",
+     {"name": "Age", "type": "continuous", "summary": "sd", "bounds": [18, 80],
       "values": [{"mean": "64.8", "sd": "9.0"}, {"mean": "65.1", "sd": "8.7"}]},
-     {"name": "Sex", "type": "categorical", "stratified": false, "complete": true,
-      "levels": [{"level": "Male", "counts": [437, 433], "pcts": ["82.0", "81.7"]},
-                 {"level": "Female", "counts": [96, 97], "pcts": ["18.0", "18.3"]}]},
+     {"name": "Smoking", "type": "categorical", "complete": true,
+      "levels": [{"level": "Current", "counts": [122, 130], "pcts": ["22.9", "24.5"]}, ...]},
      {"name": "Age", "type": "median", "values": [{"median": "65", "lo": "34", "hi": "84"}, ...]}]}
 """
 from __future__ import annotations
+from outcome_models import baseline_balance
 
 import argparse
 import json
@@ -112,51 +115,81 @@ def anova_p_cell(vals, ns):
     return ref, (p_lo, p_hi), p_mid
 
 
-def chisq_p(table):
-    """Pearson chi-square p for an r x c table of counts (rows = levels)."""
-    rows = [r for r in table if sum(r) > 0]
-    if len(rows) < 2:
-        return None
-    col = [sum(r[j] for r in rows) for j in range(len(rows[0]))]
-    N = sum(col)
-    X2 = 0.0
-    for r in rows:
-        rs = sum(r)
-        for j, o in enumerate(r):
-            e = rs * col[j] / N
-            if e > 0:
-                X2 += (o - e) ** 2 / e
-    df = (len(rows) - 1) * (len(col) - 1)
-    return 1 - chi2_cdf(X2, df)
+RHO_ASSUMED = 0.75     # Proschan & Shaw (2020): a bound that "almost surely overstates" the correlation
 
 
-def _hyper_logpmf(k, N, K, n):
-    lc = lambda a, b: math.lgamma(a + 1) - math.lgamma(b + 1) - math.lgamma(a - b + 1)
-    return lc(K, k) + lc(N - K, n - k) - lc(N, n)
+def chi2_ppf(q: float, df: int) -> float:
+    """Inverse of chi2_cdf by bisection (stdlib only)."""
+    if q <= 0:
+        return 0.0
+    lo, hi = 0.0, max(1.0, 2.0 * df)
+    while chi2_cdf(hi, df) < q:
+        hi *= 2
+    for _ in range(200):
+        mid = 0.5 * (lo + hi)
+        if chi2_cdf(mid, df) < q:
+            lo = mid
+        else:
+            hi = mid
+    return 0.5 * (lo + hi)
 
 
-def similarity_p_exact(x1: int, n1: int, x2: int, n2: int) -> float:
-    """Exact conditional (hypergeometric, margins fixed) probability that the
-    two arms' proportions are at least as close as observed:
-    P(|X1/n1 - X2/n2| <= observed). Includes the observed table, so the p
-    value is super-uniform under H0 (valid, conservative)."""
-    N, K = n1 + n2, x1 + x2
-    obs = abs(x1 / n1 - x2 / n2)
-    tot = 0.0
-    for k in range(max(0, K - n2), min(K, n1) + 1):
-        if abs(k / n1 - (K - k) / n2) <= obs + 1e-12:
-            tot += math.exp(_hyper_logpmf(k, N, K, n1))
-    return min(1.0, tot)
+def l2_lower_tail(stat: float, k: int, d: int, rho: float, steps: int = 800) -> float:
+    """P(L2 <= stat) for L2 = sum of k chi-square(d) statistics from variables with
+    common pairwise correlation rho (Proschan & Shaw 2020, generalised to d = arms - 1
+    orthogonal contrasts per variable). With an equicorrelation matrix,
+    L2 = a*A + b*B, a = 1 + (k-1) rho, b = 1 - rho, A ~ chi2(d), B ~ chi2(d(k-1))
+    independent; the tail is one integral over A (substitution x = (c/a) t^2)."""
+    if stat <= 0:
+        return 0.0
+    if rho <= 0:
+        return chi2_cdf(stat, d * k)
+    a, b = 1 + (k - 1) * rho, 1 - rho
+    if b <= 1e-12:
+        return chi2_cdf(stat / a, d)
+    xmax = stat / a
+    norm = 2 ** (d / 2) * math.gamma(d / 2)
+
+    def g(t):
+        x = xmax * t * t
+        # f_A(x) dx with dx = 2 xmax t dt; written to stay finite at t = 0 for d = 1
+        dens = (xmax ** (d / 2)) * (t ** (d - 1)) * math.exp(-x / 2) * 2 / norm
+        return dens * chi2_cdf((stat - a * x) / b, d * (k - 1))
+
+    h = 1.0 / steps
+    tot = g(0.0) + g(1.0)
+    for i in range(1, steps):
+        tot += (4 if i % 2 else 2) * g(i * h)
+    return min(1.0, max(0.0, tot * h / 3))
+
+
+_DERIVED = (("bmi", ("weight",)), ("body mass index", ("weight",)),
+            ("mean arterial", ("systolic", "diastolic")), ("map", ("systolic", "diastolic")))
+
+
+def _excluded_as_derived(name: str, names: list[str], v: dict) -> str | None:
+    """Reason a continuous variable is left out of L2 as derived or repeated, or None."""
+    if v.get("derived") or v.get("duplicate_of"):
+        return f"declared {'duplicate of ' + v['duplicate_of'] if v.get('duplicate_of') else 'derived'}"
+    low = name.lower()
+    for key, needs in _DERIVED:
+        hit = low == key or low.startswith(key + " ") or low.startswith(key + ",") or (len(key) > 3 and key in low)
+        if hit and all(any(nd in o.lower() for o in names if o != name) for nd in needs):
+            return f"derived from {' and '.join(needs)}"
+    return None
 
 
 def run(spec: dict) -> list[Finding]:
     out: list[Finding] = []
     ns = spec.get("n")
     arms = spec.get("arms") or [f"arm{i}" for i in range(len(ns or []))]
-    ps, used, cat_ps, sim_ps = [], [], [], []
+    ps, used, sim = [], [], []
     for v in spec.get("variables", []):
         name = v.get("name", "?")
         typ = v.get("type", "continuous")
+        eligible = not (v.get("stratified") or v.get("minimized") or v.get("overlapping")
+                        or spec.get("randomized") is False or spec.get("matched")
+                        or spec.get("clustered") or spec.get("minimized"))
         src = v.get("source", spec.get("source"))
         if typ == "categorical":
             levels = v.get("levels", [])
@@ -176,15 +209,16 @@ def run(spec: dict) -> list[Finding]:
                                                f"{100*l['counts'][j]/vn[j]:.2f}% but printed {l['pcts'][j]}%.",
                                                alternative_explanations=["% of non-missing", "typo"],
                                                source=src))
-            if not v.get("stratified"):
-                p = chisq_p([l["counts"] for l in levels if l.get("counts")])
-                if p is not None:
-                    cat_ps.append((name, p))
-                # exact similarity tail for binary variables of a 2-arm table
-                if len(vn) == 2 and levels and levels[0].get("counts") and \
-                        (len(levels) == 1 or (len(levels) == 2 and v.get("complete"))):
-                    c = levels[0]["counts"]
-                    sim_ps.append((name, similarity_p_exact(c[0], vn[0], c[1], vn[1])))
+            if eligible:
+                cells = [l["counts"] for l in levels if l.get("counts")]
+                if len(vn) != 2:
+                    cells = []
+                if len(vn)==2 and cells and len(cells)==len(levels):
+                    if len(cells)==1 and not v.get("complete"):
+                        cells = cells+[[n-x for n,x in zip(vn,cells[0])]]
+                    if len(cells)>1 and (v.get("complete") or len(levels)==1 or
+                                        all(sum(c[j] for c in cells)==vn[j] for j in (0,1))):
+                        out.append(baseline_balance(cells,vn,f"Table 1 / {name}"))
         elif typ == "continuous":
             vals = v["values"]
             vns = [x.get("n", ns[j]) for j, x in enumerate(vals)]
@@ -200,33 +234,33 @@ def run(spec: dict) -> list[Finding]:
                     nn = vns[j]
                     sd_max = math.sqrt(max((mm - a_) * (b_ - mm), 0) * nn / max(nn - 1, 1))
                     if slo > sd_max + 1e-12:
+                        ratio = slo / sd_max if sd_max > 0 else float("inf")
                         out.append(Finding("A.t1.bounded_sd", "A", "fail", f"Table 1 / {name} / {arms[j]}",
                                            f"SD {x['sd']} exceeds the maximum {sd_max:.3f} possible for "
-                                           f"values in [{a_:g}, {b_:g}] with mean {x['mean']}.",
+                                           f"values in [{a_:g}, {b_:g}] with mean {x['mean']} "
+                                           f"(smallest compatible SD / bound = {ratio:.2f}).",
+                                           severity="strong" if ratio > 1.10 else "weak",
+                                           details={"sd_ratio_to_max": ratio},
+                                           premise="stated",
+                                           assumptions=[f"all values inside the stated range [{a_:g}, {b_:g}]"],
                                            alternative_explanations=["eligibility not enforced", "SEM/SD mix-up"],
                                            source=src))
                     else:
-                        lc_max = min(mhi - a_, b_ - mlo) * math.sqrt(nn / max(nn - 1, 1))
-                        if slo > lc_max + 1e-12:
-                            out.append(Finding("C.t1.bounded_sd_logconcave", "C", "flag",
-                                               f"Table 1 / {name} / {arms[j]}",
-                                               f"SD {x['sd']} > {lc_max:.2f} = distance from mean {x['mean']} to "
-                                               f"the nearer bound of [{a_:g}, {b_:g}]: impossible for a "
-                                               "log-concave (unimodal) distribution inside the bounds.",
-                                               alternative_explanations=["values outside the stated range",
-                                                                         "bimodal or heavily skewed sample"],
-                                               source=src))
                         out.append(Finding("A.t1.bounded_sd", "A", "pass", f"Table 1 / {name} / {arms[j]}",
-                                           f"SD {x['sd']} <= max {sd_max:.2f} for range [{a_:g}, {b_:g}] "
-                                           f"(ratio {float(x['sd'])/sd_max:.2f}).",
-                                           details={"sd_ratio_to_max": float(x['sd']) / sd_max}))
+                                           f"SD {x['sd']} <= max {sd_max:.2f} for range [{a_:g}, {b_:g}].",
+                                           details={"sd_ratio_to_max": float(x['sd']) / sd_max if sd_max else None}))
             p, rng, pmid = anova_p_cell(vals, vns)
-            if not v.get("stratified"):
+            if eligible:
                 ps.append(rng); used.append((name, "anova", [round(rng[0], 5), round(rng[1], 5)]))
-            if rng[1] < 1e-6 or rng[0] > 1 - 1e-6:
-                out.append(Finding("B.t1.variable", "B", "flag", f"Table 1 / {name}",
+                sim.append((name, len(vals) - 1, rng[0], v))
+            # Emit the entire eligible family, including non-extreme rows.
+            if eligible:
+                p_var = min(1.0, 2 * min(rng[1], 1 - rng[0]))
+                out.append(Finding("B.t1.variable", "B", "flag" if p_var < 1e-3 else "pass", f"Table 1 / {name}",
                                    f"Single variable p in [{rng[0]:.3g}, {rng[1]:.3g}] "
-                                   "over rounding cells.", p_value=min(rng[1], 1 - rng[0]),
+                                   "over rounding cells.", p_value=p_var,
+                                   assumptions=["independent normal observations with common variance across arms",
+                                                "allocation independent of this variable"],
                                    alternative_explanations=["SD/SEM mislabelled", "typo in a mean",
                                                              "different n for this variable"],
                                    source=src))
@@ -238,55 +272,61 @@ def run(spec: dict) -> list[Finding]:
                                        f"Table 1 / {name} / {arms[j]}",
                                        f"Median {m} outside ({lo}, {hi}).", source=src))
     if ps:
+        # Descriptive only (report 1.1): variables in one table are correlated.
         zq = lambda p: norm_ppf(1 - min(max(p, 1e-15), 1 - 1e-15))
-        # z_i large = variable differs more than chance; Z small = too similar.
-        # Max-p over rounding: the similarity tail uses each variable's smallest
-        # p over its cell, the difference tail each variable's largest p.
         Z_sim = sum(zq(r[0]) for r in ps) / math.sqrt(len(ps))
         Z_dif = sum(zq(r[1]) for r in ps) / math.sqrt(len(ps))
-        p_similar = norm_cdf(Z_sim)
-        p_different = 1 - norm_cdf(Z_dif)
-        p2 = min(1.0, 2 * min(p_similar, p_different))
-        out.append(Finding("B.t1.carlisle", "B", "pass" if p2 >= 1e-3 else "flag", "Table 1",
-                           f"Stouffer over {len(ps)} variables: p(too similar)={p_similar:.3g}, "
-                           f"p(too different)={p_different:.3g}", p_value=p2,
-                           details={"per_variable": used},
-                           assumptions=["simple randomisation; stratification variables excluded",
-                                        "independent variables (correlation inflates both tails)",
-                                        "max-p over rounding cells (each tail uses its least "
-                                        "favourable per-variable p)"],
-                           alternative_explanations=["correlated variables", "minimisation/stratified blocks",
-                                                     "SD/SEM mislabelled", "subset denominators"]))
-    if len(sim_ps) >= 3:
-        # Fisher combination of exact, super-uniform p values (independent
-        # variables): valid and conservative under H0.
-        X = -2 * sum(math.log(max(p, 1e-300)) for _, p in sim_ps)
-        from common import chi2_cdf
-        pf = 1 - chi2_cdf(X, 2 * len(sim_ps))
-        out.append(Finding("B.t1.categorical_similar", "B", "pass" if pf >= 1e-3 else "flag",
-                           "Table 1 (categorical)",
-                           f"Exact conditional similarity over {len(sim_ps)} binary variables: "
-                           f"Fisher p(too similar) = {pf:.3g}; "
-                           f"{sum(1 for _, p in sim_ps if p < 0.1)} variable(s) with p < 0.1",
-                           p_value=pf, details={"per_variable": [(n, round(p, 4)) for n, p in sim_ps]},
-                           assumptions=["simple randomisation (not stratified on these variables)",
-                                        "independent variables",
-                                        "exact hypergeometric p, conditional on margins (super-uniform)"],
-                           alternative_explanations=["stratified / minimised allocation on these variables",
-                                                     "correlated variables"]))
-    if cat_ps:
-        # Discreteness: identical category counts give p = 1 with non-negligible
-        # probability, which wrecks a 'too similar' Stouffer tail (validated by
-        # tests/sim_validate_baseline.py). Use only the 'too different' tail.
-        pmin = min(p for _, p in cat_ps)
-        pb = min(1.0, len(cat_ps) * pmin)
-        out.append(Finding("B.t1.categorical_different", "B", "pass" if pb >= 1e-3 else "flag",
-                           "Table 1 (categorical)",
-                           f"Bonferroni over {len(cat_ps)} categorical variables: "
-                           f"p(any too different) = {pb:.3g}", p_value=pb,
-                           details={"per_variable": [(n, round(p, 5)) for n, p in cat_ps]},
-                           assumptions=["Pearson chi-square approximation",
-                                        "similarity tail not tested for categorical (TODO: exact/mid-p)"]))
+        out.append(Finding("info.t1.stouffer", "info", "info", "Table 1",
+                           f"Stouffer over {len(ps)} variables (descriptive, not graded): "
+                           f"p(too similar) <= {norm_cdf(Z_sim):.3g}, p(too different) <= {1 - norm_cdf(Z_dif):.3g}.",
+                           details={"per_variable": used}))
+    out += similarity_l2(sim, source=spec.get("source"))
+    return out
+
+
+def similarity_l2(sim, rho: float = RHO_ASSUMED, source=None) -> list[Finding]:
+    """Proschan-Shaw L2 test of a table that is too similar (graded, report 1.1).
+
+    Each eligible continuous variable contributes X_i = chi2_d quantile of (1 - p_i),
+    p_i its ANOVA/t p value at the least favourable rounding for similarity (the
+    smallest p over the cells), d = arms - 1. Small L2 = sum X_i means too similar.
+    The p value assumes every pair of variables correlated at rho = 0.75, a bound
+    that real Table 1 correlations rarely approach; the independence p is reported
+    as description only. Derived or repeated variables are dropped first."""
+    names = [x[0] for x in sim]
+    keep, dropped = [], []
+    for name, d, p, v in sim:
+        why = _excluded_as_derived(name, names, v)
+        (dropped.append((name, why)) if why else keep.append((name, d, p)))
+    if len(keep) < 2 or len({d for _, d, _ in keep}) != 1:
+        return []
+    d, k = keep[0][1], len(keep)
+    stat = sum(chi2_ppf(1 - min(max(p, 1e-300), 1.0), d) for _, _, p in keep)
+    p_rho = l2_lower_tail(stat, k, d, rho)
+    p_ind = l2_lower_tail(stat, k, d, 0.0)
+    sens = {str(r): l2_lower_tail(stat, k, d, r) for r in (0.5, 0.9, 1.0)}
+    det = {"L2": stat, "k": k, "df_per_variable": d, "rho_assumed": rho, "p_independent": p_ind,
+           "p_by_rho": sens, "variables": [n for n, _, _ in keep],
+           "excluded_derived": [f"{n}: {w}" for n, w in dropped]}
+    fs = [Finding("B.t1.similarity", "B", "flag" if p_rho < 1e-3 else "pass", "Table 1",
+                  f"Proschan-Shaw L2 = {stat:.4g} over {k} continuous variables (chi2 with {d} df each): "
+                  f"lower tail {p_rho:.3g} assuming every pair of variables correlated at rho = {rho:g} "
+                  f"(sensitivity: rho 0.5 -> {sens['0.5']:.2g}, 0.9 -> {sens['0.9']:.2g}, 1 -> {sens['1.0']:.2g}).",
+                  p_value=p_rho, details=det,
+                  assumptions=[f"common pairwise correlation rho = {rho:g} between baseline variables "
+                               "(a deliberately high bound; Proschan & Shaw 2020)",
+                               "each per-variable p at its least favourable rounding",
+                               "simple randomization of these variables (allocation factors excluded)"],
+                  alternative_explanations=["stratified or minimized allocation not reported",
+                                            "variables derived from one another not recognised",
+                                            "summary statistics copied between arms by error"],
+                  source=source),
+          Finding("info.t1.similarity_independent", "info", "info", "Table 1",
+                  f"L2 lower tail under independence {p_ind:.3g} (descriptive only, not graded: "
+                  "independence understates the variance of L2 and overstates the evidence).",
+                  details={"L2": stat, "k": k})]
+    return fs
+
     return out
 
 

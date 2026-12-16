@@ -2,7 +2,8 @@
  "paper": {
   "id": "niagara",
   "citation": "Powles T et al. N Engl J Med 2024;391:1773-86 (NIAGARA)",
-  "status": "published"
+  "status": "published",
+  "hr_model_stated": "stratified Cox proportional-hazards model"
  },
  "expected": {
   "level": 1,
@@ -26,7 +27,8 @@
      "stratified": true,
      "ties": "efron",
      "p_value": "<0.001",
-     "source": "abstract; p7"
+     "source": "abstract; p7",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -87,7 +89,8 @@
      "ties": "efron",
      "source": "Powles 2024 NEJM Fig 3B p1782",
      "p_value": "0.01",
-     "p_test": "stratified log-rank"
+     "p_test": "stratified log-rank",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Age / <65 yr",
@@ -103,7 +106,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Age / >=65 yr",
@@ -119,7 +123,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Sex / Male",
@@ -135,7 +140,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Sex / Female",
@@ -151,7 +157,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Race / White",
@@ -167,7 +174,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Race / Non-White",
@@ -183,7 +191,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Region / Asia",
@@ -199,7 +208,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Region / Europe",
@@ -215,7 +225,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Region / North America and Australia",
@@ -231,7 +242,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Region / South America",
@@ -247,7 +259,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Histology / Urothelial carcinoma",
@@ -263,7 +276,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Histology / Divergent/subtypes",
@@ -279,7 +293,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Previous BCG / Yes",
@@ -295,7 +310,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Previous BCG / No",
@@ -311,7 +327,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Node stage / N0",
@@ -327,7 +344,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Node stage / N1",
@@ -343,7 +361,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Tumor stage / T2N0",
@@ -359,7 +378,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / Tumor stage / >T2N0",
@@ -375,7 +395,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / CrCl / >=60",
@@ -391,7 +412,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / CrCl / 40-<60",
@@ -407,7 +429,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / PD-L1 / High",
@@ -423,7 +446,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     },
     {
      "label": "OS / PD-L1 / Low or none",
@@ -439,7 +463,8 @@
      "ci_method": "unknown",
      "stratified": false,
      "ties": "efron",
-     "source": "Powles 2024 NEJM Fig 3B p1782"
+     "source": "Powles 2024 NEJM Fig 3B p1782",
+     "hr_model": "cox"
     }
    ],
    "arms": [
@@ -450,26 +475,26 @@
      "risk_table": {
       "times": [
        0,
-       3,
-       6,
-       9,
+       4,
+       8,
        12,
-       15,
-       18,
-       21,
+       16,
+       20,
        24,
-       27,
-       30,
-       33,
+       28,
+       32,
        36,
-       39,
-       42,
-       45,
+       40,
+       44,
        48,
-       51,
+       52,
        54,
-       57,
-       60
+       56,
+       58,
+       60,
+       62,
+       64,
+       66
       ],
       "at_risk": [
        533,
@@ -493,8 +518,7 @@
        7,
        1,
        0
-      ],
-      "times_note": "times inferred from column layout (every 3 mo); verify"
+      ]
      },
      "landmarks": [
       {
@@ -518,26 +542,26 @@
      "risk_table": {
       "times": [
        0,
-       3,
-       6,
-       9,
+       4,
+       8,
        12,
-       15,
-       18,
-       21,
+       16,
+       20,
        24,
-       27,
-       30,
-       33,
+       28,
+       32,
        36,
-       39,
-       42,
-       45,
+       40,
+       44,
        48,
-       51,
+       52,
        54,
-       57,
-       60
+       56,
+       58,
+       60,
+       62,
+       64,
+       66
       ],
       "at_risk": [
        530,

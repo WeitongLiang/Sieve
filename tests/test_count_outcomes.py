@@ -69,16 +69,20 @@ def results():
               any(f.check == "A.count_outcome.precision" and f.hit and f.evidence == "T1c"
                   for f in C.run(rr))))
     rr2 = dict(rr, rate_ratio=dict(rr["rate_ratio"], model="unknown"))
-    R.append(("count: same CI with the model not stated -> soft flag only",
-              any(f.check == "C.count_outcome.precision" for f in C.run(rr2))
+    R.append(("count: same CI with the model not stated -> bound skipped (not verifiable)",
+              any(f.check == "A.count_outcome.precision" and f.status == "not_applicable" for f in C.run(rr2))
               and not any(f.check == "A.count_outcome.precision" and f.hit for f in C.run(rr2))))
     rr3 = dict(rr, rate_ratio=dict(rr["rate_ratio"], estimate="0.79", lo="0.62", hi="1.01", covariates=False))
     R.append(("count: honest-width Poisson CI equal to the crude RR 0.79 not excluded",
               not any(f.hit for f in C.run(rr3))))
-    R.append(("count: variance 0.81 < mean 2.00 in 200 patients -> underdispersion (T3)",
-              "B.count_outcome.underdispersion" in _hits(_arm(n=200, mean="2.00", sd="0.90"))))
-    R.append(("count: variance 2.1 vs mean 2.00 -> not flagged",
-              "B.count_outcome.underdispersion" not in _hits(_arm(n=200, mean="2.00", sd="1.45"))))
+    fast = {"name": "FAST falls", "count_type": "event_count", "arms": [
+        {"arm": "Experimental", "n": 186, "total_events": 327, "n_any": 104},
+        {"arm": "Control", "n": 184, "total_events": 500, "n_any": 109}],
+        "rate_ratio": {"model": "negbin", "estimate": "0.67", "lo": "0.48", "hi": "0.94"}}
+    fs = C.run(fast)
+    R.append(("count: FAST (report 4.4) occupancy upper tails near one, NB rate ratio within its bound",
+              all(f.p_value > 0.99 for f in fs if f.check == "B.count_outcome.occupancy")
+              and not any(f.hit for f in fs)))
     # exact bounds vs brute force (n = 6, values 0..5)
     lo, hi = _brute(6, 5)
     ok = True

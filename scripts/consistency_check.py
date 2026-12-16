@@ -1,7 +1,10 @@
-"""Arithmetic consistency of counts printed across a paper (Tier A).
+"""Report section 5 and the binary-outcome checks of section 3.
 
-These are the cheapest checks and catch most honest errors (typos, wrong
-denominators) as well as careless fabrication.
+Every A.cons.* finding is a CONSISTENCY item: printed numbers that do not agree
+with each other (typos, denominators, transcription). They are reported but
+never raise a paper above level 1. Two entries here are not consistency items:
+  A.logistic.precision   report 3.1 (constraint, outcome_models.binary_precision)
+  B.binary.conditional   report 3.3 Zelen allocation test (outcome_models.binary_partition)
 
 Input:
   {"counts": [{"label": "OS deaths durvalumab (Fig 3A)", "num": 136,
@@ -49,7 +52,8 @@ import math
 import sys
 
 from fractions import Fraction
-from common import Finding, dump, infer_decimals, rounding_cell, rounding_cell_exact, BOUNDARY_GUARD
+from outcome_models import binary_precision, binary_partition, skip
+from common import z_for_level, Finding, dump, infer_decimals, rounding_cell, rounding_cell_exact, BOUNDARY_GUARD
 
 
 def _pct_cell(pct):
@@ -112,7 +116,10 @@ def _p_only(tst):
     else:
         p_lo, p_hi = rounding_cell(float(ptxt), infer_decimals(ptxt))
     cands = {}
-    if tst["type"] == "chi2":
+    if tst["type"] == "fisher":       # stated Fisher exact test (report 5.2)
+        q = _fisher2x2(tst["table"])
+        cands["Fisher exact"] = (q, q)
+    elif tst["type"] == "chi2":       # test not stated: Pearson, Yates or Fisher
         for nm, y in (("Pearson", False), ("Yates", True)):
             X, df = _chi2(tst["table"], y)
             if nm == "Yates" and df != 1:
@@ -120,7 +127,7 @@ def _p_only(tst):
             q = 1 - chi2_cdf(X, df)
             cands[nm] = (q, q)
         tb = tst["table"]
-        if len(tb) == 2 and len(tb[0]) == 2 and sum(map(sum, tb)) <= 2000:
+        if len(tb) == 2 and len(tb[0]) == 2 and min(*map(sum,tb), *map(sum,zip(*tb))) <= 100000:
             q = _fisher2x2(tb)
             cands["Fisher exact"] = (q, q)
     else:  # t from mean/SD/n, rounding-aware range of the pooled-t p value
@@ -211,6 +218,11 @@ def _ratio(rr):
      "n0": n ctl, "est": "1.47", "lo": "0.94", "hi": "2.31", "exposed": "exp"|"ctl"}"""
     lab = rr.get("label", "?")
     a, n1, b, n0 = rr["a"], rr["n1"], rr["b"], rr["n0"]
+    if any(rr.get(k) for k in ("adjusted","stratified","covariates","weighted","imputed",
+                                "matched","clustered","different_sample")) or rr.get("model") not in (None,"crude","unadjusted"):
+        return [skip(lab,"Crude reconstruction omitted for a fitted or adjusted effect.","A.cons.ratio")]
+    if rr.get("type") not in ("rr","or") or not (0<a<n1 and 0<b<n0):
+        return [skip(lab,"Check cells and effect type. Log-Wald reconstruction needs positive cells.","A.cons.ratio")]
     if rr.get("exposed") == "ctl":
         a, n1, b, n0 = b, n0, a, n1
     if rr["type"] == "rr":
@@ -219,7 +231,7 @@ def _ratio(rr):
     else:
         est = (a * (n0 - b)) / (b * (n1 - a))
         se = math.sqrt(1 / a + 1 / (n1 - a) + 1 / b + 1 / (n0 - b))
-    z = 1.959963984540054
+    z = z_for_level(float(rr.get("level",95)))
     vals = {"est": est, "lo": est * math.exp(-z * se), "hi": est * math.exp(z * se)}
     bad = []
     for k in ("est", "lo", "hi"):
@@ -230,9 +242,7 @@ def _ratio(rr):
             bad.append(f"{k} printed {rr[k]} vs {vals[k]:.4f}")
     if not bad:
         return [Finding("A.cons.ratio", "A", "pass", lab, f"{rr['type'].upper()} and CI reproduced from counts.")]
-    est_bad = any(x.startswith("est") for x in bad)
-    return [Finding("A.cons.ratio" if est_bad else "C.cons.ratio_ci", "A" if est_bad else "C",
-                    "fail" if est_bad else "flag", lab, "; ".join(bad),
+    return [Finding("A.cons.ratio", "A", "fail", lab, "; ".join(bad),
                     alternative_explanations=["adjusted or stratified estimate", "exact / score CI",
                                               "different denominators"])]
 
@@ -373,48 +383,6 @@ def _pooled(pm):
     return out
 
 
-def _common_pt(g):
-    """Rows of one arm's rate table without CIs: each (events, rate per `per`)
-    pins person-time to an interval. Rows over the same follow-up must share
-    one PT (soft unless `shared_stated`); a composite's PT can never exceed a
-    component's PT when each row uses time to its own first event (A, premise
-    inferred: the paper may use total follow-up for every row, which is equal)."""
-    lab = g.get("label", "?")
-    per = float(g.get("per", 1000))
-    iv = {}
-    for r in g["rows"]:
-        lo, hi = rounding_cell_exact(str(r["rate"]))
-        E = int(r["events"])
-        if E == 0 or hi == 0:
-            continue
-        iv[r["label"]] = (E * per / float(hi), E * per / float(lo) if lo > 0 else float("inf"))
-    out = []
-    lo = max(a for a, _ in iv.values()); hi = min(b for _, b in iv.values())
-    if lo <= hi + 1e-9:
-        out.append(Finding("A.cons.common_pt", "A", "pass", lab,
-                           f"All {len(iv)} rows compatible with one person-time in [{lo:.1f}, {hi:.1f}]."))
-    else:
-        tier = "A" if g.get("shared_stated") else "C"
-        out.append(Finding(f"{tier}.cons.common_pt", tier, "fail", lab,
-                           f"No single person-time fits all rows (needs >= {lo:.1f} and <= {hi:.1f}): "
-                           + "; ".join(f"{k} [{a:.0f}, {b:.0f}]" for k, (a, b) in iv.items()),
-                           source=g.get("source"), premise="stated",
-                           alternative_explanations=["rows use time to their own first event"]))
-    for comp, parts in (g.get("nesting") or {}).items():
-        if comp not in iv:
-            continue
-        for p in parts:
-            if p in iv and iv[comp][0] > iv[p][1] + 1e-9:
-                out.append(Finding("A.cons.pt_nesting", "A", "fail", f"{lab}: {comp} vs {p}",
-                                   f"Composite '{comp}' needs PT >= {iv[comp][0]:.1f} but component '{p}' "
-                                   f"allows at most {iv[p][1]:.1f}; time to first composite event cannot "
-                                   "exceed time to first component event.", premise="inferred",
-                                   source=g.get("source"),
-                                   assumptions=["PT is time at risk (to the row's own first event or to end of follow-up)"],
-                                   alternative_explanations=["rate denominators from different populations"]))
-    return out
-
-
 def _nnt(x):
     """Number needed to treat printed beside two rates (percent): NNT = 1/|p1-p0|,
     rounded up (convention) or to nearest; checked over the rates' rounding cells."""
@@ -496,27 +464,16 @@ def run(spec: dict) -> list[Finding]:
                                    f"{lab} / {r.get('sub')}",
                                    f"Events {r['events']} exceed n {r['n']}."))
     for tst in spec.get("tests", []):
-        out += _test_stat(tst)
-    # many reported p = 1.0000 (or >= 0.9999) is itself improbable for p values
-    # computed from raw continuous data (P(p >= 0.99995) = 5e-5 under the null)
-    exact_one = [t for t in spec.get("tests", []) if t.get("type") == "t" and t.get("p") is not None
-                 and not str(t["p"]).startswith("<") and float(str(t["p"])) >= 0.99995
-                 and infer_decimals(str(t["p"])) >= 4]
-    n4 = [t for t in spec.get("tests", []) if t.get("type") == "t" and t.get("p") is not None
-          and infer_decimals(str(t["p"]).lstrip("<")) >= 4]
-    if exact_one and n4:
-        from common import binom_cdf
-        k = len(exact_one)
-        pv = 1 - binom_cdf(k - 1, len(n4), 5e-5)
-        out.append(Finding("B.cons.p_equals_one", "B", "flag" if pv < 1e-3 else "pass",
-                           f"{k} of {len(n4)} continuous comparisons",
-                           f"{k} of {len(n4)} four-decimal p values for continuous variables are "
-                           f"printed as 1.0000; P = {pv:.2g} if they were computed from raw data.",
-                           p_value=pv, details={"items": [t.get("label") for t in exact_one]},
-                           alternative_explanations=["p values computed from rounded summary statistics",
-                                                     "identical means are real (e.g. integer scales)"]))
+        if tst.get("adjusted") or tst.get("clustered") or tst.get("stratified"):
+            out.append(skip(tst.get("label","?"),"Requires the fitted analysis.","A.cons.test_p"))
+        else:
+            out += _test_stat(tst)
     for rr in spec.get("ratios", []):
+        if rr.get("type")=="or" and rr.get("lo") is not None and rr.get("hi") is not None:
+            out.append(binary_precision(rr))
         out += _ratio(rr)
+    for part in spec.get("binary_partitions", []):
+        out.append(binary_partition(part))
     for r in spec.get("rates", []):
         lab = r.get("label", "?")
         pt_lo, pt_hi = rounding_cell(float(r["person_time"]), infer_decimals(str(r["person_time"])))
@@ -569,8 +526,6 @@ def run(spec: dict) -> list[Finding]:
         out += _prop_ci(pc)
     for pm in spec.get("pooled_moments", []):
         out += _pooled(pm)
-    for g in spec.get("common_pt", []):
-        out += _common_pt(g)
     for x in spec.get("nnt", []):
         out += _nnt(x)
     for x in spec.get("cross_refs", []):
