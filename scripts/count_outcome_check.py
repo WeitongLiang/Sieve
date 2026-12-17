@@ -30,14 +30,11 @@ Tier A (premise "none" unless stated):
   A.count_outcome.crude_rr    unadjusted Poisson (stated): RR = crude rate ratio
   A.count_outcome.precision   C-B7  Poisson (or expected-information NB2) model-based
                               Wald CI of log RR has half-width >= z sqrt(1/E1+1/E0)
-                              [premise "stated"; unknown model -> Tier C]
+                              [premise "stated"; unknown model -> skipped]
 Report section 4 grading:
   constraint   A.count_outcome.var_floor / var_ceiling / joint, A.count_outcome.precision
-  test         B.count_outcome.occupancy (report 4.3, outcome_models.count_spread)
+  test         B.count_outcome.occupancy, variance and maximum (README.md)
   consistency  everything else here (count_grim, mean_vs_any, support, median, rate, crude_rr)
-Removed (report 5.4 / not verifiable): Poisson under-dispersion, rate-table CI
-reconstruction, rate differences.
-
 Input: "count_outcomes": [ {
    "name": "Moderate/severe exacerbations", "source": "Table 2",
    "count_type": "event_count",          # only then is the occupancy test run
@@ -48,12 +45,14 @@ Input: "count_outcomes": [ {
               "at_least": [{"k": 2, "n": 40} | {"k": 2, "pct": "13.3"}],
               "person_time": "290.5", "rate": "0.72", "rate_per": 1 | null } ],
    "rate_ratio": {"estimate": "0.80", "lo": "0.65", "hi": "0.98", "level": 95,
-                  "model": "poisson"|"negbin"|"quasipoisson"|"unknown",
+                  "model": "poisson"|"negbin"|"unknown",
                   "covariates": false, "variance": "model"|"robust",
                   "arm1": 0, "arm0": 1} } ]
 """
 from __future__ import annotations
 
+from consistency_grading import bind
+from hr_checks import ratio_p
 import argparse
 import itertools
 import json
@@ -61,6 +60,7 @@ import math
 import sys
 from fractions import Fraction as Fr
 
+from conditional_outcomes import spread_tests
 from outcome_models import count_spread, skip
 from common import (Finding, chi2_cdf, dump, frac, infer_decimals,
                     rounding_cell_exact, z_for_level)
@@ -91,6 +91,8 @@ def _E_set(a: dict):
 
 def _count_set(n: int, count=None, pct=None):
     if count is not None:
+        if pct is not None and int(count) not in _count_set(n, pct=pct):
+            return []
         return [int(count)]
     if pct is not None:
         plo, phi = rounding_cell_exact(str(pct))
@@ -269,7 +271,15 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
         F("A.count_outcome.support", "A", "fail", f"Printed maximum {a['max']} is not an integer count.",
           exact=True)
         return out
+    if Ms is not None:
+        F("A.count_outcome.support","A","pass","Maximum compatible with an integer count.")
+    if a.get("mean") is not None or a.get("pct_zero") is not None or a.get("pct_any") is not None:
+        F("A.cons.count_grim","A","pass","Printed summaries admit integer counts.")
     s2 = _s2_cell(a)
+    if s2 is not None and n>1 and a.get("sd_divisor") != "n-1":
+        # Bounds use sample variance. Enclose both conventions if unknown.
+        factor = Fr(n, n-1)
+        s2 = (s2[0]*factor if a.get("sd_divisor") == "n" else s2[0], s2[1]*factor)
     med = _median_values(a) if a.get("median") is not None else None
     thr = _thresholds(a)
     if Es is None and med is not None and Ks:
@@ -283,9 +293,7 @@ def check_arm(name: str, a: dict, src=None) -> list[Finding]:
         F("A.count_outcome", "info", "not_applicable", "Neither total events nor mean printed.")
         return out
     if Ks is None and Ms is None and not thr and s2 is None and med is None:
-        if a.get("mean") is not None:
-            F("A.cons.count_grim","A","pass","Mean is compatible with an integer total.")
-        else:
+        if a.get("mean") is None:
             F("A.count_outcome","info","not_applicable","Only a total is available.")
         return out
     Klist = Ks if Ks is not None else list(range(0, n + 1))
@@ -471,6 +479,7 @@ def check_rate_ratio(spec: dict) -> list[Finding]:
                                exact=True, premise="stated", source=src,
                                assumptions=["Poisson regression with treatment only and log person-time offset"]))
     if not (E1 and E0) or max(E1) == 0 or max(E0) == 0:
+        out.append(skip(lab, "Need positive event totals in both arms.", "A.count_outcome.precision"))
         return out
     # Report 4.2: Var(log IRR) >= 1/E1 + 1/E0 for a log-link Poisson fit, or a
     # negative binomial fit with expected information. Unknown model -> skipped.
@@ -501,31 +510,39 @@ def check_rate_ratio(spec: dict) -> list[Finding]:
     return out
 
 
-def run(spec: dict) -> list[Finding]:
+def run(spec: dict, reps=9999, seed=736890) -> list[Finding]:
     out: list[Finding] = []
     if spec.get("kind", "count") in ("rate_table", "rate_difference"):
         return [skip(spec.get("name", "rates"), "Rate tables are checked only as rate x exposure "
                      "(consistency.rates); confidence-interval reconstruction was removed.", "A.count_outcome.rate")]
     name = spec.get("name", "count outcome")
     src = spec.get("source")
-    for a in spec.get("arms", []):
+    for idx, a in enumerate(spec.get("arms", [])):
+        a = dict(a)
+        a.setdefault("source",src)
         if a.get("adjusted") or a.get("annualized") or a.get("binary") or a.get("first_event"):
             out.append(skip(name,"Use raw recurrent counts for the count audit.","A.count_outcome"))
             continue
         checks = check_arm(name, a, a.get("source", src))
-        out += checks
-        out += check_rate(name, a, a.get("source", src))
+        out += bind(checks + check_rate(name, a, a.get("source", src)), a, spec.get("table_id") or src)
         if (spec.get("count_type") or "").lower() == "event_count":
-            if any(f.hit for f in checks) or a.get("capped") or a.get("informative_followup"):
+            if any(f.hit for f in checks) or any(a.get(k) or spec.get(k) for k in
+                    ("capped","informative_followup","clustered","weighted","imputed","first_event","event_dependent")):
+                out.append(skip(name+" / "+a.get("arm","?"),"Conflicting summaries or incompatible event process.","B.count_outcome.spread"))
                 continue
             affected = _K_set(a)
             zeros = _count_set(int(a["n"]),a.get("n_zero"),a.get("pct_zero"))
             if zeros is not None and affected:
                 affected=sorted(set(affected).intersection(int(a["n"])-z for z in zeros))
-            out.append(count_spread(name,a,_E_set(a),affected))
+            totals = _E_set(a)
+            out.append(count_spread(name,a,totals,affected))
+            item = name+" / "+a.get("arm","?")
+            out += spread_tests(item,a,totals,_s2_cell(a),_M_set(a),reps,seed+idx)
+    rr = spec.get("rate_ratio") or {}
+    out += bind(ratio_p(rr,"estimate",name),rr,spec.get("table_id") or src)
     if not any(any(a.get(k) for k in ("adjusted","annualized","binary","first_event","capped"))
                for a in spec.get("arms",[])):
-        out += check_rate_ratio(spec)
+        out += bind(check_rate_ratio(spec), spec.get("rate_ratio") or {}, spec.get("table_id") or src)
     return out
 
 

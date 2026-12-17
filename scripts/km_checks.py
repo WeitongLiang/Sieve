@@ -7,7 +7,7 @@ Constraint (graded by size):
                            no landmark below 0.5). Every reading of the printed
                            digits is tried. Strong when the landmark is more
                            than 5 percentage points on the wrong side.
-Consistency (reported, never above level 1):
+Consistency (C1-C3, see README.md):
   A.km.risk_table      times increase, counts never increase, start <= n
   A.km.landmarks       survival never increases over time; each estimate lies
                        inside its own interval
@@ -49,6 +49,8 @@ def check_arm(arm: dict, endpoint: str = "") -> list[Finding]:
     n, ev = arm.get("n_randomized"), arm.get("events")
     if None not in (n, ev) and ev > n:
         F("A.km.events", f"{ev} events exceed {n} patients.")
+    elif None not in (n, ev):
+        out.append(Finding("A.km.events","A","pass",name,f"{ev} events within n={n}.",source=src))
     rt = arm.get("risk_table") or {}
     times, risk = rt.get("times") or [], rt.get("at_risk") or []
     if times and risk:
@@ -64,6 +66,10 @@ def check_arm(arm: dict, endpoint: str = "") -> list[Finding]:
                   alternative_explanations=["delayed entry", "time-varying groups", "transcription error"])
             if n is not None and risk[0] > n:
                 F("A.km.risk_table", f"Risk table starts at {risk[0]} but the arm has {n} patients.")
+        if not any(f.check=="A.km.risk_table" for f in out):
+            out.append(Finding("A.km.risk_table","A","pass",name,"Risk counts and time order compatible.",source=src))
+    elif rt:
+        out.append(Finding("A.km.risk_table","info","not_applicable",name,"Missing times or risk counts.",source=src))
     scale = arm.get("scale", "percent")
     lms = sorted((l for l in arm.get("landmarks", []) or [] if l.get("S") not in (None, "")),
                  key=lambda l: float(l["t"]))
@@ -78,6 +84,9 @@ def check_arm(arm: dict, endpoint: str = "") -> list[Finding]:
     for (t1, s1, l1), (t2, s2, l2) in zip(cells, cells[1:]):
         if t2 > t1 and s2[0] > s1[1] + 1e-12:
             F("A.km.landmarks", f"Survival increases from {l1['S']} at t={l1['t']} to {l2['S']} at t={l2['t']}.")
+    if (len(cells)>1 or any(l.get("lo") and l.get("hi") for l in lms)) and not any(
+            f.check=="A.km.landmarks" for f in out):
+        out.append(Finding("A.km.landmarks","A","pass",name,"Landmark order and supplied intervals compatible.",source=src))
     med = arm.get("median")
     if med is not None and cells:
         out += _median(med, cells, scale, name, src)
@@ -133,6 +142,10 @@ def nested_endpoints(endpoints: list) -> list[Finding]:
             pa = dict(zip(ra.get("times") or [], ra.get("at_risk") or []))
             pb = dict(zip(rb.get("times") or [], rb.get("at_risk") or []))
             bad = [(t, pa[t], pb[t]) for t in sorted(set(pa) & set(pb)) if pa[t] > pb[t]]
+            if not bad and set(pa) & set(pb):
+                out.append(Finding("A.km.nested","A","pass",item,"Risk counts ordered at common times."))
+            if None not in (a.get("events"), b.get("events")) and a["events"] >= b["events"]:
+                out.append(Finding("A.km.nested","A","pass",item,"Event counts ordered."))
             if bad:
                 out.append(Finding("A.km.nested", "A", "fail", item,
                                    "Composite endpoint has more patients at risk than the endpoint it contains: "

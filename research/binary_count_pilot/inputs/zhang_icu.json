@@ -1,0 +1,77 @@
+{
+  "paper": {
+    "id": "zhang_icu",
+    "citation": "Zhang et al. 2022, ICU transport, Tables 2-4 (retracted).",
+    "url": "https://pdfs.semanticscholar.org/de09/c0a088b96c1637b817859e92f84d06959bba.pdf",
+    "notes": "All four 0/1 predictors from Table 3. Cells count safety incidents. Reversing response or exposure leaves the precision bound unchanged. Tool names differ between Tables 2 and 3, so the tool linkage is tentative. Ordinal rows excluded. DOI 10.1155/2022/3330667.",
+    "retraction": "https://pubmed.ncbi.nlm.nih.gov/37811212/"
+  },
+  "consistency": {
+    "ratios": [
+      {
+        "type": "or",
+        "label": "Auxiliary ventilation",
+        "model": "logistic",
+        "adjusted": true,
+        "binary_predictor": true,
+        "a": 10,
+        "n1": 135,
+        "b": 25,
+        "n0": 65,
+        "est": "1.203",
+        "lo": "1.085",
+        "hi": "1.335",
+        "source": "Tables 2-4",
+        "printed_se": "0.053"
+      },
+      {
+        "type": "or",
+        "label": "Transport tool",
+        "model": "logistic",
+        "adjusted": true,
+        "binary_predictor": true,
+        "a": 8,
+        "n1": 151,
+        "b": 27,
+        "n0": 49,
+        "est": "10.392",
+        "lo": "1.640",
+        "hi": "65.846",
+        "source": "Tables 2-4",
+        "printed_se": "0.942"
+      },
+      {
+        "type": "or",
+        "label": "Medicines and supplies",
+        "model": "logistic",
+        "adjusted": true,
+        "binary_predictor": true,
+        "a": 18,
+        "n1": 171,
+        "b": 17,
+        "n0": 29,
+        "est": "2.517",
+        "lo": "1.588",
+        "hi": "3.989",
+        "source": "Tables 2-4",
+        "printed_se": "0.235"
+      },
+      {
+        "type": "or",
+        "label": "Carrying line",
+        "model": "logistic",
+        "adjusted": true,
+        "binary_predictor": true,
+        "a": 18,
+        "n1": 166,
+        "b": 17,
+        "n0": 34,
+        "est": "3.873",
+        "lo": "1.285",
+        "hi": "11.675",
+        "source": "Tables 2-4",
+        "printed_se": "0.563"
+      }
+    ]
+  }
+}

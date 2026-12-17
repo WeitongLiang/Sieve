@@ -3,6 +3,7 @@ from math import comb, isqrt, lcm, log, sqrt
 from functools import lru_cache
 from statistics import NormalDist
 from common import Finding
+from conditional_outcomes import allocation
 
 
 def skip(item, why, key):
@@ -64,8 +65,23 @@ def binary_precision(row):
     name = row.get("label", "Binary outcome")
     key = "A.logistic.precision"
     a, b, n, m = (row.get(k) for k in ("a","b","n1","n0"))
-    if any(type(v) != int for v in (a,b,n,m)) or not (0 < a < n and 0 < b < m):
-        return skip(name,"Need four positive cells from the fitted sample.",key)
+    total = row.get("n_total")
+    if any(v is not None and (type(v)!=int or v<=0) for v in (n,m,total,a,b)):
+        return skip(name,"Invalid sizes or zero cells.",key)
+    if row.get("binary_predictor") is False or row.get("continuous") or row.get("ordinal"):
+        return skip(name,"Only for a unit-coded binary exposure.",key)
+    if n and m:
+        if (total and n+m!=total) or (a and a>=n) or (b and b>=m):
+            return skip(name,"Inconsistent denominators or zero cells.",key)
+        floor = sqrt((1/a+1/(n-a) if a else 4/n)+(1/b+1/(m-b) if b else 4/m))
+        bound = "four cells" if a and b else ("partial cells" if a or b else "arm sizes")
+    elif total and n is None and m is None and a is None and b is None:
+        floor, bound = 4/sqrt(total), "total N"
+    else:
+        return skip(name,"Need both arm sizes or total N.",key)
+    if bound!="four cells" and (row.get("model") not in ("logistic","logit") or
+                                row.get("binary_predictor") is not True):
+        return skip(name,"Reduced margins need confirmed 0/1 exposure and stated logistic model.",key)
     if (row.get("model","logistic") not in ("logistic","logit","unknown",None)
         or row.get("variance","model") not in ("model","unknown",None)
         or row.get("ci_method","wald") not in ("wald","unknown",None)
@@ -84,19 +100,19 @@ def binary_precision(row):
             raise ValueError
     except (ValueError,TypeError,KeyError):
         return skip(name,"Need positive log-Wald limits and a valid confidence level.",key)
-    floor = sqrt(1/a+1/(n-a)+1/b+1/(m-b))
+
     se = log(U/L)/(2*z)
     se_wide = log((U+hU)/max(L-hL,1e-300))/(2*z) if L-hL > 0 else float("inf")
     ratio = (floor/se_wide)**2          # implied information / maximum information
-    violated = se_wide < floor
+    violated = se_wide < floor*(1-1e-10)
     return Finding(key,"A","fail" if violated else "pass",name,
                    f"Published log OR SE {se:.5g} (widest reading {se_wide:.5g}); "
-                   f"logistic lower bound {floor:.5g}; information ratio {ratio:.3g}.",
+                   f"logistic lower bound ({bound}) {floor:.5g}; information ratio {ratio:.3g}.",
                    severity=("strong" if ratio >= 1.25 else "weak") if violated else None,
                    premise="stated",
-                   details={"se":se,"se_widest":se_wide,"minimum_se":floor,"information_ratio":ratio},
+                   details={"bound":bound,"se":se,"se_widest":se_wide,"minimum_se":floor,"information_ratio":ratio},
                    assumptions=["Unweighted logistic MLE with intercept and treatment main effect, "
-                                "fitted on (a subset of) the counted patients, model-based Wald CI."],
+                                "unit-coded binary exposure in the counted sample or a subset, model-based Wald CI."],
                    alternative_explanations=["robust, penalized or imputed analysis",
                                              "cells from a different population than the model"],
                    source=row.get("source"))
@@ -107,20 +123,31 @@ def decimals(text):
     return len(t.split(".")[1]) if "." in t else 0
 
 
-def binary_partition(row):
-    """Two disjoint baseline strata. Condition on both response totals and treated successes."""
+def binary_partition(row, reps=9999, seed=736890):
+    """Two or more disjoint baseline strata. Condition on both response totals and treated successes."""
     name = row.get("label","Binary strata")
     key = "B.binary.conditional"
     groups = row.get("strata",[])
-    if (len(groups)!=2 or any(row.get(k) for k in ("overlap","overlapping","postbaseline",
+    if (len(groups)<2 or any(row.get(k) for k in ("overlap","overlapping","postbaseline",
             "clustered","imputed","weighted","paired"))):
-        return skip(name,"Requires two disjoint independent baseline strata.",key)
+        return skip(name,"Requires at least two disjoint independent baseline strata.",key)
     records = []
     for g in groups:
         a,b,n,m = (g.get(k) for k in ("a","b","n1","n0"))
         if any(type(v)!=int for v in (a,b,n,m)) or not (0<=a<=n and 0<=b<=m and min(n,m)>0):
             return skip(name,"Invalid stratum counts.",key)
         records.append((a,n,m,a+b))
+    if len(groups)>2:
+        try:
+            result = allocation(groups,reps,seed)
+        except ValueError as exc:
+            return skip(name,str(exc),key)
+        left,right = result["heterogeneity"],result["centrality"]
+        p = min(1.,2*min(left,right))
+        return Finding(key,"B","flag" if p<.001 else "pass",name,
+            f"{len(groups)} strata ({result['method']}), heterogeneity {left:.5g}, centrality {right:.5g}.",
+            p_value=p,details=result,source=row.get("source"),
+            assumptions=["Independent binomials in disjoint baseline strata with common odds ratio."])
     (x,n,m,d),(y,u,v,e) = records
     s = x+y
     low = max(0,d-m,s-min(e,u))

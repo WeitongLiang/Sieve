@@ -11,8 +11,9 @@ Constraint (graded by size):
   A.t1.bounded_sd Bhatia-Davis: values confined to the stated range [a, b] with
                   mean m have SD <= sqrt((m-a)(b-m) n/(n-1)); rounding-aware.
                   Strong when the smallest compatible SD exceeds the bound by > 10%.
-Consistency (reported, never above level 1):
+Consistency (C1-C3, including A.cons.test_p):
   A.t1.pct, A.t1.level_sum, A.t1.median_range
+Joint test:
   B.t1.similarity Proschan-Shaw L2 test that the continuous variables are jointly
                   too similar: lower tail of L2 = sum of per-variable chi-square
                   statistics, assuming every pair of variables correlated at
@@ -44,7 +45,8 @@ import sys
 
 from common import (Finding, chi2_cdf, dump, f_sf, infer_decimals, norm_cdf,
                     norm_ppf, rounding_cell)
-from consistency_check import pct_consistent
+from consistency_grading import bind
+from consistency_check import pct_consistent, _p_only
 
 
 def anova_p(means, sds, ns):
@@ -179,14 +181,61 @@ def _excluded_as_derived(name: str, names: list[str], v: dict) -> str | None:
     return None
 
 
-def run(spec: dict) -> list[Finding]:
+def reported_p(spec, v):
+    """Check a printed Table 1 p separately from randomization balance."""
+    name = "Table 1 / " + v.get("name", "?")
+    source = v.get("source", spec.get("source"))
+    def skip(reason):
+        return [Finding("A.cons.test_p", "info", "not_applicable", name, reason, source=source)]
+    typ = v.get("type", "continuous")
+    method = v.get("p_test", spec.get("p_tests", {}).get(typ))
+    ns = v.get("n", spec.get("n"))
+    if (not ns or len(ns)!=2 or v.get("p_sided",spec.get("p_sided",2))!=2 or
+            any(v.get(k) or spec.get(k) for k in ("matched","paired","adjusted","weighted",
+                "imputed","clustered","stratified","overlapping","multiplicity_adjusted"))):
+        return skip("Requires a two-sided unadjusted comparison of two independent arms.")
+    p = str(v.get("printed_p",v.get("p_value",v.get("p")))).strip().replace(" ","")
+    try:
+        if not 0<=float(p.removeprefix("<"))<=1 or any(c not in "0123456789.<" for c in p):
+            raise ValueError
+    except ValueError:
+        return skip("Unsupported printed p format.")
+    row = dict(type=method, p=p, source=source, label=name)
+    if typ=="continuous" and method in ("t","pooled_t"):
+        if v.get("summary","sd")!="sd":
+            return skip("Requires mean and SD.")
+        row["type"]="t"
+        row["groups"]=[dict(x,n=x.get("n",ns[i])) for i,x in enumerate(v["values"])]
+        if len(row["groups"])!=2 or any(x["n"]<2 or float(x["sd"])<=0 for x in row["groups"]):
+            return skip("Need two valid samples with positive SD.")
+    elif typ=="categorical" and method in ("chi2","fisher"):
+        cells=[a.get("counts") for a in v.get("levels",[])]
+        if not cells or any(not c or len(c)!=2 or min(c)<0 for c in cells):
+            return skip("Incomplete categorical counts.")
+        if len(cells)==1 and not v.get("complete"):
+            cells.append([n-k for n,k in zip(ns,cells[0])])
+        if (any(sum(c)<=0 or min(c)<0 for c in cells) or min(ns)<=0 or len(cells)<2
+                or [sum(a) for a in zip(*cells)]!=list(ns)
+                or (method=="fisher" and len(cells)!=2)):
+            return skip("Incomplete or degenerate table, or unsupported Fisher dimensions.")
+        row["table"]=[list(a) for a in zip(*cells)]
+    else:
+        return skip("Missing or unsupported p_test. Specify t, chi2 or fisher where stated.")
+    return bind(_p_only(row), v, spec.get("table_id") or spec.get("source") or spec.get("label") or "Table 1")
+
+
+def run(spec: dict, explicit_labels=()) -> list[Finding]:
     out: list[Finding] = []
     ns = spec.get("n")
     arms = spec.get("arms") or [f"arm{i}" for i in range(len(ns or []))]
     ps, used, sim = [], [], []
     for v in spec.get("variables", []):
+        start = len(out)
         name = v.get("name", "?")
         typ = v.get("type", "continuous")
+        if (name not in explicit_labels and "Table 1 / "+name not in explicit_labels
+                and any(v.get(k) is not None for k in ("printed_p","p_value","p"))):
+            out.extend(reported_p(spec,v))
         eligible = not (v.get("stratified") or v.get("minimized") or v.get("overlapping")
                         or spec.get("randomized") is False or spec.get("matched")
                         or spec.get("clustered") or spec.get("minimized"))
@@ -196,13 +245,22 @@ def run(spec: dict) -> list[Finding]:
             vn = v.get("n", ns)          # per-variable denominators (e.g. 73/124)
             for j in range(len(vn)):
                 tot = sum(l["counts"][j] for l in levels if l.get("counts"))
-                if tot > vn[j] or (v.get("complete") and tot != vn[j]):
-                    out.append(Finding("A.t1.level_sum", "A", "fail", f"Table 1 / {name}",
+                if not levels or any(not l.get("counts") for l in levels):
+                    out.append(Finding("A.t1.level_sum","info","not_applicable",f"Table 1 / {name} / {arms[j]}",
+                                       "Incomplete counts.",source=src))
+                elif tot <= vn[j] and (not v.get("complete") or tot == vn[j]):
+                    out.append(Finding("A.t1.level_sum","A","pass",f"Table 1 / {name} / {arms[j]}",
+                                       f"Category counts compatible with n = {vn[j]}.",source=src))
+                else:
+                    out.append(Finding("A.t1.level_sum", "A", "fail", f"Table 1 / {name} / {arms[j]}",
                                        f"{arms[j]}: category counts sum to {tot}, n = {vn[j]}.",
                                        source=src))
                 for l in levels:
                     if l.get("pcts") and l.get("counts") is not None:
-                        if not pct_consistent(l["counts"][j], vn[j], l["pcts"][j]):
+                        if pct_consistent(l["counts"][j], vn[j], l["pcts"][j]):
+                            out.append(Finding("A.t1.pct","A","pass",f"Table 1 / {name} / {l['level']} / {arms[j]}",
+                                               "Percentage reproduced.",source=src))
+                        else:
                             out.append(Finding("A.t1.pct", "A", "fail",
                                                f"Table 1 / {name} / {l['level']} / {arms[j]}",
                                                f"{l['counts'][j]}/{vn[j]} = "
@@ -267,10 +325,14 @@ def run(spec: dict) -> list[Finding]:
         elif typ == "median":
             for j, x in enumerate(v["values"]):
                 m, lo, hi = (float(x[k]) for k in ("median", "lo", "hi"))
-                if not lo <= m <= hi:
+                if lo <= m <= hi:
+                    out.append(Finding("A.t1.median_range","A","pass",f"Table 1 / {name} / {arms[j]}",
+                                       "Median within limits.",source=src))
+                else:
                     out.append(Finding("A.t1.median_range", "A", "fail",
                                        f"Table 1 / {name} / {arms[j]}",
                                        f"Median {m} outside ({lo}, {hi}).", source=src))
+        bind(out[start:], v, spec.get("table_id") or spec.get("source") or spec.get("label") or "Table 1")
     if ps:
         # Descriptive only (report 1.1): variables in one table are correlated.
         zq = lambda p: norm_ppf(1 - min(max(p, 1e-15), 1 - 1e-15))

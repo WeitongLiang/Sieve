@@ -30,7 +30,7 @@ sys.path.insert(0, HERE)
 
 # Printed decimals: keep as strings, exactly as printed.
 PRINTED = {"hr", "lo", "hi", "S", "mean", "sd", "pct", "est", "estimate", "p", "p_value",
-           "rate", "person_time", "pct_zero", "pct_any", "stat"}
+           "rate", "person_time", "pct_zero", "pct_any", "stat", "printed_p"}
 # Counts: integers.
 COUNTS = {"events", "events_arm1", "events_arm0", "events_total", "n", "n1", "n0",
           "n_randomized", "n_total", "n_arm1", "n_arm0", "a", "b", "num", "den",
@@ -64,6 +64,14 @@ def format_problems(ext: dict) -> tuple[list[str], list[str]]:
     if not any(k in ext for k in ("endpoints", "baseline", "baselines", "consistency", "count_outcomes")):
         err.append("no checkable section (endpoints, baseline, consistency, count_outcomes)")
     for p, k, v in _walk({k: v for k, v in ext.items() if k not in IGNORED}):
+        if k in ("verified","primary","disjoint","exhaustive","binary_predictor") and type(v) is not bool:
+            err.append(f"{p} must be a boolean")
+        if k in ("table_id","ci_group","issue_id","independent_group","justification") and not (isinstance(v,str) and v.strip()):
+            err.append(f"{p} must be nonempty text")
+        if k == "sd_divisor" and v not in ("n","n-1"):
+            err.append(f"{p} must be n or n-1")
+        if k == "impact" and v not in ("material","severe"):
+            err.append(f"{p} must be material or severe")
         if k in PRINTED and v is not None:
             if isinstance(v, float):
                 warn.append(f"{p} = {v!r} is a float: give it as the printed string "
@@ -116,7 +124,7 @@ def coverage(ext: dict) -> tuple[Counter, dict]:
     fs = run_audit.run_all(json.loads(json.dumps(ext)), mc=19, bootstrap=19)
     ran, skipped = Counter(), defaultdict(list)
     for f in fs:
-        if f.status == "not_applicable":
+        if f.status in ("not_applicable","cannot_determine"):
             skipped[f.check].append(f"{f.item}: {f.message}")
         elif f.tier != "info" and f.status != "info":
             ran[f.check] += 1

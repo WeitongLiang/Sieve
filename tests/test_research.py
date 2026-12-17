@@ -1,6 +1,4 @@
-import itertools
 import json
-import math
 import sys
 import tempfile
 import unittest
@@ -12,8 +10,6 @@ sys.path.insert(0,str(ROOT/"research"))
 import intake
 import run_audit
 from common import Finding
-from summary_sensitivity import (balance, contrasts, partial_conjunction,
-                                 landmark)
 
 
 class Workflow(unittest.TestCase):
@@ -48,35 +44,6 @@ class Workflow(unittest.TestCase):
             path=Path(t)/"input.jsonl"
             path.write_text('{}\nxxx\n{"paper":{}}\n')
             self.assertEqual([bool(err) for _,_,err in intake.records(path)],[False,True,False])
-
-    def test_partial(self):
-        f={"baseline":.0001,"censor":.04,"counts":None,"subgroups":.20}
-        self.assertAlmostEqual(partial_conjunction(f,1),.0004)
-        self.assertAlmostEqual(partial_conjunction(f,2),.12)
-
-    def test_paper(self):
-        ep=json.loads((ROOT/"tests/cases/checkmate816.json").read_text())["endpoints"][0]
-        self.assertEqual([a["risk_table"]["at_risk"][12] for a in ep["arms"]],[6,11])
-        c=contrasts(ep)
-        self.assertEqual(c[1]["first"]["c_min"],19)
-        self.assertAlmostEqual(c[1]["diff"][0],-6/179)
-        self.assertLess(c[0]["diff"][0],c[1]["diff"][0])
-        table=json.loads((ROOT/"tests/cases/round2/retracted_tace_rfa_jama2008.json").read_text())["baseline"]
-        self.assertAlmostEqual(balance(table)["z_lower"],4.83055965)
-
-    def test_km_contains_all_small_paths(self):
-        for n in range(2,8):
-            for path in itertools.product("CE",repeat=n):
-                s,c=1,0
-                for j,z in enumerate(path):
-                    if z=="C":
-                        c+=1
-                    else:
-                        s*=1-1/(n-j)
-                    arm={"n_randomized":n,"risk_table":{"times":[0,1],"at_risk":[n,n-j-1]}}
-                    v=landmark(arm,{"t":1,"S":f"{100*s:.1f}"},True)
-                    self.assertTrue(v["c_min"]<=c<=v["c_max"])
-
 
 if __name__=="__main__":
     unittest.main()

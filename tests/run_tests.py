@@ -179,12 +179,12 @@ check("grading: no correction across tests: p 1e-4 among 20 tests stays level 3"
 check("grading: test p 0.005 -> 2, p 0.03 -> 1",
       grade([F("B.forest.similarity", "flag", p=0.005)])["level"] == 2
       and grade([F("B.forest.similarity", "pass", p=0.03)])["level"] == 1)
-check("grading: 30 consistency items stay at 1", grade([F("A.cons.pct")] * 30)["level"] == 1)
+check("grading: 30 copies of the same discrepancy stay at 1", grade([F("A.cons.pct")] * 30)["level"] == 1)
 check("grading: Cox simulation and Q_C are tests (p 0.0005 -> 3, p 0.03 -> 1)",
       grade([F("C.cox.simulation", "flag", p=0.0005)])["level"] == 3
       and grade([F("C.censor.reverse_km", "flag", p=0.03)])["level"] == 1)
 check("grading: B.t1.similarity is a test", grade([F("B.t1.similarity", "flag", p=1e-4)])["level"] == 3)
-check("grading: skipped checks do not count", grade([F("A.cox.information", "not_applicable", tier="info")])["level"] == 0)
+check("grading: skipped checks do not count", grade([F("A.cox.information", "not_applicable", tier="info")])["level"] is None)
 
 # ------------------------------------------------------------ cases
 levels = {}
@@ -193,7 +193,7 @@ for sub in ("", "careful", "round2"):
     for name in sorted(os.listdir(folder)):
         if name.endswith(".json") and not name.endswith(".findings.json"):
             ext = case(os.path.join(sub, name))
-            levels[os.path.join(sub, name)] = run_audit.evaluate(ext, mc=99, bootstrap=199)[1]["level"]
+            levels[os.path.join(sub, name).replace(os.sep, "/")] = run_audit.evaluate(ext, mc=99, bootstrap=199)[1]["level"]
 controls = {k: v for k, v in levels.items() if "control" in k or k in
             ("niagara.json", "checkmate816.json", "careful/PMC6506578.json", "careful/PMC7734005.json")}
 check("controls never reach level 2: " + ", ".join(f"{k}={v}" for k, v in controls.items() if v and v >= 2),

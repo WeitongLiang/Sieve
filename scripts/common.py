@@ -120,7 +120,7 @@ def binom_cdf(k: int, n: int, p: float) -> float:
         return 0.0
     if k >= n:
         return 1.0
-    return sum(math.comb(n, j) * p**j * (1 - p)**(n - j) for j in range(k + 1))
+    return betainc(n-k, k+1, 1-p)
 
 
 # ------------------------------------------------------------------ rounding
@@ -166,9 +166,11 @@ class Finding:
     details: dict[str, Any] = field(default_factory=dict)
     premise: str = "none"            # "none" | "stated" | "inferred" (A only)
     exact: bool = False              # verdict re-verified in exact rational arithmetic
-    severity: Optional[str] = None   # constraints only: "strong" | "weak" (see grading.py)
+    severity: Optional[str] = None   # "strong" | "weak" or C1-C3 (see grading.py)
     category: Optional[str] = None   # filled by grading.classify(): constraint | test |
                                      # consistency | info
+
+    review: dict[str, Any] = field(default_factory=dict)  # consistency context and grade
 
     def __post_init__(self):
         self.status = normalise_status(self.tier, self.status)

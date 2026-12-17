@@ -1,0 +1,480 @@
+{
+  "paper": {
+    "id": "baseline_with_p",
+    "citation": "Sato, Iwamoto & Honda (2011), J Stroke Cerebrovasc Dis 20:41-46 (retracted). DOI 10.1016/j.jstrokecerebrovasdis.2009.10.007"
+  },
+  "baseline": {
+    "arms": [
+      "Alphacalcidol",
+      "Alendronate"
+    ],
+    "n": [
+      41,
+      41
+    ],
+    "source": "Table 1, p. 43",
+    "variables": [
+      {
+        "name": "Age",
+        "type": "continuous",
+        "values": [
+          {
+            "mean": "72.7",
+            "sd": "3.9"
+          },
+          {
+            "mean": "73.0",
+            "sd": "4.1"
+          }
+        ],
+        "printed_p": ".69"
+      },
+      {
+        "name": "BMI",
+        "type": "continuous",
+        "values": [
+          {
+            "mean": "22.1",
+            "sd": "4.1"
+          },
+          {
+            "mean": "22.5",
+            "sd": "3.5"
+          }
+        ],
+        "printed_p": ".71"
+      },
+      {
+        "name": "Illness_duration",
+        "type": "continuous",
+        "values": [
+          {
+            "mean": "3.2",
+            "sd": "1.6"
+          },
+          {
+            "mean": "3.1",
+            "sd": "1.9"
+          }
+        ],
+        "printed_p": ".74"
+      },
+      {
+        "name": "Hospitalization_duration",
+        "type": "continuous",
+        "values": [
+          {
+            "mean": "2.1",
+            "sd": "0.9"
+          },
+          {
+            "mean": "2.0",
+            "sd": "0.7"
+          }
+        ],
+        "printed_p": ".75"
+      },
+      {
+        "name": "Barthel",
+        "type": "continuous",
+        "values": [
+          {
+            "mean": "58",
+            "sd": "10"
+          },
+          {
+            "mean": "59",
+            "sd": "11"
+          }
+        ],
+        "printed_p": ".88"
+      },
+      {
+        "name": "Infarction",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              30,
+              27
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              11,
+              14
+            ]
+          }
+        ],
+        "printed_p": ".76"
+      },
+      {
+        "name": "Lacunar_vs_atherothrombotic",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              30,
+              28
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              11,
+              13
+            ]
+          }
+        ],
+        "printed_p": ".67"
+      },
+      {
+        "name": "Hypertension",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              27,
+              25
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              14,
+              16
+            ]
+          }
+        ],
+        "printed_p": ".83"
+      },
+      {
+        "name": "Diabetes",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              10,
+              12
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              31,
+              29
+            ]
+          }
+        ],
+        "printed_p": ".70"
+      },
+      {
+        "name": "Hypercholesterolemia",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              9,
+              10
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              32,
+              31
+            ]
+          }
+        ],
+        "printed_p": ".86"
+      },
+      {
+        "name": "Smoker",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "First",
+            "counts": [
+              8,
+              11
+            ]
+          },
+          {
+            "level": "Second",
+            "counts": [
+              33,
+              30
+            ]
+          }
+        ],
+        "printed_p": ".53"
+      },
+      {
+        "name": "Walking aid",
+        "type": "categorical",
+        "complete": true,
+        "levels": [
+          {
+            "level": "None",
+            "counts": [
+              9,
+              7
+            ]
+          },
+          {
+            "level": "Cane",
+            "counts": [
+              14,
+              15
+            ]
+          },
+          {
+            "level": "Walker",
+            "counts": [
+              18,
+              19
+            ]
+          }
+        ],
+        "printed_p": ".95"
+      }
+    ],
+    "notes": "Hemorrhage is the complement of infarction. Pretreatment fall totals are recurrent events. Table 3 is restricted to completers."
+  },
+  "consistency": {
+    "tests": [
+      {
+        "label": "Age",
+        "p": "0.69",
+        "type": "t",
+        "groups": [
+          {
+            "mean": "72.7",
+            "sd": "3.9",
+            "n": 41
+          },
+          {
+            "mean": "73.0",
+            "sd": "4.1",
+            "n": 41
+          }
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "BMI",
+        "p": "0.71",
+        "type": "t",
+        "groups": [
+          {
+            "mean": "22.1",
+            "sd": "4.1",
+            "n": 41
+          },
+          {
+            "mean": "22.5",
+            "sd": "3.5",
+            "n": 41
+          }
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Illness_duration",
+        "p": "0.74",
+        "type": "t",
+        "groups": [
+          {
+            "mean": "3.2",
+            "sd": "1.6",
+            "n": 41
+          },
+          {
+            "mean": "3.1",
+            "sd": "1.9",
+            "n": 41
+          }
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Hospitalization_duration",
+        "p": "0.75",
+        "type": "t",
+        "groups": [
+          {
+            "mean": "2.1",
+            "sd": "0.9",
+            "n": 41
+          },
+          {
+            "mean": "2.0",
+            "sd": "0.7",
+            "n": 41
+          }
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Barthel",
+        "p": "0.88",
+        "type": "t",
+        "groups": [
+          {
+            "mean": "58",
+            "sd": "10",
+            "n": 41
+          },
+          {
+            "mean": "59",
+            "sd": "11",
+            "n": 41
+          }
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Infarction",
+        "p": "0.76",
+        "type": "chi2",
+        "table": [
+          [
+            30,
+            11
+          ],
+          [
+            27,
+            14
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Lacunar_vs_atherothrombotic",
+        "p": "0.67",
+        "type": "chi2",
+        "table": [
+          [
+            30,
+            11
+          ],
+          [
+            28,
+            13
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Hypertension",
+        "p": "0.83",
+        "type": "chi2",
+        "table": [
+          [
+            27,
+            14
+          ],
+          [
+            25,
+            16
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Diabetes",
+        "p": "0.70",
+        "type": "chi2",
+        "table": [
+          [
+            10,
+            31
+          ],
+          [
+            12,
+            29
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Hypercholesterolemia",
+        "p": "0.86",
+        "type": "chi2",
+        "table": [
+          [
+            9,
+            32
+          ],
+          [
+            10,
+            31
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Smoker",
+        "p": "0.53",
+        "type": "chi2",
+        "table": [
+          [
+            8,
+            33
+          ],
+          [
+            11,
+            30
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Walking aid",
+        "p": "0.95",
+        "type": "chi2",
+        "table": [
+          [
+            9,
+            14,
+            18
+          ],
+          [
+            7,
+            15,
+            19
+          ]
+        ],
+        "source": "Table 1, p. 43"
+      },
+      {
+        "label": "Hemorrhage",
+        "type": "chi2",
+        "table": [
+          [
+            11,
+            30
+          ],
+          [
+            14,
+            27
+          ]
+        ],
+        "p": "0.60",
+        "source": "Table 1, p. 43"
+      }
+    ]
+  }
+}

@@ -125,7 +125,12 @@ def findings(ep):
     name = ep.get("name", "?")
     for r in parts:
         item = f"{name} / {r['partition']}"
-        if r.get("count_mismatch"):
+        if "count_mismatch" not in r:
+            out.append(Finding("A.forest.event_sum","info","not_applicable",item,
+                               "Need complete subgroup and overall counts for the same population."))
+        elif not r["count_mismatch"]:
+            out.append(Finding("A.forest.event_sum","A","pass",item,"Subgroup events sum to overall."))
+        elif r["count_mismatch"]:
             out.append(Finding("A.forest.event_sum", "A", "fail", item,
                                f"Subgroups cover the {r['n_overall']} patients but their events add to "
                                f"{r['events_sum']}, not {r['events_overall']}."))

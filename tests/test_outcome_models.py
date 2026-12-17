@@ -15,6 +15,23 @@ import run_audit
 
 
 class Outcomes(unittest.TestCase):
+    def test_reported_baseline_p(self):
+        v = dict(name="Infarction", type="categorical", printed_p=".76",
+                 levels=[dict(level="Yes",counts=[30,27])])
+        baseline = dict(n=[41,41], variables=[v])
+        def check(**extra):
+            fs,g = run_audit.evaluate(dict(baseline=baseline, **extra))
+            return [f.status for f in fs if f.check=="A.cons.test_p"]
+        self.assertEqual(check(),["not_applicable"])
+        baseline["p_tests"] = {"categorical":"chi2"}
+        self.assertEqual(check(),["infeasible"])
+        explicit = dict(label="Infarction", type="chi2", table=[[30,11],[27,14]], p=".76")
+        self.assertEqual(check(consistency=dict(tests=[explicit])),["infeasible"])
+        v["printed_p"]=".47"
+        self.assertEqual(check(),["not_excluded"])
+        v["adjusted"]=True
+        self.assertEqual(check(),["not_applicable"])
+
     def test_randomization(self):
         for pool in ['aabbc','aaabbcc','abcddde']:
             draws=list(combinations(pool,3))

@@ -16,9 +16,9 @@ Constraints (graded by size, see grading.py):
   A.hr.multi_level       the same estimate printed with intervals at two levels
                          (e.g. 95% and 99.67%): log widths must scale as the z
                          ratio. Strong.
-Consistency (reported, never above level 1):
-  A.hr.form              interval not log-symmetric, method not stated as Wald;
-                         equation (1) of the report is then not applied
+Consistency (C1-C3, see README.md):
+  A.hr.form              C1 by default when the CI method is unstated.
+                         See consistency_grading for an isolated discrepancy.
   A.hr.p_value           report 5.2: a two-sided Wald p from the same fit as the
                          log-Wald interval. Only when the p is stated as Wald.
   A.hr.counts            arm events add to the total; events <= patients
@@ -31,6 +31,7 @@ events_total, n_total, alt_cis [{level, lo, hi}], label, source.
 from __future__ import annotations
 
 import math
+from collections import defaultdict
 
 from common import Finding, infer_decimals, norm_cdf, rounding_cell, z_for_level
 
@@ -69,6 +70,47 @@ def log_wald_ok(row):
     return symmetry_gap(row)[0] <= TOL
 
 
+def compare_forms(endpoint, forms):
+    """Describe distinct, comparable HR rows within one endpoint and extraction."""
+    groups = defaultdict(lambda: defaultdict(list))
+    for row, finding in forms:
+        table = (row.get("table_id") or endpoint.get("table_id")
+                 or row.get("source") or endpoint.get("source"))
+        if not table or row.get("uncertain") or row.get("auto"):
+            continue
+        if not 0 < float(row["lo"]) < float(row["hi"]):
+            continue
+        partition = str(row.get("partition") or "").lower()
+        subgroup = bool(row.get("subgroup") or partition not in ("", "overall"))
+        analysis = row.get("ci_group") or ("subgroups" if subgroup else "overall")
+        model = row.get("hr_model") or row.get("model") or "unknown"
+        flags = tuple(k for k in ("adjusted", "covariates", "stratified", "weighted",
+                                  "penalized", "postbaseline", "robust") if row.get(k))
+        level = float(row.get("level", 95))
+        key = (table, analysis, level, model, row.get("variance"), row.get("ties"), flags)
+        unit = row.get("issue_id") or finding.item
+        if not unit or unit == "?":
+            continue
+        groups[key][unit].append(finding)
+
+    for (table, analysis, level, model, variance, ties, flags), units in groups.items():
+        if len(units) < 2:
+            continue
+        # Repeated copies of an estimate cannot supply independent comparisons.
+        # A conflicting duplicate makes the pattern unreliable.
+        if any(len({f.hit for f in copies}) > 1 for copies in units.values()):
+            continue
+        failed = sum(copies[0].hit for copies in units.values())
+        for copies in units.values():
+            for f in copies:
+                if f.hit:
+                    f.review["hr_pattern"] = dict(
+                        endpoint=endpoint["name"], table=table, group=analysis, level=level,
+                        model=model, variance=variance, ties=ties, flags=flags,
+                        checked=len(units), asymmetric=failed,
+                        fraction_of_half_width=f.details["fraction_of_half_width"])
+
+
 def check_row(row: dict) -> list[Finding]:
     label, src = row.get("label", "?"), row.get("source")
     out: list[Finding] = []
@@ -80,11 +122,15 @@ def check_row(row: dict) -> list[Finding]:
     D1, D0, D, n = (row.get(k) for k in ("events_arm1", "events_arm0", "events_total", "n_total"))
     if None not in (D1, D0, D) and D1 + D0 != D:
         F("A.hr.counts", "A", "fail", f"Arm events {D1} + {D0} differ from the total {D}.")
+    elif None not in (D1, D0, D):
+        F("A.hr.counts", "A", "pass", "Arm events sum to the reported total.")
     if D is None and None not in (D1, D0):
         D = D1 + D0
     if None not in (D, n) and D > n:
         F("A.hr.counts", "A", "fail", f"{D} events exceed {n} patients for a first-event endpoint.",
           assumptions=["at most one analysed event per patient"])
+    elif None not in (D,n):
+        F("A.hr.counts","A","pass","First-event count within sample size.")
     if any(row.get(k) in MISSING for k in ("hr", "lo", "hi")):
         return out
     try:
@@ -122,11 +168,13 @@ def check_row(row: dict) -> list[Finding]:
         else:
             F("A.hr.form", "A", "fail",
               f"Interval is not log-symmetric about the HR (gap {gap:.4f}, {frac_gap:.0%} of the "
-              "log half-width) and the CI method is not stated. Information checks skip this row.",
+              "log half-width). The paper does not specify the CI method. A non-Wald method could explain this shape.",
               details={"log_gap": gap, "fraction_of_half_width": frac_gap},
               alternative_explanations=["profile-likelihood, score or exact interval",
                                         "transcription error"])
 
+    if gap <= TOL and method == "unknown":
+        F("A.hr.form","A","pass","Interval compatible with log symmetry.")
     # same HR at several confidence levels
     z = z_for_level(float(row.get("level", 95)))
     for alt in row.get("alt_cis", []) or []:
@@ -146,8 +194,13 @@ def check_row(row: dict) -> list[Finding]:
 
     # report 5.2: Wald p from the same fit
     p = row.get("p_value")
-    if p not in MISSING and (row.get("p_test") or "").lower() == "wald" and gap <= TOL:
+    if (p not in MISSING and (row.get("p_test") or "").lower() == "wald" and gap <= TOL
+            and method in ("unknown","wald") and not row.get("multiplicity_adjusted")
+            and str(row.get("p_sided",2))=="2"):
         out.extend(_wald_p(row, B, X, Y, z, label, src))
+    elif p not in MISSING:
+        out.append(Finding("A.hr.p_value", "info", "not_applicable", label,
+                           "Requires a compatible Wald interval and a Wald p from the same fit.", source=src))
     return out
 
 
@@ -155,12 +208,18 @@ def _wald_p(row, B, X, Y, z, label, src):
     sides = 1 if str(row.get("p_sided", 2)) == "1" else 2
     s_lo, s_hi = (Y[0] - X[1]) / (2 * z), (Y[1] - X[0]) / (2 * z)
     if s_lo <= 0:
-        return []
+        return [Finding("A.hr.p_value","info","not_applicable",label,"CI permits zero width.",source=src)]
     b_min = 0.0 if B[0] <= 0 <= B[1] else min(abs(B[0]), abs(B[1]))
     b_max = max(abs(B[0]), abs(B[1]))
     p_min = sides * (1 - norm_cdf(b_max / s_lo))
     p_max = sides * (1 - norm_cdf(b_min / s_hi))
-    txt = str(row["p_value"]).replace(" ", "")
+    txt = str(row["p_value"]).replace(" ", "").replace("≤","<=").replace("≥",">=")
+    try:
+        if not 0<=float(txt.lstrip("<>="))<=1 or "e" in txt.lower():
+            raise ValueError
+    except ValueError:
+        return [Finding("A.hr.p_value","info","not_applicable",label,"Unsupported p format.",source=src)]
+    txt = txt.removeprefix("=")
     if txt.startswith("<"):
         bound = float(txt[1:].lstrip("="))
         ok = p_min < bound
@@ -172,7 +231,26 @@ def _wald_p(row, B, X, Y, z, label, src):
     else:
         printed = rounding_cell(float(txt), infer_decimals(txt))
         ok = not (p_max < printed[0] - 1e-12 or p_min > printed[1] + 1e-12)
+    from consistency_grading import p_evidence
     return [Finding("A.hr.p_value", "A", "pass" if ok else "fail", label,
                     f"Wald p from the interval lies in [{p_min:.3g}, {p_max:.3g}]; printed {row['p_value']}.",
+                    review={"p_evidence": p_evidence(*printed, [(p_min,p_max)], txt.startswith("<") and not txt.startswith("<="))},
                     source=src, premise="stated",
                     alternative_explanations=["p from a log-rank or score test", "p from another model"])]
+
+
+def ratio_p(row, estimate, label):
+    """Verify a reported two-sided Wald p from a ratio and its own CI."""
+    p = row.get("p_value",row.get("p"))
+    if p in MISSING:
+        return []
+    data = dict(row, hr=row.get(estimate), p_value=p, label=label)
+    if (row.get("p_test") == "wald" and not row.get("multiplicity_adjusted")
+            and str(row.get("p_sided",2))=="2" and log_wald_ok(data)):
+        fs = _wald_p(data, _cell(data["hr"]), _cell(data["lo"]), _cell(data["hi"]),
+                     z_for_level(float(row.get("level",95))),label,row.get("source"))
+        for f in fs:
+            f.check = "A.cons.ratio_p"
+        return fs
+    return [Finding("A.cons.ratio_p","info","not_applicable",label,
+                    "Need a two-sided Wald p and compatible log-Wald CI from the same fit.")]

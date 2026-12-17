@@ -1,0 +1,9 @@
+file,level,strong_constraints,weak_constraints,tests_run,min_p,tests_below_0.05,consistency_items,C1,C2,C3,reasons
+best,0,0,0,6,0.99855,0,0,0,0,0,no signal among completed checks
+covpn,1,0,0,4,0.0388,2,0,0,0,0,test p = 0.039: AstraZeneca by age (B.binary.conditional); test p = 0.039: Janssen by age (B.binary.conditional)
+mehra_covid,0,0,0,0,,0,0,0,0,0,no signal among completed checks
+precisa,0,0,0,4,0.9999999999999998,0,0,0,0,0,no signal among completed checks
+reform,0,0,0,4,1.0,0,0,0,0,0,no signal among completed checks
+restore,0,0,0,2,0.9999999034455693,0,0,0,0,0,no signal among completed checks
+sato_stroke,unrated,0,0,0,,0,0,0,0,0,no evaluable checks
+zhang_icu,3,2,0,0,,0,0,0,0,0,strong constraint violation: Auxiliary ventilation (A.logistic.precision); strong constraint violation: Medicines and supplies (A.logistic.precision)

@@ -1,27 +1,5 @@
-"""Classify every finding and assign the paper level.
-
-  constraint   a reported statistic lies outside a bound derived from the
-               reported counts (report sections 2.2, 3.1, 4.1-4.2, and the
-               HR / KM constraints kept from earlier versions). Each violation
-               is "strong" or "weak" by its size (the module states the rule).
-  test         a p value under an explicit null: Table 1 (1.1, 1.3), Cox
-               simulation (2.3-2.4), subgroup similarity (2.7), censoring
-               intensity Q_C (2.14), Zelen allocation (3.3), distinct
-               recipients (4.3). Each p is evidence on its own: no correction
-               across the tests of a paper. The report lists how many tests ran.
-  consistency  printed numbers that disagree with each other (percentages,
-               sums, cross-references, recomputed crude statistics). Typos
-               are common and are not decisive: never above level 1.
-
-Level
-  3  any strong constraint violation, or any test with p < 1e-3
-  2  any weak constraint violation, or any test with 1e-3 <= p < 0.01
-  1  consistency items, or any test with 0.01 <= p < 0.05
-  0  none of the above (including papers where every check was skipped)
-Checks that could not run are skipped and do not affect the level.
-"""
-from __future__ import annotations
-
+"""Paper priority is the maximum of constraint, audit-test and consistency levels."""
+from consistency_grading import assess
 from collections import Counter
 
 CONSTRAINT = ("A.cox.information", "A.logistic.precision", "A.count_outcome.precision",
@@ -29,12 +7,17 @@ CONSTRAINT = ("A.cox.information", "A.logistic.precision", "A.count_outcome.prec
               "A.hr.point_outside_ci", "A.hr.log_symmetry", "A.hr.multi_level",
               "A.km.median_vs_landmark", "A.t1.bounded_sd")
 TEST = ("B.t1.variable", "B.t1.balance", "B.t1.similarity", "B.forest.similarity", "B.binary.conditional",
+        "B.binary.rare", "B.count_outcome.variance", "B.count_outcome.maximum",
         "B.count_outcome.occupancy", "C.cox.simulation", "C.censor.reverse_km")
 
 STRONG_P, WEAK_P, NOTE_P = 1e-3, 1e-2, 5e-2
 
 
 def classify(f) -> str:
+    if (f.check.startswith("info.cons.") or
+        (f.check.startswith("A.") and not f.check.startswith(CONSTRAINT)
+         and f.check != "A.count_outcome")):
+        return "consistency"
     if f.tier == "info" or f.status in ("not_applicable", "info", "error"):
         return "info"
     if f.check.startswith(CONSTRAINT):
@@ -59,26 +42,31 @@ def grade(findings: list) -> dict:
     incons = [f for f in findings if f.category == "consistency" and f.status == "infeasible"]
     tp = lambda f: f"test p = {f.p_value:.2g}: {f.item} ({f.check})"
 
+    summary = assess([f for f in findings if f.category == "consistency"])
+    ran = Counter(f.category for f in findings if f.category != "info"
+                  and f.status in ("not_excluded", "infeasible", "implausible", "flag"))
     reasons = []
-    if strong or hits(0, STRONG_P):
-        level = 3
-        reasons += [f"strong constraint violation: {f.item} ({f.check})" for f in strong]
-        reasons += [tp(f) for f in hits(0, STRONG_P)]
-    elif weak or hits(STRONG_P, WEAK_P):
-        level = 2
-        reasons += [f"weak constraint violation: {f.item} ({f.check})" for f in weak]
-        reasons += [tp(f) for f in hits(STRONG_P, WEAK_P)]
-    elif incons or hits(WEAK_P, NOTE_P):
-        level = 1
-        if incons:
-            reasons.append(f"{len(incons)} consistency item(s) (not decisive)")
-        reasons += [tp(f) for f in hits(WEAK_P, NOTE_P)]
+    for level, lo, hi, violations in [(3,0,STRONG_P,strong), (2,STRONG_P,WEAK_P,weak), (1,WEAK_P,NOTE_P,[])]:
+        reasons.extend(f"{f.severity or 'weak'} constraint violation: {f.item} ({f.check})" for f in violations)
+        reasons.extend(tp(f) for f in hits(lo,hi))
+        count = summary["consistency_counts"][f"C{level}"]
+        if count:
+            reasons.append(f"C{level} on {count} consistency " + ("row" if count==1 else "rows"))
+            if level == 2:
+                for f in incons:
+                    pattern = f.review.get("hr_pattern", {})
+                    if f.severity == "C2" and pattern.get("isolated_flag"):
+                        reasons.append(f"{f.item} is the only asymmetric HR interval among "
+                                       f"{pattern['checked']} comparable rows in {pattern['table']}")
+                reasons.extend(f"{r['table']} ({r['family']}) has {r['failed']}/{r['checked']} distinct conflicts"
+                               for r in summary["consistency_groups"] if r["systematic"])
+        if reasons:
+            break
     else:
-        level = 0
-        reasons.append("no constraint violation, no test p < 0.05, no consistency item")
-    ran = Counter(f.category for f in findings if f.category != "info")
+        level = 0 if ran else None
+        reasons.append("no signal among completed checks" if ran else "no evaluable checks")
     skipped = Counter(f.check for f in findings if f.status == "not_applicable")
-    return {"level": level, "reasons": reasons,
+    return {**summary, "level": level, "reasons": reasons,
             "strong_constraints": len(strong), "weak_constraints": len(weak),
             "tests_run": m, "min_p": p_min,
             "tests_below_0.05": len(hits(0, NOTE_P)),

@@ -1,0 +1,19 @@
+{
+  "paper": {
+    "id": "sato_stroke",
+    "citation": "Sato et al. 2005, low-dose vitamin D after stroke (retracted).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16088114/",
+    "notes": "Descriptive risk threshold for recorded fractures only. Placebo 4/48 is not an external lower bound. No use of the log-rank p value or conversion of fallers into falls.",
+    "retraction": "https://pubmed.ncbi.nlm.nih.gov/28942438/"
+  },
+  "consistency": {
+    "binary_rare": [
+      {
+        "label": "Reported hip fractures, vitamin D2 arm, 2 years",
+        "n": 48,
+        "events": 0,
+        "source": "Abstract, Results"
+      }
+    ]
+  }
+}

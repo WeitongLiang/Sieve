@@ -1,0 +1,204 @@
+{
+  "paper": {
+    "id": "covpn",
+    "citation": "Modifiers of COVID-19 vaccine efficacy, four trials, Table 1.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288314/",
+    "notes": "Symptomatic cases by six disjoint age bands, vaccine vs placebo. Per-protocol exclusions as printed. Common odds across ages within each trial is a working hypothesis. These are crude binary risks ignoring follow-up, not the authors' time-to-event efficacy estimates."
+  },
+  "consistency": {
+    "binary_partitions": [
+      {
+        "label": "Moderna by age",
+        "source": "Table 1, age rows",
+        "strata": [
+          {
+            "label": "18–29",
+            "a": 5,
+            "n1": 1417,
+            "b": 88,
+            "n0": 1391
+          },
+          {
+            "label": "30–39",
+            "a": 11,
+            "n1": 2169,
+            "b": 138,
+            "n0": 2143
+          },
+          {
+            "label": "40–49",
+            "a": 12,
+            "n1": 2597,
+            "b": 180,
+            "n0": 2665
+          },
+          {
+            "label": "50–59",
+            "a": 12,
+            "n1": 2969,
+            "b": 170,
+            "n0": 2878
+          },
+          {
+            "label": "60–69",
+            "a": 10,
+            "n1": 3339,
+            "b": 109,
+            "n0": 3240
+          },
+          {
+            "label": "≥70",
+            "a": 5,
+            "n1": 1796,
+            "b": 56,
+            "n0": 1847
+          }
+        ]
+      },
+      {
+        "label": "AstraZeneca by age",
+        "source": "Table 1, age rows",
+        "strata": [
+          {
+            "label": "18–29",
+            "a": 33,
+            "n1": 2209,
+            "b": 29,
+            "n0": 1072
+          },
+          {
+            "label": "30–39",
+            "a": 22,
+            "n1": 2756,
+            "b": 31,
+            "n0": 1365
+          },
+          {
+            "label": "40–49",
+            "a": 41,
+            "n1": 3281,
+            "b": 42,
+            "n0": 1526
+          },
+          {
+            "label": "50–59",
+            "a": 27,
+            "n1": 3658,
+            "b": 39,
+            "n0": 1762
+          },
+          {
+            "label": "60–69",
+            "a": 9,
+            "n1": 3818,
+            "b": 33,
+            "n0": 1875
+          },
+          {
+            "label": "≥70",
+            "a": 2,
+            "n1": 1895,
+            "b": 7,
+            "n0": 928
+          }
+        ]
+      },
+      {
+        "label": "Janssen by age",
+        "source": "Table 1, age rows",
+        "strata": [
+          {
+            "label": "18–29",
+            "a": 32,
+            "n1": 1774,
+            "b": 96,
+            "n0": 1762
+          },
+          {
+            "label": "30–39",
+            "a": 32,
+            "n1": 1992,
+            "b": 71,
+            "n0": 1970
+          },
+          {
+            "label": "40–49",
+            "a": 46,
+            "n1": 3526,
+            "b": 112,
+            "n0": 3507
+          },
+          {
+            "label": "50–59",
+            "a": 25,
+            "n1": 3680,
+            "b": 136,
+            "n0": 3740
+          },
+          {
+            "label": "60–69",
+            "a": 32,
+            "n1": 4360,
+            "b": 90,
+            "n0": 4437
+          },
+          {
+            "label": "≥70",
+            "a": 6,
+            "n1": 1779,
+            "b": 33,
+            "n0": 1697
+          }
+        ]
+      },
+      {
+        "label": "Novavax by age",
+        "source": "Table 1, age rows",
+        "strata": [
+          {
+            "label": "18–29",
+            "a": 4,
+            "n1": 2735,
+            "b": 26,
+            "n0": 1259
+          },
+          {
+            "label": "30–39",
+            "a": 5,
+            "n1": 3338,
+            "b": 14,
+            "n0": 1649
+          },
+          {
+            "label": "40–49",
+            "a": 2,
+            "n1": 3601,
+            "b": 14,
+            "n0": 1676
+          },
+          {
+            "label": "50–59",
+            "a": 4,
+            "n1": 3757,
+            "b": 14,
+            "n0": 1923
+          },
+          {
+            "label": "60–69",
+            "a": 1,
+            "n1": 2946,
+            "b": 7,
+            "n0": 1433
+          },
+          {
+            "label": "≥70",
+            "a": 1,
+            "n1": 895,
+            "b": 2,
+            "n0": 445
+          }
+        ]
+      }
+    ]
+  }
+}

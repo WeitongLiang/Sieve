@@ -182,6 +182,11 @@ def findings(ep, reps, seed):
                            f"KM values at their rounding cells ({where}).",
                            alternative_explanations=["risk counts and KM read from different time points",
                                                      "events at the landmark itself", "transcription error"]))
+    elif v.get("status") in ("reverse_km","km_only","no_censor_signal","sparse_simulation"):
+        out.append(Finding("A.censor.count_range","A","pass",name,"Aligned KM cells admit integer censor counts."))
+    else:
+        out.append(Finding("A.censor.count_range","info","not_applicable",name,
+                           v.get("reason") or f"KM count reconstruction unavailable ({v.get('status')})."))
     if v.get("status") == "reverse_km":
         out.append(Finding("C.censor.reverse_km", "C", "flag" if v["p_boot"] < 0.05 else "pass", name,
                            f"Censoring increments differ between arms: Q_C = {v['Q']:.3f}, bootstrap upper "

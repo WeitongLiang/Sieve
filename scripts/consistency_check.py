@@ -1,57 +1,13 @@
-"""Report section 5 and the binary-outcome checks of section 3.
-
-Every A.cons.* finding is a CONSISTENCY item: printed numbers that do not agree
-with each other (typos, denominators, transcription). They are reported but
-never raise a paper above level 1. Two entries here are not consistency items:
-  A.logistic.precision   report 3.1 (constraint, outcome_models.binary_precision)
-  B.binary.conditional   report 3.3 Zelen allocation test (outcome_models.binary_partition)
-
-Input:
-  {"counts": [{"label": "OS deaths durvalumab (Fig 3A)", "num": 136,
-               "den": 553, "pct": "25.5"}],
-   "pct_only": [{"label": "...", "pct": "15.5", "den": 533}],
-   "partitions": [{"label": "OS / Age", "overall": {"events": 126, "n": 210},
-                   "rows": [{"sub": "<=60", "events": 58, "n": 100}, ...],
-                   "exhaustive": true}],
-   "cross_refs": [{"label": "deaths durvalumab", "values": {"text p7": 136,
-                   "Fig 3A": 136, "Table S4": 136}}]}
-
-Checks
-  A.cons.pct        printed pct consistent with num/den (rounding-aware)
-  A.cons.grim_pct   printed pct attainable by some integer numerator for den
-                    (GRIM for percentages, Brown & Heathers 2016)
-  A.cons.partition  subgroup events and n sum to overall when the partition
-                    is exhaustive (fail) or at most overall when 'Unknown'
-                    rows may be missing (flag)
-  A.cons.cross_ref  the same quantity printed identically everywhere
-  A.cons.rate       incidence rate = events / person-time x per (rounding-aware)
-  A.cons.rate_ci    log-normal (Wald on log rate) CI width implies the event
-                    count: log(U/L) = 2 z / sqrt(events); flags when no integer
-                    count near the printed one fits (exact Poisson CIs differ:
-                    give "ci_method": "exact" to skip)
-
-  A.cons.test_stat  reported test statistic recomputed from the printed table
-                    or summary data (chi-square with/without Yates; pooled or
-                    Welch t from mean/SD/n); the reported p must match the
-                    reported statistic (statcheck-style)
-
-  "tests": [{"label": "2-y survival", "type": "chi2", "table": [[8, 34], [23, 19]],
-             "stat": "11.503", "p": "0.001"},
-            {"label": "age", "type": "t", "groups": [{"mean": "62.23", "sd": "5.76", "n": 42},
-             {"mean": "63.07", "sd": "6.21", "n": 42}], "stat": "0.643", "p": "0.522"}]
-
-  "rates": [{"label": "HF incidence, intervention", "events": 9,
-             "person_time": "314.47", "rate": "2.77", "per": 100,
-             "lo": "1.44", "hi": "5.32", "ci_method": "lognormal"}]
-"""
-from __future__ import annotations
-
+"""Reconstruction checks, binary precision and conditional tests. See README.md."""
+from consistency_grading import bind, p_evidence
+from hr_checks import ratio_p
 import argparse
 import json
 import math
 import sys
 
 from fractions import Fraction
+from conditional_outcomes import rare_binary
 from outcome_models import binary_precision, binary_partition, skip
 from common import z_for_level, Finding, dump, infer_decimals, rounding_cell, rounding_cell_exact, BOUNDARY_GUARD
 
@@ -110,11 +66,6 @@ def _p_only(tst):
     without Yates) and check the printed p is attainable."""
     from common import chi2_cdf, t_sf2
     lab = tst.get("label", "?")
-    ptxt = str(tst["p"]).replace(" ", "")
-    if ptxt.startswith("<"):
-        p_lo, p_hi = 0.0, float(ptxt[1:])
-    else:
-        p_lo, p_hi = rounding_cell(float(ptxt), infer_decimals(ptxt))
     cands = {}
     if tst["type"] == "fisher":       # stated Fisher exact test (report 5.2)
         q = _fisher2x2(tst["table"])
@@ -144,24 +95,90 @@ def _p_only(tst):
         tmax = tval(dmax, max(sds[0][0], 1e-9), max(sds[1][0], 1e-9))
         df = n[0] + n[1] - 2
         cands["pooled t (rounding range)"] = (t_sf2(tmax, df), t_sf2(tmin, df))
-    ok = [k for k, (a, b) in cands.items() if a - 1e-9 <= p_hi and p_lo <= b + 1e-9]
-    det = {k: [round(a, 5), round(b, 5)] for k, (a, b) in cands.items()}
-    if ok:
-        return [Finding("A.cons.test_p", "A", "pass", lab,
-                        f"Printed p {tst['p']} attainable ({', '.join(ok)}).", details=det)]
-    return [Finding("A.cons.test_p", "A", "fail", lab,
-                    f"Printed p {tst['p']} not attainable from the printed data: {det}.",
-                    details=det, source=tst.get("source"),
-                    alternative_explanations=["different test (e.g. Fisher exact, Welch, nonparametric)",
-                                              "different denominators", "typo in the p value"])]
+    return _compare_p(tst, cands)
+
+
+def _compare_p(tst, cands):
+    lab = tst.get("label", "?")
+    txt = str(tst["p"]).replace(" ", "").replace("≤","<=").replace("≥",">=")
+    number = txt.lstrip("<>=")
+    q = float(number)
+    if not 0 <= q <= 1 or "e" in txt.lower():
+        raise ValueError("Unsupported p format")
+    if txt.startswith("<"):
+        lo, hi = 0, q
+    elif txt.startswith(">"):
+        lo, hi = q, 1
+    else:
+        lo, hi = rounding_cell(q, infer_decimals(number))
+    ok = [k for k, (a,b) in cands.items() if a <= hi+1e-9 and b >= lo-1e-9]
+    det = {k: [round(a, 5), round(b, 5)] for k, (a,b) in cands.items()}
+    evidence = p_evidence(lo, hi, list(cands.values()), txt.startswith("<") and not txt.startswith("<="))
+    values = ", ".join(f"{k} {a:.5g}" if a == b else f"{k} [{a:.5g}, {b:.5g}]"
+                       for k,(a,b) in cands.items())
+    msg = f"Printed p {txt} " + (f"attainable ({', '.join(ok)})." if ok else f"outside reconstructed values ({values}).")
+    return bind([Finding("A.cons.test_p", "A", "pass" if ok else "fail", lab, msg,
+                         details=det, review={"p_evidence":evidence})], tst)
+
+
+def _from_stat(tst):
+    """Propagate rounding through a monotone two-sided or upper-tail reference law."""
+    from common import betainc, t_sf2, chi2_cdf
+    typ = tst["type"]
+    raw = str(tst["stat"]).replace(",","")
+    a,b = rounding_cell(float(raw), infer_decimals(raw))
+    if typ in ("t","z","r"):
+        a,b = (0 if a<=0<=b else min(abs(a),abs(b))), max(abs(a),abs(b))
+    def tail(x):
+        if typ == "z":
+            return math.erfc(x / math.sqrt(2))
+        if typ == "f":
+            u,v = float(tst["df1"]),float(tst["df2"])
+            if min(u,v)<=0 or b<0:
+                raise ValueError
+            return betainc(v/2,u/2,v/(v+u*max(0,x)))
+        df = float(tst["df"])
+        if df<=0:
+            raise ValueError
+        if typ == "t":
+            return t_sf2(x,df)
+        if typ == "r" and a<=1:
+            return betainc(df/2,.5,max(0,1-x*x))
+        if typ == "chi2" and b>=0:
+            return 1-chi2_cdf(max(0,x),df)
+        raise ValueError
+    return _compare_p(tst,{typ: (tail(b),tail(a))})
 
 
 def _test_stat(tst):
     from common import chi2_cdf, t_sf2
-    if tst.get("stat") is None:
+    if tst.get("groups") and (len(tst["groups"])!=2 or any(g["n"]<2 or float(g["sd"])<=0 for g in tst["groups"])):
+        raise ValueError
+    if tst.get("table"):
+        tb = tst["table"]
+        if (len(tb)<2 or len(tb[0])<2 or any(len(r)!=len(tb[0]) or min(r)<0 for r in tb)
+                or min(*map(sum,tb),*map(sum,zip(*tb)))<=0
+                or (tst["type"]=="fisher" and (len(tb)!=2 or len(tb[0])!=2))):
+            raise ValueError
+    if tst["type"]=="beta_se":
+        def cell(key):
+            val = str(tst[key])
+            return rounding_cell(float(val),infer_decimals(val))
+        a,b = cell("beta")
+        lo,hi = cell("se")
+        if lo<=0:
+            raise ValueError
+        z_min = 0 if a<=0<=b else min(abs(a),abs(b))/hi
+        z_max = max(abs(a),abs(b))/lo
+        return _compare_p(tst,{"Wald z":(math.erfc(z_max/math.sqrt(2)),math.erfc(z_min/math.sqrt(2)))})
+    if not (tst.get("groups") or tst.get("table")):
+        return _from_stat(tst)
+    if tst["type"] not in ("chi2","fisher","t"):
+        raise ValueError
+    if tst.get("stat") is None or tst["type"]=="fisher":
         return _p_only(tst)
     lab = tst.get("label", "?")
-    rep = float(str(tst["stat"]).replace(",", ""))
+    rep = abs(float(str(tst["stat"]).replace(",", "")))
     dec = infer_decimals(str(tst["stat"]))
     lo, hi = rounding_cell(rep, dec)
     cands = {}
@@ -198,17 +215,12 @@ def _test_stat(tst):
                                "different test or continuity correction", "different denominators"],
                            source=tst.get("source")))
     if tst.get("p") is not None:
-        k0 = match[0] if match else next(iter(cands))
-        v, df = cands[k0] if not match else (rep, cands[match[0]][1])
-        p = (1 - chi2_cdf(v, df)) if tst["type"] == "chi2" else t_sf2(v, df)
-        ptxt = str(tst["p"]).replace(" ", "")
-        if ptxt.startswith("<"):
-            ok = p < float(ptxt[1:]) * 1.0001
+        if not match:
+            out.append(Finding("A.cons.test_p","A","cannot_determine",lab,
+                               "Statistic not reproduced. Check the source before grading its p."))
         else:
-            pl, ph = rounding_cell(float(ptxt), infer_decimals(ptxt))
-            ok = pl - 1e-9 <= p <= ph + 1e-9 or (p < 0.001 and float(ptxt) <= 0.001)
-        out.append(Finding("A.cons.test_p", "A" if ok or match else "C", "pass" if ok else ("fail" if match else "flag"),
-                           lab, f"p from statistic = {p:.4g}; printed {tst['p']}."))
+            tail = (lambda x,d: 1-chi2_cdf(max(x,0),d)) if tst["type"]=="chi2" else t_sf2
+            out += _compare_p(tst,{k:(tail(hi,cands[k][1]),tail(max(0,lo),cands[k][1])) for k in match})
     return out
 
 
@@ -391,7 +403,7 @@ def _nnt(x):
     dmin = max(Fraction(0), a[0] - b[1], b[0] - a[1]); dmax = max(abs(a[1] - b[0]), abs(b[1] - a[0]))
     nnt = abs(int(str(x["nnt"]).replace("−", "-")))
     if dmin == 0:
-        return []
+        return [skip(lab,"Risk difference can be zero after rounding.","A.cons.nnt")]
     lo, hi = 100 / float(dmax), 100 / float(dmin)       # attainable 1/ARD
     ok = (math.floor(lo) <= nnt <= math.ceil(hi))
     return [Finding("A.cons.nnt", "A", "pass" if ok else "fail", lab,
@@ -401,10 +413,13 @@ def _nnt(x):
                     alternative_explanations=["NNT from model-based (adjusted) risk difference"])]
 
 
-def run(spec: dict) -> list[Finding]:
+def _run(spec: dict, reps=9999, seed=736890) -> list[Finding]:
     out: list[Finding] = []
     for c in spec.get("counts", []):
         lab, num, den, pct = c.get("label", "?"), c["num"], c["den"], c["pct"]
+        if den<=0:
+            out.append(skip(lab, "Need a positive denominator.", "A.cons.pct"))
+            continue
         if num > den:
             out.append(Finding("A.cons.num_le_den", "A", "fail", lab,
                                f"Numerator {num} > denominator {den}.",
@@ -459,47 +474,63 @@ def run(spec: dict) -> list[Finding]:
                                    f"Subgroup {key} sum to {tot} < overall {ov[key]} "
                                    "(partition declared non-exhaustive)."))
         for r in p["rows"]:
-            if r.get("events") is not None and r.get("n") is not None and r["events"] > r["n"]:
+            if r.get("events") is None or r.get("n") is None:
+                continue
+            if r["events"] <= r["n"]:
+                out.append(Finding("A.cons.events_le_n","A","pass",f"{lab} / {r.get('sub')}",
+                                   "Event count within subgroup size."))
+            else:
                 out.append(Finding("A.cons.events_le_n", "A", "fail",
                                    f"{lab} / {r.get('sub')}",
                                    f"Events {r['events']} exceed n {r['n']}."))
+    for x in spec.get("frequencies", []):
+        lab = x.get("label","?")
+        bins = x["counts"]
+        if x.get("exhaustive") is not True or x.get("disjoint") is not True or len(bins)<2:
+            out.append(skip(lab, "Need exhaustive, disjoint bins beginning with zero.", "A.cons.frequency"))
+            continue
+        n, k = sum(bins), sum(bins[1:])
+        ok = n==x["n"] and (x.get("n_any") is None or k==x["n_any"])
+        out.append(Finding("A.cons.frequency","A","pass" if ok else "fail",lab,
+                           f"Frequencies imply n={n}, affected={k}. Printed n={x['n']}, affected={x.get('n_any','unspecified')}."))
     for tst in spec.get("tests", []):
-        if tst.get("adjusted") or tst.get("clustered") or tst.get("stratified"):
+        if (any(tst.get(k) for k in ("adjusted","clustered","stratified","paired","weighted",
+                "matched","imputed","overlapping","multiplicity_adjusted")) or tst.get("p_sided",2)!=2):
             out.append(skip(tst.get("label","?"),"Requires the fitted analysis.","A.cons.test_p"))
         else:
-            out += _test_stat(tst)
+            try:
+                out += _test_stat(tst)
+            except (KeyError,ValueError,IndexError,TypeError,ArithmeticError):
+                out.append(skip(tst.get("label","?"), "Unsupported test or incomplete inputs.", "A.cons.test_p"))
     for rr in spec.get("ratios", []):
+        out += ratio_p(rr,"est",rr.get("label","Binary ratio"))
         if rr.get("type")=="or" and rr.get("lo") is not None and rr.get("hi") is not None:
             out.append(binary_precision(rr))
-        out += _ratio(rr)
+        if all(rr.get(k) is not None for k in ("a","b","n1","n0")):
+            out += _ratio(rr)
     for part in spec.get("binary_partitions", []):
-        out.append(binary_partition(part))
+        out.append(binary_partition(part,reps,seed))
+    for row in spec.get("binary_rare", []):
+        out.append(rare_binary(row))
     for r in spec.get("rates", []):
         lab = r.get("label", "?")
         pt_lo, pt_hi = rounding_cell(float(r["person_time"]), infer_decimals(str(r["person_time"])))
         per = float(r.get("per", 100))
         lo_r, hi_r = rounding_cell(float(r["rate"]), infer_decimals(str(r["rate"])))
+        if pt_lo<=0 or per<=0:
+            out.append(skip(lab,"Need positive exposure and rate multiplier.","A.cons.rate"))
+            continue
         rmin, rmax = r["events"] / pt_hi * per, r["events"] / pt_lo * per
         if rmax < lo_r - 1e-12 or rmin > hi_r + 1e-12:
-            implied_pt = r["events"] / float(r["rate"]) * per
+            implied_pt = r["events"] / float(r["rate"]) * per if float(r["rate"]) else None
             out.append(Finding("A.cons.rate", "A", "fail", lab,
                                f"{r['events']}/{r['person_time']} x {per:g} = "
                                f"{r['events']/float(r['person_time'])*per:.3f}, printed {r['rate']}.",
-                               details={"implied_person_time": round(implied_pt, 2)},
+                               details={"implied_person_time": round(implied_pt, 2) if implied_pt is not None else None},
                                alternative_explanations=["rate computed with another endpoint's person-time",
                                                          "typographical error"], source=r.get("source")))
         else:
             out.append(Finding("A.cons.rate", "A", "pass", lab, "Rate consistent with events/person-time."))
-        if r.get("lo") and r.get("hi") and r.get("ci_method", "lognormal") == "lognormal" and r["events"] > 0:
-            z = 1.959963984540054
-            L1, L2 = rounding_cell(float(r["lo"]), infer_decimals(str(r["lo"])))
-            U1, U2 = rounding_cell(float(r["hi"]), infer_decimals(str(r["hi"])))
-            wmin, wmax = math.log(U1 / L2), math.log(U2 / L1)
-            dmin, dmax = (2 * z / wmax) ** 2, (2 * z / wmin) ** 2
-            ok = dmin - 1e-9 <= r["events"] <= dmax + 1e-9
-            out.append(Finding("A.cons.rate_ci", "C" if not ok else "A", "flag" if not ok else "pass", lab,
-                               f"Log-normal CI width implies {dmin:.1f}-{dmax:.1f} events; printed {r['events']}.",
-                               assumptions=["CI = rate x exp(+-z/sqrt(events))"]))
     for sm in spec.get("subset_means", []):
         # whole population (n, mean) and a subset (n_s, mean_s) of it, values in
         # [lo, hi]: the complement's mean must also lie in [lo, hi]
@@ -530,11 +561,24 @@ def run(spec: dict) -> list[Finding]:
         out += _nnt(x)
     for x in spec.get("cross_refs", []):
         vals = x["values"]
-        if len(set(map(str, vals.values()))) > 1:
+        if len(vals) < 2 or any(v is None for v in vals.values()):
+            out.append(skip(x.get("label","?"), "Need at least two sources.", "A.cons.cross_ref"))
+        elif len(set(map(str, vals.values()))) == 1:
+            out.append(Finding("A.cons.cross_ref", "A", "pass", x.get("label","?"), "Reported values agree."))
+        else:
             out.append(Finding("A.cons.cross_ref", "A", "fail", x.get("label", "?"),
                                f"Same quantity printed differently: {vals}",
                                alternative_explanations=["different data cuts",
                                                          "typographical error"]))
+    return out
+
+
+def run(spec: dict, reps=9999, seed=736890):
+    out = []
+    for kind in ("counts","pct_only","partitions","frequencies","tests","ratios","binary_partitions",
+                 "binary_rare","rates","subset_means","prop_cis","pooled_moments","nnt","cross_refs"):
+        for row in spec.get(kind, []):
+            out.extend(bind(_run({kind: [row]}, reps, seed), row))
     return out
 
 

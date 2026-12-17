@@ -12,9 +12,9 @@ Checks, by report section (grading.py says how each one counts):
   2.1-2.6  cox_gap            Cox information bound, two-scenario simulation
   2.7-2.11 forest_local       similar subgroup HRs, subgroup event sums
   2.12-2.17 censor_grid       censoring counts, censoring intensity (Q_C)
-  3    consistency_check / outcome_models   logistic bound, Zelen test
+  3    consistency_check / outcome_models   logistic bound, conditional strata and rare events
   4    count_outcome_check / outcome_models  count summaries, rate ratio bound,
-                              distinct recipients
+                              distinct recipients, variance and maximum
   5    consistency_check      denominators, sums, crude ratios, recomputed tests
   kept hr_checks, km_checks   HR outside its CI, log symmetry, several levels,
                               KM median vs landmark, risk-table consistency
@@ -38,7 +38,8 @@ import forest_local
 import hr_checks
 import km_checks
 from common import Finding
-from grading import grade
+from grading import grade, classify
+from consistency_grading import bind
 
 
 def _rng(*key):
@@ -50,23 +51,29 @@ def run_all(ext: dict, mc: int = 3999, bootstrap: int = 3999, seed: int = 736890
     out: list[Finding] = []
     for ep in ext.get("endpoints", []):
         rows = ep.get("hr_rows", [])
+        forms = []
         for i, r in enumerate(rows):
             r.setdefault("label", f"{ep['name']} / {r.get('subgroup') or r.get('partition') or i + 1}")
-            out += hr_checks.check_row(r)
+            checks = bind(hr_checks.check_row(r), r)
+            forms.extend((r, f) for f in checks if f.check == "A.hr.form")
+            out += checks
             out += cox_gap.findings(r, ep, _rng(seed, ep["name"], i, r), mc)
-        out += forest_local.findings(ep)
+        hr_checks.compare_forms(ep, forms)
+        out += bind(forest_local.findings(ep), ep)
         for arm in ep.get("arms", []):
-            out += km_checks.check_arm(arm, ep["name"])
-        out += censor_grid.findings(ep, bootstrap, seed + 43711)
+            out += bind(km_checks.check_arm(arm, ep["name"]), arm)
+        out += bind(censor_grid.findings(ep, bootstrap, seed + 43711), ep)
     out += km_checks.nested_endpoints(ext.get("endpoints", []))
     for co in ext.get("count_outcomes", []):
-        out += count_outcome_check.run(co)
+        out += count_outcome_check.run(co,mc,seed)
     if ext.get("consistency"):
-        out += consistency_check.run(ext["consistency"])
+        out += consistency_check.run(ext["consistency"],mc,seed)
+    explicit = {t.get("label") for t in (ext.get("consistency") or {}).get("tests",[]) if t.get("p") is not None}
     if ext.get("baseline"):
-        out += baseline_table_check.run(ext["baseline"])
+        out += baseline_table_check.run(ext["baseline"], explicit)
     for b in ext.get("baselines", []):      # several tables, e.g. by sex
-        fs = baseline_table_check.run(b)
+        prefix = b.get("label","?")+" / "
+        fs = baseline_table_check.run(b, {s[len(prefix):] for s in explicit if s and s.startswith(prefix)})
         for f in fs:
             f.item = f"[{b.get('label', '?')}] {f.item}"
         out += fs
@@ -88,8 +95,14 @@ def union_over_readings(base: list[Finding], variants: list[list[Finding]]) -> l
         groups = [k.get((f.check, f.item), []) for k in keyed]
         alts = [a for g in groups for a in g]
         matched = all(len(g) == 1 for g in groups)
+        if classify(f) == "consistency" and (not matched or any(
+                (a.status, a.review) != (f.status, f.review) for a in alts)):
+            f.review["ambiguous"] = True
+            if not matched or not all(a.hit for a in alts):
+                f.status = "cannot_determine"
+                f.message += " [not established under every reading]"
         if f.p_value is not None:
-            f.p_value = max(a.p_value for a in alts if a.p_value is not None) if matched else 1.0
+            f.p_value = max(a.p_value for a in alts if a.p_value is not None) if matched and all(a.p_value is not None for a in alts) else 1.0
         if f.hit and (not matched or not all(a.hit for a in alts)):
             f.status = "not_excluded"
             f.message += " [not excluded under an alternative reading of the paper]"
@@ -122,20 +135,45 @@ def evaluate(ext, variants=(), **kw):
     return fs, g
 
 
-LEVEL_TEXT = {None: "Unrated - empty, draft or ambiguous extraction",
-              3: "Level 3 - strong constraint violation or very small test p value",
-              2: "Level 2 - weak constraint violation or small test p value",
-              1: "Level 1 - consistency items, or a test with p < 0.05",
-              0: "Level 0 - nothing found by the checks that could run"}
+LEVEL_TEXT = {None: "Unrated",
+              3: "Level 3", 2: "Level 2", 1: "Level 1",
+              0: "Level 0"}
 SECTIONS = [("constraint", "Constraint violations"),
-            ("test", "Tests (each p is evidence on its own; not corrected across tests)"),
-            ("consistency", "Consistency items (typos, sums, cross-references; never above level 1)")]
+            ("test", "Audit tests (individual p values, unadjusted)")]
+
+
+def _row(*cols):
+    return "| " + " | ".join(str(x).replace("|", "&#124;").replace("\n", " ") for x in cols) + " |"
+
+
+def consistency_md(findings, g):
+    rows = [f for f in findings if f.category == "consistency"]
+    lines = ["## Consistency checks", ""]
+    if not rows:
+        return lines + ["No consistency comparisons supplied.", ""]
+    counts = g["consistency_counts"]
+    lines += ["Discrepancy rows before deduplication — " + ", ".join(f"{k} {v}" for k,v in counts.items()) + ".",
+              "", "Published p values are checked for agreement and do not enter the audit p minimum.", ""]
+    if g["consistency_groups"]:
+        lines += ["| Table | Family | Distinct conflicts / checked | Systematic |", "|---|---|---|---|"]
+        for r in g["consistency_groups"]:
+            mark = "yes" if r["systematic"] else "no"
+            if not r.get("systematic_eligible", True):
+                mark = "Exempt from frequency rule. See individual HR rows."
+            lines.append(_row(r["table"], r["family"], f"{r['failed']}/{r['checked']}", mark))
+        lines.append("")
+    lines += ["| Grade / status | Check | Item | Finding | Reason | Source |","|---|---|---|---|---|---|"]
+    labels = {"not_excluded":"Pass","not_applicable":"Skipped","cannot_determine":"Undecided","flag":"Note"}
+    for f in sorted(rows, key=lambda f: ({"C3":0,"C2":1,"C1":2}.get(f.severity,3),f.check)):
+        lines.append(_row(f.severity or labels.get(f.status,f.status),f.check,f.item,f.message,
+                          f.review.get("reason",""),f.source or f.review.get("table") or ""))
+    return lines + [""]
 
 
 def report_md(ext: dict, findings: list[Finding], g: dict) -> str:
     p = ext.get("paper", {})
     L = [f"# Sieve: {p.get('id', '?')}", "", f"{p.get('citation', '')}", "",
-         f"**{LEVEL_TEXT[g['level']]}**. " + "; ".join(g["reasons"]) + ".", "",
+         f"**{LEVEL_TEXT[g['level']]}**. " + ". ".join(g["reasons"]) + ".", "",
          f"Tests run: {g['tests_run']}; smallest p "
          f"{'%.3g' % g['min_p'] if g['min_p'] is not None else 'none'}; "
          f"{g['tests_below_0.05']} with p < 0.05. "
@@ -150,9 +188,16 @@ def report_md(ext: dict, findings: list[Finding], g: dict) -> str:
         L += [f"## {title}", "", "| Check | Item | Finding | Severity / p | Source |", "|---|---|---|---|---|"]
         for f in rows:
             mark = f.severity or (f"p={f.p_value:.3g}" if f.p_value is not None else "")
-            L.append(f"| {f.check} | {f.item} | {f.message.replace('|', '/')} | {mark} | "
-                     f"{str(f.source or '').replace('|', '/')} |")
+            L.append(_row(f.check, f.item, f.message, mark, f.source or ""))
         L.append("")
+    for section, rows in [
+        ("Logistic and rate precision within bounds", [f for f in findings if f.check in
+         ("A.logistic.precision","A.count_outcome.precision") and f.status=="not_excluded"]),
+        ("Sensitivity only (ungraded)", [f for f in findings if f.check.startswith("info.binary.")])
+    ]:
+        if rows:
+            L += ["## "+section, ""]+[f"- {f.item} — {f.message}" for f in rows]+[""]
+    L += consistency_md(findings,g)
     if g["checks_skipped"]:
         L += ["## Checks that could not run", ""]
         L += [f"- {k}: {v}" for k, v in sorted(g["checks_skipped"].items())]
@@ -199,11 +244,11 @@ def batch(folder, out_dir, mc, bootstrap):
                      "strong_constraints": g.get("strong_constraints"),
                      "weak_constraints": g.get("weak_constraints"),
                      "tests_run": g.get("tests_run"), "min_p": g.get("min_p"),
-                     "consistency_items": g.get("consistency_items"),
+                     "consistency_items": g.get("consistency_items"), **g["consistency_counts"],
                      "tests_below_0.05": g.get("tests_below_0.05"),
                      "reasons": "; ".join(g.get("reasons", []))})
     cols = ["file", "level", "strong_constraints", "weak_constraints", "tests_run",
-            "min_p", "tests_below_0.05", "consistency_items", "reasons"]
+            "min_p", "tests_below_0.05", "consistency_items", "C1", "C2", "C3", "reasons"]
     with open(os.path.join(out_dir, "levels.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, cols)
         w.writeheader()
@@ -224,7 +269,7 @@ def main(argv=None):
     ap.add_argument("--report")
     ap.add_argument("--variants", nargs="*", default=[],
                     help="alternative extractions (ambiguous readings); findings must hold under all")
-    ap.add_argument("--mc", type=int, default=3999, help="Cox simulations per scenario (0 skips)")
+    ap.add_argument("--mc", type=int, default=3999, help="Cox and conditional simulations per scenario (0 skips)")
     ap.add_argument("--bootstrap", type=int, default=3999, help="Q_C bootstrap replicates")
     a = ap.parse_args(argv)
     if os.path.isdir(a.json):

@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "id": "best",
+    "citation": "BEST at Home, Table 3.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040211/",
+    "notes": "Exposure varies by days observed. NB2 model-based expected information is a working assumption."
+  },
+  "count_outcomes": [
+    {
+      "name": "Falls over 12 months",
+      "count_type": "event_count",
+      "source": "Table 3",
+      "arms": [
+        {
+          "arm": "Exercise",
+          "n": 290,
+          "total_events": 138,
+          "n_any": 79,
+          "sd": "1.14",
+          "max": "12",
+          "mean": "0.48"
+        },
+        {
+          "arm": "Control",
+          "n": 289,
+          "total_events": 129,
+          "n_any": 78,
+          "sd": "0.91",
+          "max": "5",
+          "mean": "0.45"
+        }
+      ],
+      "rate_ratio": {
+        "estimate": "0.91",
+        "lo": "0.64",
+        "hi": "1.29",
+        "model": "negbin"
+      }
+    }
+  ]
+}

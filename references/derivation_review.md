@@ -6,7 +6,7 @@ results? Record each finding as a `manual_review` entry with module
 the finding to Tier A (e.g. a sample-size formula reproduced exactly).
 
 1. **Sample size / power.** Recompute required events with Schoenfeld
-   (`design_check.py`) or the formula the paper names. Large unexplained
+   or the formula the paper names. Large unexplained
    discrepancy -> flag. Exact reproduction of a printed number with a
    different formula -> note which formula.
 2. **Group-sequential boundaries.** Lan-DeMets O'Brien-Fleming alpha at the

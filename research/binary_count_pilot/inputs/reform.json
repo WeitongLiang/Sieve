@@ -1,0 +1,38 @@
+{
+  "paper": {
+    "id": "reform",
+    "citation": "REFORM, Results and Table 2.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5249075/",
+    "notes": "Available calendar denominators 484/508 for raw counts. Table headings 493/517 refer to randomized groups. Mixed-effects NB excluded. Conditional on noninformative calendar return. No recoding of missing calendars as zeros."
+  },
+  "count_outcomes": [
+    {
+      "name": "Falls over 12 months",
+      "count_type": "event_count",
+      "source": "Results and Table 2",
+      "arms": [
+        {
+          "arm": "Intervention",
+          "n": 484,
+          "total_events": 661,
+          "n_any": 245,
+          "max": "23"
+        },
+        {
+          "arm": "Usual care",
+          "n": 508,
+          "total_events": 762,
+          "n_any": 284,
+          "max": "28"
+        }
+      ],
+      "rate_ratio": {
+        "estimate": "0.88",
+        "lo": "0.73",
+        "hi": "1.05",
+        "model": "negbin",
+        "clustered": true
+      }
+    }
+  ]
+}

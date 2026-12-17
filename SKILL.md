@@ -3,7 +3,7 @@ name: sieve
 description: Screen a published randomized trial for printed numbers that cannot coexist (hazard ratios and event counts, Kaplan-Meier summaries, binary and count outcomes, Table 1) and grade it L0-L3 as a priority for human reading. Use when asked to audit, screen or check the statistical integrity of a clinical trial report.
 ---
 
-# Sieve (v1.0)
+# Sieve (v1.1)
 
 You are a first-pass screener. The level you assign decides which papers a
 human statistician reads first. You never conclude that data were fabricated:
@@ -11,8 +11,7 @@ you report which printed numbers violate a bound implied by other printed
 numbers, which are improbable under an explicit null, and which merely
 disagree with each other.
 
-The checks implement the report *Clinical trial report* (sections 1-5) plus a
-few constraints kept from earlier versions. The input format is in `INPUT.md`.
+See `README.md` for the outcome tests and consistency grading. The input format is in `INPUT.md`.
 
 ## Rules
 
@@ -81,10 +80,12 @@ graded as unrated until a careful extraction replaces it.
 | 2.12 | `A.censor.count_range` | consistency | censored counts implied by the risk table and landmark estimates |
 | 2.13-2.14 | `C.censor.reverse_km` | test | reverse-KM bootstrap test of equal censoring intensity (Q_C) |
 | 3.1-3.2 | `A.logistic.precision` | constraint | log-OR SE against the floor sqrt(1/a + 1/(n1−a) + 1/b + 1/(n0−b)) (crude OR, or adjusted OR from a stated logistic model) |
-| 3.3-3.4 | `B.binary.conditional` | test | Zelen conditional test of how responses split across two baseline subgroups |
+| 3.3-3.4 | `B.binary.conditional` | test | exact or simulated conditional allocation across two or more disjoint baseline strata |
+| 3 | `B.binary.rare` | test | lower tail under an external risk floor, otherwise zero-event sensitivity only |
 | 4.1 | `A.count_outcome.*` | constraint / consistency | mean, SD, number affected, zeros, median and maximum against integer feasibility; variance floor and ceiling |
 | 4.2 | `A.count_outcome.precision` | constraint | log rate-ratio SE against sqrt(1/E1 + 1/E0) (stated Poisson or negative binomial model) |
-| 4.3-4.4 | `B.count_outcome.occupancy` | test | probability of so few distinct patients with an event, given n and total events |
+| 4.3-4.4 | `B.count_outcome.occupancy` | test | upper tail for the number of distinct recipients given n and total events |
+| 4 | `B.count_outcome.variance`, `B.count_outcome.maximum` | test | lower tails under independent Poisson sampling |
 | 5 | `A.cons.*` | consistency | percentages vs. counts, subgroup sums, crude ratios, recomputed tests and rates |
 | kept | `A.hr.point_outside_ci`, `A.hr.multi_level`, `A.hr.log_symmetry` (stated Wald) | constraint | estimate outside its CI; one interval printed at several levels; log-asymmetric Wald interval |
 | kept | `A.hr.form`, `A.hr.p_value`, `A.hr.counts` | consistency | asymmetry with the method unstated; Wald p vs. CI; HR row counts |
@@ -122,20 +123,32 @@ misconduct. Thresholds are provisional.
 
 | Level | Rule |
 |---|---|
-| 3 | any strong constraint violation, or any test with p < 0.001 |
-| 2 | any weak constraint violation, or any test with 0.001 ≤ p < 0.01 |
-| 1 | consistency items, or any test with 0.01 ≤ p < 0.05 |
+| 3 | C3, any strong constraint violation, or any test with p < 0.001 |
+| 2 | C2, any weak constraint violation, or any test with 0.001 ≤ p < 0.01 |
+| 1 | C1, or any test with 0.01 ≤ p < 0.05 |
 | 0 | none of the above among the checks that ran |
-| unrated | no checkable content, a draft extraction, uncertain readings, or ambiguous readings without `--variants` |
+| unrated | no evaluable checks, a draft extraction, uncertain readings, or ambiguous readings without `--variants` |
 
 Each test's p value counts as evidence on its own: there is no correction
 across the tests of a paper. The report states how many tests ran and how many
 gave p < 0.05, so a reader can weigh one small p among many tests. The Cox
 simulation reaches p < 0.001 only with at least 1,000 simulations (default
-3,999), and Q_C likewise with its bootstrap (default 3,999). Typos and
-other consistency items are common in genuine papers and never raise a paper
-above Level 1. Checks that could not run are listed in the report and do not
-affect the level.
+3,999), and Q_C likewise with its bootstrap (default 3,999).
+
+Include all consistency rows and their statuses in Markdown. C1 covers isolated discrepancies.
+A single count discrepancy stays at C1 unless the reviewer verifies and documents
+material impact. For C2, use verified material count conflicts or the existing
+materiality rules for other checks. The systematic C2 rule requires at least
+three distinct failures and at least 30% of comparable checks in one table and
+family. Exclude `A.hr.form` from this frequency rule. With the CI method unstated,
+flag an isolated asymmetric row as C2 only when at least four other comparable
+rows are compatible with log symmetry, no other row in that group is asymmetric,
+and its minimum gap after rounding reaches 25% of the printed log-CI half-width.
+Otherwise asymmetry alone stays at C1. Keep the separate stated-Wald constraint.
+C3 needs verified primary impact or
+independent verified material conflicts including a primary one. Follow the
+[full rules](README.md#how-papers-are-graded). Keep published p values
+out of the audit p minimum. Never select an impact flag from retraction status.
 
 ## Other tools
 
